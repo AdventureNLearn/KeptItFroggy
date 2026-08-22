@@ -1,0 +1,14 @@
+{
+  "iso2": "za",
+  "name": "South Africa",
+  "chamber": "National Assembly",
+  "session": "7th Parliament",
+  "seats": 400,
+  "counts": {
+    "members": 398,
+    "sitting": 398
+  },
+  "roster_source": "https://pmg.org.za/page/National%20Assembly%20Members",
+  "incomplete": false,
+  "note": "Sitting National Assembly roster 398 vs seats 400. Sources: https://www.parliament.gov.za/group-details?chamber=2; https://www.parliament.gov.za/members-of-parliament; https://pmg.org.za/page/National%20Assembly%20Members; https://en.wikipedia.org/wiki/List_of_National_Assembly_members_of_the_28th_Parliament_of_South_Africa. Honest incomplete."
+}

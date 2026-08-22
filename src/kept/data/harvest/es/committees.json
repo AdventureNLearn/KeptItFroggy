@@ -1,0 +1,217 @@
+{
+  "iso2": "es",
+  "source_url": "https://www.congreso.es/es/comisiones",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Comisiones permanentes from Congreso de los Diputados. Joint and inquiry commissions omitted. Chairs not harvested.",
+  "items": [
+    {
+      "id": "comision-constitucional",
+      "kind": "standing",
+      "name_en": "Constitucional",
+      "name_native": "Comisión Constitucional",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "asuntos-exteriores",
+      "kind": "standing",
+      "name_en": "Asuntos Exteriores",
+      "name_native": "Comisión de Asuntos Exteriores",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "justicia",
+      "kind": "standing",
+      "name_en": "Justicia",
+      "name_native": "Comisión de Justicia",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "defensa",
+      "kind": "standing",
+      "name_en": "Defensa",
+      "name_native": "Comisión de Defensa",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "hacienda-y-funcion-publica",
+      "kind": "standing",
+      "name_en": "Hacienda y Función Pública",
+      "name_native": "Comisión de Hacienda y Función Pública",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "presupuestos",
+      "kind": "standing",
+      "name_en": "Presupuestos",
+      "name_native": "Comisión de Presupuestos",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "interior",
+      "kind": "standing",
+      "name_en": "Interior",
+      "name_native": "Comisión de Interior",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "transportes-y-movilidad-sostenible",
+      "kind": "standing",
+      "name_en": "Transportes y Movilidad Sostenible",
+      "name_native": "Comisión de Transportes y Movilidad Sostenible",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "educacion-formacion-profesional-y-deportes",
+      "kind": "standing",
+      "name_en": "Educación, Formación Profesional y Deportes",
+      "name_native": "Comisión de Educación, Formación Profesional y Deportes",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "trabajo-economia-social-inclusion-seguridad-social-y-migraciones",
+      "kind": "standing",
+      "name_en": "Trabajo, Economía Social, Inclusión, Seguridad Social y Migraciones",
+      "name_native": "Comisión de Trabajo, Economía Social, Inclusión, Seguridad Social y Migraciones",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "industria-y-turismo",
+      "kind": "standing",
+      "name_en": "Industria y Turismo",
+      "name_native": "Comisión de Industria y Turismo",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "derechos-sociales-y-consumo",
+      "kind": "standing",
+      "name_en": "Derechos Sociales y Consumo",
+      "name_native": "Comisión de Derechos Sociales y Consumo",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "agricultura-pesca-y-alimentacion",
+      "kind": "standing",
+      "name_en": "Agricultura, Pesca y Alimentación",
+      "name_native": "Comisión de Agricultura, Pesca y Alimentación",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "politica-territorial",
+      "kind": "standing",
+      "name_en": "Política Territorial",
+      "name_native": "Comisión de Política Territorial",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "transicion-ecologica-y-reto-demografico",
+      "kind": "standing",
+      "name_en": "Transición Ecológica y Reto Demográfico",
+      "name_native": "Comisión de Transición Ecológica y Reto Demográfico",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "vivienda-y-agenda-urbana",
+      "kind": "standing",
+      "name_en": "Vivienda y Agenda Urbana",
+      "name_native": "Comisión de Vivienda y Agenda Urbana",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cultura",
+      "kind": "standing",
+      "name_en": "Cultura",
+      "name_native": "Comisión de Cultura",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "economia-comercio-y-transformacion-digital",
+      "kind": "standing",
+      "name_en": "Economía, Comercio y Transformación Digital",
+      "name_native": "Comisión de Economía, Comercio y Transformación Digital",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "sanidad",
+      "kind": "standing",
+      "name_en": "Sanidad",
+      "name_native": "Comisión de Sanidad",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "ciencia-innovacion-y-universidades",
+      "kind": "standing",
+      "name_en": "Ciencia, Innovación y Universidades",
+      "name_native": "Comisión de Ciencia, Innovación y Universidades",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cooperacion-internacional-para-el-desarrollo",
+      "kind": "standing",
+      "name_en": "Cooperación Internacional para el Desarrollo",
+      "name_native": "Comisión de Cooperación Internacional para el Desarrollo",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "igualdad",
+      "kind": "standing",
+      "name_en": "Igualdad",
+      "name_native": "Comisión de Igualdad",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "juventud-e-infancia",
+      "kind": "standing",
+      "name_en": "Juventud e Infancia",
+      "name_native": "Comisión de Juventud e Infancia",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "reglamento",
+      "kind": "standing",
+      "name_en": "Reglamento",
+      "name_native": "Comisión de Reglamento",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "peticiones",
+      "kind": "standing",
+      "name_en": "Peticiones",
+      "name_native": "Comisión de Peticiones",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "comision-del-estatuto-de-los-diputados",
+      "kind": "standing",
+      "name_en": "del Estatuto de los Diputados",
+      "name_native": "Comisión del Estatuto de los Diputados",
+      "seats": null,
+      "regulatory": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "iso2": "gh",
+  "name": "Ghana",
+  "chamber": "Parliament of Ghana",
+  "session": "9th of 4th Republic (2025–)",
+  "seats": 0,
+  "counts": {
+    "members": 275,
+    "sitting": 275
+  },
+  "roster_source": "https://en.wikipedia.org/wiki/List_of_MPs_elected_in_the_2024_Ghanaian_general_election",
+  "incomplete": false,
+  "note": "Currently sitting MPs from Wikipedia 2024 Ghanaian general election list. Party is profile, not the score."
+}

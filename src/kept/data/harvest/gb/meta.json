@@ -1,0 +1,14 @@
+{
+  "iso2": "gb",
+  "name": "United Kingdom",
+  "chamber": "House of Commons",
+  "session": "2024– (59th Parliament)",
+  "seats": 650,
+  "counts": {
+    "members": 650,
+    "sitting": 650
+  },
+  "roster_source": "https://members-api.parliament.uk/api/Members/Search?House=Commons&IsCurrentMember=true",
+  "incomplete": false,
+  "note": "Currently sitting only. Party is profile, not the score."
+}

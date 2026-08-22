@@ -1,0 +1,23 @@
+{
+  "at": "2026-08-21T22:20:00.000Z",
+  "gate": "sitting-members",
+  "sha_source": "407cad6528e8245bc0bff6b9a41e110ed69c3d1c",
+  "remix": "wired harvest members.json into live kits via src/kept/data/harvest/{iso}/",
+  "korea": "canonical sk-roster.json — English Wikipedia harvest not overlaid",
+  "sitting_total": 13631,
+  "desks": 28,
+  "scoring_kits": 19,
+  "roster_only": ["it", "es", "pl", "ua", "nz", "id", "ph", "eg", "ke", "gh"],
+  "do_not": "Re-run populate-full.mjs — it seeds items: [] over real rows.",
+  "holes_not_padded": [
+    "cn 2849/2977 + party unknown 1192",
+    "mx 496/500 vacant",
+    "ua 392/450 wartime vacancies",
+    "de names 630, party unknown 620, district blank 596",
+    "it names 400, party unknown 334, district blank 395",
+    "il 118/120 nationwide list (no constituency field)",
+    "ca 338/343",
+    "id 569/580 after dedup drop 11"
+  ],
+  "next_gate": "votes / pledges / money — not this pass"
+}

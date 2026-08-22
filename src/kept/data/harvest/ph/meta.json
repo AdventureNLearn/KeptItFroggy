@@ -1,0 +1,14 @@
+{
+  "iso2": "ph",
+  "name": "Philippines",
+  "chamber": "House of Representatives",
+  "session": "20th Congress (2025–)",
+  "seats": 317,
+  "counts": {
+    "members": 317,
+    "sitting": 317
+  },
+  "roster_source": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_House_of_Representatives_of_the_Philippines",
+  "incomplete": false,
+  "note": "Currently sitting House members, 20th Congress (Wikipedia current list). Party is profile, not the score."
+}

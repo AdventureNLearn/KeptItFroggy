@@ -1,0 +1,113 @@
+{
+  "iso2": "fr",
+  "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Assemblée nationale public ballots. Pour/Contre from the official scrutin page. Member marks not loaded. Abstentions recorded as not-voting.",
+  "items": [
+    {
+      "id": "an-17-8434",
+      "date": "2026-07-21",
+      "title": "Public ballot n°8434",
+      "instrument": "Deuxième séance du mardi 21 juillet 2026 · AN 17e",
+      "yea": 276,
+      "nay": 86,
+      "not_voting": 2,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8434",
+      "reconstructed": false
+    },
+    {
+      "id": "an-17-8433",
+      "date": "2026-07-21",
+      "title": "Public ballot n°8433",
+      "instrument": "Deuxième séance du mardi 21 juillet 2026 · AN 17e",
+      "yea": 351,
+      "nay": 179,
+      "not_voting": 7,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8433",
+      "reconstructed": false
+    },
+    {
+      "id": "an-17-8432",
+      "date": "2026-07-21",
+      "title": "Public ballot n°8432",
+      "instrument": "Deuxième séance du mardi 21 juillet 2026 · AN 17e",
+      "yea": 85,
+      "nay": 207,
+      "not_voting": 1,
+      "result": "failed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8432",
+      "reconstructed": false
+    },
+    {
+      "id": "an-17-8431",
+      "date": "2026-07-21",
+      "title": "Public ballot n°8431",
+      "instrument": "Première séance du mardi 21 juillet 2026 · AN 17e",
+      "yea": 279,
+      "nay": 81,
+      "not_voting": 66,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431",
+      "reconstructed": false
+    },
+    {
+      "id": "an-17-8430",
+      "date": "2026-07-21",
+      "title": "Public ballot n°8430",
+      "instrument": "Première séance du mardi 21 juillet 2026 · AN 17e",
+      "yea": 378,
+      "nay": 7,
+      "not_voting": 173,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8430",
+      "reconstructed": false
+    },
+    {
+      "id": "an-17-8429",
+      "date": "2026-07-21",
+      "title": "Public ballot n°8429",
+      "instrument": "Première séance du mardi 21 juillet 2026 · AN 17e",
+      "yea": 258,
+      "nay": 84,
+      "not_voting": 10,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8429",
+      "reconstructed": false
+    },
+    {
+      "id": "an-17-8428",
+      "date": "2026-07-21",
+      "title": "Public ballot n°8428",
+      "instrument": "Première séance du mardi 21 juillet 2026 · AN 17e",
+      "yea": 178,
+      "nay": 163,
+      "not_voting": 5,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8428",
+      "reconstructed": false
+    },
+    {
+      "id": "an-17-8427",
+      "date": "2026-07-20",
+      "title": "Public ballot n°8427",
+      "instrument": "Deuxième séance du lundi 20 juillet 2026 · AN 17e",
+      "yea": 296,
+      "nay": 224,
+      "not_voting": 41,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8427",
+      "reconstructed": false
+    }
+  ]
+}

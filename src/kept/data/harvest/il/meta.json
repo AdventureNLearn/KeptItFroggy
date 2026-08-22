@@ -1,0 +1,14 @@
+{
+  "iso2": "il",
+  "name": "Israel",
+  "chamber": "Knesset",
+  "session": "25th Knesset (2022–)",
+  "seats": 120,
+  "counts": {
+    "members": 118,
+    "sitting": 118
+  },
+  "roster_source": "https://www.wikidata.org/wiki/Q4047513",
+  "incomplete": false,
+  "note": "Currently sitting from Wikidata P39 with no end date (118 of statutory 120; not padded). Party is profile, not the score. Members not rewritten this closeout."
+}

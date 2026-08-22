@@ -1,0 +1,14 @@
+{
+  "iso2": "ke",
+  "name": "Kenya",
+  "chamber": "National Assembly",
+  "session": "",
+  "seats": 0,
+  "counts": {
+    "members": 348,
+    "sitting": 348
+  },
+  "roster_source": "https://www.parliament.go.ke/the-national-assembly/mps",
+  "incomplete": false,
+  "note": "Currently sitting National Assembly. Merged Wikipedia constituency + county women kit with official parliament.go.ke nominated members. Three name-order dupes dropped. Speaker excluded. One nominated slot unverified, not padded. Party is profile, not the score."
+}

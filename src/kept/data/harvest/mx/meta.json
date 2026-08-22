@@ -1,0 +1,14 @@
+{
+  "iso2": "mx",
+  "name": "Mexico",
+  "chamber": "Cámara de Diputados",
+  "session": "LXVI 2024-2027",
+  "seats": 500,
+  "counts": {
+    "members": 496,
+    "sitting": 496
+  },
+  "roster_source": "https://es.wikipedia.org/wiki/Anexo:LXVI_Legislatura_del_Congreso_de_la_Unión_de_México",
+  "incomplete": false,
+  "note": "Currently sitting LXVI Chamber 496 of statutory 500 (4 vacant listed, not padded). Party is profile, not the score. Members not rewritten this closeout."
+}

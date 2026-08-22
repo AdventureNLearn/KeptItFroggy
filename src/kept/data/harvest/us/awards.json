@@ -1,0 +1,1424 @@
+{
+  "iso2": "us",
+  "source_url": "https://api.usaspending.gov/api/v2/search/spending_by_category/recipient/",
+  "retrieved": "2026-08-21",
+  "fy": "FY2026",
+  "incomplete": true,
+  "note": "USASpending recipient totals for FY2026. Awarded names only. Separate UEIs stay separate \u2014 we do not collapse Lockheed into one. SAM eligible-but-unawarded stays a hole. We do not attach a recipient to a Representative. Infrastructure: DOT grants (often state DOTs) plus DOT contract primes, including engineering firms that also file LDA. Retail-crime: DOJ grants whose description names organized retail crime or retail theft \u2014 recipients are law enforcement as filed, not retailers. Retail LDA (Walmart, NRF, RILA, Home Depot, CVS, Target) is a separate pipe. A commercial\u2013police partnership is not inferred.",
+  "contractors": [
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 12472310637.52,
+      "uei": "G4KDGE4JFFK7",
+      "recipient_id": "6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C",
+      "source_url": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 10839821839.38,
+      "uei": "XFJMYSYFJEK4",
+      "recipient_id": "779b3e3e-364f-7cbc-28a4-a2b4484b86f4-C",
+      "source_url": "https://www.usaspending.gov/recipient/779b3e3e-364f-7cbc-28a4-a2b4484b86f4-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "ELECTRIC BOAT CORPORATION",
+      "amount": 10806696864.88,
+      "uei": "E7BEKJ4V9528",
+      "recipient_id": "d5ab5f51-db3a-a26f-96a1-1b24c3e2802c-C",
+      "source_url": "https://www.usaspending.gov/recipient/d5ab5f51-db3a-a26f-96a1-1b24c3e2802c-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "amount": 8221537293.5,
+      "uei": "VTEWM5QSE598",
+      "recipient_id": "01c4a3a3-b4c5-ce4e-822b-d17f09985001-C",
+      "source_url": "https://www.usaspending.gov/recipient/01c4a3a3-b4c5-ce4e-822b-d17f09985001-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "amount": 5937122207.41,
+      "uei": "WZWRLY4G3PL8",
+      "recipient_id": "22d282c6-4508-7d30-97f1-7401ea73b12a-C",
+      "source_url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "HUMANA GOVERNMENT BUSINESS INC",
+      "amount": 5535441653.21,
+      "uei": "ZE6ZM6NKSV43",
+      "recipient_id": "1068e466-707d-6b6f-367f-0255fab79b8c-C",
+      "source_url": "https://www.usaspending.gov/recipient/1068e466-707d-6b6f-367f-0255fab79b8c-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "amount": 5199629206.49,
+      "uei": "JJM4FRDZJDX1",
+      "recipient_id": "9ab85632-42cc-5fa4-2a9c-d734034ddd33-C",
+      "source_url": "https://www.usaspending.gov/recipient/9ab85632-42cc-5fa4-2a9c-d734034ddd33-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "AMERISOURCEBERGEN DRUG CORP",
+      "amount": 5109916918.28,
+      "uei": "KABZK8W6PQT3",
+      "recipient_id": "edc402f7-abac-eafe-2aae-3fdcd8d1bb8a-C",
+      "source_url": "https://www.usaspending.gov/recipient/edc402f7-abac-eafe-2aae-3fdcd8d1bb8a-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "TRIWEST HEALTHCARE ALLIANCE CORP",
+      "amount": 4729594120.2,
+      "uei": "J7M9HPTGJ1S9",
+      "recipient_id": "bf1220c1-2373-042a-e8e1-33d5a29639d0-C",
+      "source_url": "https://www.usaspending.gov/recipient/bf1220c1-2373-042a-e8e1-33d5a29639d0-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "RTX CORPORATION",
+      "amount": 3803318423.14,
+      "uei": "QN1BCFY7JDJ5",
+      "recipient_id": "62e141b3-4887-5b39-6b75-eace9326395c-C",
+      "source_url": "https://www.usaspending.gov/recipient/62e141b3-4887-5b39-6b75-eace9326395c-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "HUNTINGTON INGALLS INCORPORATED",
+      "amount": 3519531945.5,
+      "uei": "C3NLZNSMU254",
+      "recipient_id": "1eb5d9d6-aabf-3228-e6ab-79cf9729c9d7-C",
+      "source_url": "https://www.usaspending.gov/recipient/1eb5d9d6-aabf-3228-e6ab-79cf9729c9d7-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "amount": 3401340382.54,
+      "uei": "XSV6AZJ6SDJ7",
+      "recipient_id": "cce9df51-3950-87f4-0b34-4353d5a08f32-C",
+      "source_url": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "ATLANTIC DIVING SUPPLY, INC.",
+      "amount": 3105489610.58,
+      "uei": "GJMSFBCNMSK3",
+      "recipient_id": "9c708c7c-f339-5fc8-0455-a5aaea1d2da5-C",
+      "source_url": "https://www.usaspending.gov/recipient/9c708c7c-f339-5fc8-0455-a5aaea1d2da5-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "HUNTINGTON INGALLS INC",
+      "amount": 2955005746.4,
+      "uei": "WMXDDH6HJNA5",
+      "recipient_id": "dde47d6b-a165-dbed-d5bd-a6e55ca6e591-C",
+      "source_url": "https://www.usaspending.gov/recipient/dde47d6b-a165-dbed-d5bd-a6e55ca6e591-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "NORTHROP GRUMMAN SYSTEMS CORP",
+      "amount": 2860228574.0,
+      "uei": "D8QQPFNYJD63",
+      "recipient_id": "a039e3c2-edcd-2b9b-4459-dcde55990ab4-C",
+      "source_url": "https://www.usaspending.gov/recipient/a039e3c2-edcd-2b9b-4459-dcde55990ab4-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "SIKORSKY AIRCRAFT CORPORATION",
+      "amount": 2786415100.62,
+      "uei": "UTJWTSLMFNG4",
+      "recipient_id": "d64537c9-5482-dd40-cdd4-5cf07b66329d-C",
+      "source_url": "https://www.usaspending.gov/recipient/d64537c9-5482-dd40-cdd4-5cf07b66329d-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "NATIONAL STEEL AND SHIPBUILDING COMPANY",
+      "amount": 2771106696.25,
+      "uei": "Q85KVUK3JBF5",
+      "recipient_id": "d3b182df-5daa-6f63-c00e-d99b7ba7875e-C",
+      "source_url": "https://www.usaspending.gov/recipient/d3b182df-5daa-6f63-c00e-d99b7ba7875e-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 2635966438.16,
+      "uei": "H7PNSVNN5827",
+      "recipient_id": "695d5739-ecc3-8484-ba2b-f9c8b4652a4a-C",
+      "source_url": "https://www.usaspending.gov/recipient/695d5739-ecc3-8484-ba2b-f9c8b4652a4a-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "amount": 2448583098.76,
+      "uei": "LAJJQWA1PF31",
+      "recipient_id": "27b04395-cee8-a47d-2a5c-3e2b78dc7b0a-C",
+      "source_url": "https://www.usaspending.gov/recipient/27b04395-cee8-a47d-2a5c-3e2b78dc7b0a-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "amount": 2253719079.48,
+      "uei": "E466BXU4KJH8",
+      "recipient_id": "f9736fab-29cf-0248-a01b-aea3ad360ecc-C",
+      "source_url": "https://www.usaspending.gov/recipient/f9736fab-29cf-0248-a01b-aea3ad360ecc-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 2198613007.86,
+      "uei": "KMEVRAKJVBD3",
+      "recipient_id": "8a7abf83-bb31-a229-bb3a-31eb356988eb-C",
+      "source_url": "https://www.usaspending.gov/recipient/8a7abf83-bb31-a229-bb3a-31eb356988eb-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "BECHTEL PLANT MACHINERY, INC.",
+      "amount": 2068310419.0,
+      "uei": "MTKMVNVK1MH6",
+      "recipient_id": "2564523b-4d13-da43-99e7-d2fb15569c2d-C",
+      "source_url": "https://www.usaspending.gov/recipient/2564523b-4d13-da43-99e7-d2fb15569c2d-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "FLUOR MARINE PROPULSION, LLC",
+      "amount": 2034817196.4,
+      "uei": "CWHMVCX7K1N6",
+      "recipient_id": "27de0316-220e-8297-411f-f99b6f60443a-C",
+      "source_url": "https://www.usaspending.gov/recipient/27de0316-220e-8297-411f-f99b6f60443a-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "BATH IRON WORKS CORPORATION",
+      "amount": 2003307186.98,
+      "uei": "FREEMCLKFXE3",
+      "recipient_id": "7e9ba6ab-3f37-4abd-4708-bdeecb64ea02-C",
+      "source_url": "https://www.usaspending.gov/recipient/7e9ba6ab-3f37-4abd-4708-bdeecb64ea02-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "BELL TEXTRON INC",
+      "amount": 1926606125.61,
+      "uei": "N5QUZAYGPKM3",
+      "recipient_id": "9f062daf-f500-7d41-53d7-5248be76b69f-C",
+      "source_url": "https://www.usaspending.gov/recipient/9f062daf-f500-7d41-53d7-5248be76b69f-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "SIERRA NEVADA COMPANY, LLC",
+      "amount": 1918686718.56,
+      "uei": "N1PWVLN6F4U1",
+      "recipient_id": "fbd9af5f-b33e-9331-9063-295f6910ddf1-C",
+      "source_url": "https://www.usaspending.gov/recipient/fbd9af5f-b33e-9331-9063-295f6910ddf1-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "THALLE CONSTRUCTION CO INC",
+      "amount": 1916062014.14,
+      "uei": "RMVJU76MCN81",
+      "recipient_id": "880ef35a-f087-3ed6-ac27-9d2211947165-C",
+      "source_url": "https://www.usaspending.gov/recipient/880ef35a-f087-3ed6-ac27-9d2211947165-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+      "amount": 1887839127.69,
+      "uei": "C6M7C2FLKER5",
+      "recipient_id": "8a3a5525-3218-a488-db0e-4823241ceb90-C",
+      "source_url": "https://www.usaspending.gov/recipient/8a3a5525-3218-a488-db0e-4823241ceb90-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 1885081609.58,
+      "uei": "CWM4UN76ZQW8",
+      "recipient_id": "d7df489c-5a15-3e1b-e7fa-0e93eb94a166-C",
+      "source_url": "https://www.usaspending.gov/recipient/d7df489c-5a15-3e1b-e7fa-0e93eb94a166-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "amount": 1772514904.16,
+      "uei": "UEGFHX6R6KJ1",
+      "recipient_id": "5fa231ae-15e3-afd3-8c5c-bb9911ba57f8-C",
+      "source_url": "https://www.usaspending.gov/recipient/5fa231ae-15e3-afd3-8c5c-bb9911ba57f8-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "AMENTUM SERVICES, INC.",
+      "amount": 1662160170.41,
+      "uei": "QEMLRQA7PLG4",
+      "recipient_id": "fe5366b4-84c8-12ff-126f-f123de29819c-C",
+      "source_url": "https://www.usaspending.gov/recipient/fe5366b4-84c8-12ff-126f-f123de29819c-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "LEIDOS, INC.",
+      "amount": 1524019720.84,
+      "uei": "UE9QJD4KK1L6",
+      "recipient_id": "5ddb264f-234b-872c-2571-4731fde123c6-C",
+      "source_url": "https://www.usaspending.gov/recipient/5ddb264f-234b-872c-2571-4731fde123c6-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "amount": 1521761624.62,
+      "uei": "JCBMLGPE6Z71",
+      "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+      "source_url": "https://www.usaspending.gov/recipient/ffca72e5-fba2-798a-6969-2a6c45e9f985-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+      "amount": 1341116525.84,
+      "uei": "HAWKSQF848W7",
+      "recipient_id": "99938bc0-e262-06ff-9f94-386fd3da88dc-C",
+      "source_url": "https://www.usaspending.gov/recipient/99938bc0-e262-06ff-9f94-386fd3da88dc-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "BARNARD CONSTRUCTION COMPANY, INCORPORATED",
+      "amount": 1338882719.9,
+      "uei": "LEGGW1TNMVC9",
+      "recipient_id": "cbd00b80-79b9-687c-5847-be4d1bf8750e-C",
+      "source_url": "https://www.usaspending.gov/recipient/cbd00b80-79b9-687c-5847-be4d1bf8750e-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "BELL BOEING JOINT PROJECT OFFICE",
+      "amount": 1335760870.52,
+      "uei": "JHFZTG8ZC9V2",
+      "recipient_id": "846d3ff4-b2cb-3924-018c-2dee1e0259b7-C",
+      "source_url": "https://www.usaspending.gov/recipient/846d3ff4-b2cb-3924-018c-2dee1e0259b7-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "GENERAL ELECTRIC COMPANY",
+      "amount": 1297833112.3,
+      "uei": "E3HYKKLT5ZT1",
+      "recipient_id": "66092799-9c72-fde6-e008-9d381191aed2-C",
+      "source_url": "https://www.usaspending.gov/recipient/66092799-9c72-fde6-e008-9d381191aed2-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORP",
+      "amount": 1258035387.21,
+      "uei": "FYHNA5WC8XD7",
+      "recipient_id": "6e7a895c-aa57-8600-2a8a-4e237f6213f6-C",
+      "source_url": "https://www.usaspending.gov/recipient/6e7a895c-aa57-8600-2a8a-4e237f6213f6-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 1234750680.63,
+      "uei": "NGBVY5X32XZ5",
+      "recipient_id": "894dbedb-aca8-9b52-0a82-3b0fd8713b6d-C",
+      "source_url": "https://www.usaspending.gov/recipient/894dbedb-aca8-9b52-0a82-3b0fd8713b6d-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    },
+    {
+      "name": "CACI, INC. - FEDERAL",
+      "amount": 1221620498.57,
+      "uei": "N3PBJAVNKF61",
+      "recipient_id": "28eee911-76af-7147-f760-4ec5f90bec2d-C",
+      "source_url": "https://www.usaspending.gov/recipient/28eee911-76af-7147-f760-4ec5f90bec2d-C/latest",
+      "agency": "Department of Defense",
+      "kind": "contract"
+    }
+  ],
+  "contractors_all": [
+    {
+      "name": "OPTUM PUBLIC SECTOR SOLUTIONS, INC.",
+      "amount": 19906621767.76,
+      "uei": "XMUZGJN98231",
+      "recipient_id": "41694631-0b0f-72ed-221b-29193c88f0d2-C",
+      "source_url": "https://www.usaspending.gov/recipient/41694631-0b0f-72ed-221b-29193c88f0d2-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "TRIWEST HEALTHCARE ALLIANCE CORP",
+      "amount": 14519109816.0,
+      "uei": "J7M9HPTGJ1S9",
+      "recipient_id": "bf1220c1-2373-042a-e8e1-33d5a29639d0-C",
+      "source_url": "https://www.usaspending.gov/recipient/bf1220c1-2373-042a-e8e1-33d5a29639d0-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "FISHER SAND & GRAVEL CO",
+      "amount": 13353127851.7,
+      "uei": "XAVBDA4D13N7",
+      "recipient_id": "fa0b2d2c-6660-adbe-e0ea-4035b15e4cbd-C",
+      "source_url": "https://www.usaspending.gov/recipient/fa0b2d2c-6660-adbe-e0ea-4035b15e4cbd-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 12475163388.08,
+      "uei": "G4KDGE4JFFK7",
+      "recipient_id": "6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C",
+      "source_url": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "MCKESSON CORPORATION",
+      "amount": 11072231912.06,
+      "uei": "S1RUKWWRYFL6",
+      "recipient_id": "b54de748-ee64-a1e6-546e-e7007b054797-C",
+      "source_url": "https://www.usaspending.gov/recipient/b54de748-ee64-a1e6-546e-e7007b054797-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "LOCKHEED MARTIN CORPORATION",
+      "amount": 10839821839.38,
+      "uei": "XFJMYSYFJEK4",
+      "recipient_id": "779b3e3e-364f-7cbc-28a4-a2b4484b86f4-C",
+      "source_url": "https://www.usaspending.gov/recipient/779b3e3e-364f-7cbc-28a4-a2b4484b86f4-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "ELECTRIC BOAT CORPORATION",
+      "amount": 10806696864.88,
+      "uei": "E7BEKJ4V9528",
+      "recipient_id": "d5ab5f51-db3a-a26f-96a1-1b24c3e2802c-C",
+      "source_url": "https://www.usaspending.gov/recipient/d5ab5f51-db3a-a26f-96a1-1b24c3e2802c-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "amount": 8221537293.5,
+      "uei": "VTEWM5QSE598",
+      "recipient_id": "01c4a3a3-b4c5-ce4e-822b-d17f09985001-C",
+      "source_url": "https://www.usaspending.gov/recipient/01c4a3a3-b4c5-ce4e-822b-d17f09985001-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "amount": 5937122207.41,
+      "uei": "WZWRLY4G3PL8",
+      "recipient_id": "22d282c6-4508-7d30-97f1-7401ea73b12a-C",
+      "source_url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "BARNARD CONSTRUCTION COMPANY, INCORPORATED",
+      "amount": 5882499588.72,
+      "uei": "LEGGW1TNMVC9",
+      "recipient_id": "cbd00b80-79b9-687c-5847-be4d1bf8750e-C",
+      "source_url": "https://www.usaspending.gov/recipient/cbd00b80-79b9-687c-5847-be4d1bf8750e-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "HUMANA GOVERNMENT BUSINESS INC",
+      "amount": 5535441653.21,
+      "uei": "ZE6ZM6NKSV43",
+      "recipient_id": "1068e466-707d-6b6f-367f-0255fab79b8c-C",
+      "source_url": "https://www.usaspending.gov/recipient/1068e466-707d-6b6f-367f-0255fab79b8c-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "TRIAD NATIONAL SECURITY, LLC",
+      "amount": 5221692562.34,
+      "uei": "X7WUS5LRBQU3",
+      "recipient_id": "59ab4d30-abec-ded6-33c4-5d9f37fd2da0-C",
+      "source_url": "https://www.usaspending.gov/recipient/59ab4d30-abec-ded6-33c4-5d9f37fd2da0-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "THE BOEING COMPANY",
+      "amount": 5199629206.49,
+      "uei": "JJM4FRDZJDX1",
+      "recipient_id": "9ab85632-42cc-5fa4-2a9c-d734034ddd33-C",
+      "source_url": "https://www.usaspending.gov/recipient/9ab85632-42cc-5fa4-2a9c-d734034ddd33-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "AMERISOURCEBERGEN DRUG CORP",
+      "amount": 5110584227.88,
+      "uei": "KABZK8W6PQT3",
+      "recipient_id": "edc402f7-abac-eafe-2aae-3fdcd8d1bb8a-C",
+      "source_url": "https://www.usaspending.gov/recipient/edc402f7-abac-eafe-2aae-3fdcd8d1bb8a-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
+      "amount": 4739815269.36,
+      "uei": "LUJEPCRRT377",
+      "recipient_id": "b52d549e-73f7-a818-8c63-4a75904c9df5-C",
+      "source_url": "https://www.usaspending.gov/recipient/b52d549e-73f7-a818-8c63-4a75904c9df5-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "BOOZ ALLEN HAMILTON INC",
+      "amount": 4405987262.1,
+      "uei": "JCBMLGPE6Z71",
+      "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+      "source_url": "https://www.usaspending.gov/recipient/ffca72e5-fba2-798a-6969-2a6c45e9f985-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "FLUOR MARINE PROPULSION, LLC",
+      "amount": 3975500912.21,
+      "uei": "CWHMVCX7K1N6",
+      "recipient_id": "27de0316-220e-8297-411f-f99b6f60443a-C",
+      "source_url": "https://www.usaspending.gov/recipient/27de0316-220e-8297-411f-f99b6f60443a-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "RTX CORPORATION",
+      "amount": 3803979084.14,
+      "uei": "QN1BCFY7JDJ5",
+      "recipient_id": "62e141b3-4887-5b39-6b75-eace9326395c-C",
+      "source_url": "https://www.usaspending.gov/recipient/62e141b3-4887-5b39-6b75-eace9326395c-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "amount": 3593212994.27,
+      "uei": "SMNWM6HN79X5",
+      "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+      "source_url": "https://www.usaspending.gov/recipient/455555be-773d-eab1-1e6b-7b94400b757e-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "HUNTINGTON INGALLS INCORPORATED",
+      "amount": 3519531945.5,
+      "uei": "C3NLZNSMU254",
+      "recipient_id": "1eb5d9d6-aabf-3228-e6ab-79cf9729c9d7-C",
+      "source_url": "https://www.usaspending.gov/recipient/1eb5d9d6-aabf-3228-e6ab-79cf9729c9d7-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "DAVIE DEFENSE INC.",
+      "amount": 3500000000.0,
+      "uei": "DYABDAZV92C1",
+      "recipient_id": "5031fdd2-5638-1b1c-9677-dc765a235f9b-C",
+      "source_url": "https://www.usaspending.gov/recipient/5031fdd2-5638-1b1c-9677-dc765a235f9b-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+      "amount": 3428705459.21,
+      "uei": "PM52LCJH72T9",
+      "recipient_id": "6d990129-9566-ff86-e9ae-7c6eeef1df7c-C",
+      "source_url": "https://www.usaspending.gov/recipient/6d990129-9566-ff86-e9ae-7c6eeef1df7c-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "amount": 3401340382.54,
+      "uei": "XSV6AZJ6SDJ7",
+      "recipient_id": "cce9df51-3950-87f4-0b34-4353d5a08f32-C",
+      "source_url": "https://www.usaspending.gov/recipient/cce9df51-3950-87f4-0b34-4353d5a08f32-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
+      "amount": 3366474138.92,
+      "uei": "XLQ7CKUSQSD5",
+      "recipient_id": "f59302ac-85a9-ee1a-4813-9b07f3377a40-C",
+      "source_url": "https://www.usaspending.gov/recipient/f59302ac-85a9-ee1a-4813-9b07f3377a40-C/latest",
+      "kind": "contract"
+    },
+    {
+      "name": "ATLANTIC DIVING SUPPLY, INC.",
+      "amount": 3249263976.61,
+      "uei": "GJMSFBCNMSK3",
+      "recipient_id": "9c708c7c-f339-5fc8-0455-a5aaea1d2da5-C",
+      "source_url": "https://www.usaspending.gov/recipient/9c708c7c-f339-5fc8-0455-a5aaea1d2da5-C/latest",
+      "kind": "contract"
+    }
+  ],
+  "grants": [
+    {
+      "name": "HEALTH CARE SERVICES, CALIFORNIA DEPARTMENT OF",
+      "amount": 117691892858.77,
+      "uei": "JE73CDQUAPA7",
+      "recipient_id": "7fe0d08f-685f-a9cc-f9f6-f9e6c6c20e22-C",
+      "source_url": "https://www.usaspending.gov/recipient/7fe0d08f-685f-a9cc-f9f6-f9e6c6c20e22-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "NYS DEPARTMENT OF HEALTH",
+      "amount": 74336018558.56,
+      "uei": "F863WQVMZSK7",
+      "recipient_id": "78e2168c-91dc-4ee3-f4cb-fb8e0cff6ea8-C",
+      "source_url": "https://www.usaspending.gov/recipient/78e2168c-91dc-4ee3-f4cb-fb8e0cff6ea8-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "HEALTH & HUMAN SVC COMMN TX",
+      "amount": 40034312312.4,
+      "uei": "G6JLG3FANUA9",
+      "recipient_id": "f8c7c4f5-efd2-f1e4-30da-6db0467247a0-C",
+      "source_url": "https://www.usaspending.gov/recipient/f8c7c4f5-efd2-f1e4-30da-6db0467247a0-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "PA DEPARTMENT OF HUMAN SERVICES",
+      "amount": 36443628068.86,
+      "uei": "FYVAZVJGDFA4",
+      "recipient_id": "57f974b6-d609-1314-2fec-ef9a6e7ef679-C",
+      "source_url": "https://www.usaspending.gov/recipient/57f974b6-d609-1314-2fec-ef9a6e7ef679-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "NORTH CAROLINA DEPARTMENT OF HEALTH & HUMAN SERVICES",
+      "amount": 30568690589.1,
+      "uei": "DKT3LLBWFVL3",
+      "recipient_id": "44c05f0e-2559-a608-5a78-7cedb80b5c53-C",
+      "source_url": "https://www.usaspending.gov/recipient/44c05f0e-2559-a608-5a78-7cedb80b5c53-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "OHIO DEPARTMENT OF MEDICAID",
+      "amount": 29173015366.0,
+      "uei": "HFRCKLH34V17",
+      "recipient_id": "756a8a16-9243-05a8-a60e-3d662b56fd1d-C",
+      "source_url": "https://www.usaspending.gov/recipient/756a8a16-9243-05a8-a60e-3d662b56fd1d-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "FLORIDA AGENCY FOR HEALTH CARE ADMINISTRATION",
+      "amount": 27968535093.5,
+      "uei": "ULZMDBF4YKY7",
+      "recipient_id": "b1c79ca1-81a2-62ef-7b57-d19a910640b1-C",
+      "source_url": "https://www.usaspending.gov/recipient/b1c79ca1-81a2-62ef-7b57-d19a910640b1-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "ILLINOIS DEPARTMENT OF HEALTHCARE & FAMILY SERVICES",
+      "amount": 25570399835.21,
+      "uei": "UF4TC1RLR6K7",
+      "recipient_id": "034d2018-125d-cc77-a47b-722defd6fa49-C",
+      "source_url": "https://www.usaspending.gov/recipient/034d2018-125d-cc77-a47b-722defd6fa49-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "MICHIGAN DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+      "amount": 24801621475.01,
+      "uei": "C2AQVDYYUAS7",
+      "recipient_id": "a4d57e46-9637-11ab-7bec-0b42644bb57c-C",
+      "source_url": "https://www.usaspending.gov/recipient/a4d57e46-9637-11ab-7bec-0b42644bb57c-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "DEPARTMENT OF SOCIAL & HEALTH SERVICES",
+      "amount": 20958373361.86,
+      "uei": "SEYQXMXJLUP5",
+      "recipient_id": "1c7c7a45-bba5-0c16-260c-1e93c27f49f2-C",
+      "source_url": "https://www.usaspending.gov/recipient/1c7c7a45-bba5-0c16-260c-1e93c27f49f2-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "HEALTH SERVICES KENTUCKY CABINET FOR",
+      "amount": 19702157508.39,
+      "uei": "LECJQDCLHVE5",
+      "recipient_id": "3f3240e4-fc98-a5c7-822a-25e57f9d8ec3-C",
+      "source_url": "https://www.usaspending.gov/recipient/3f3240e4-fc98-a5c7-822a-25e57f9d8ec3-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "HUMAN SERVICES, NEW JERSEY DEPARTMENT OF",
+      "amount": 19230368229.45,
+      "uei": "MLGMLZ76EMC3",
+      "recipient_id": "8c32c01f-9046-62ae-194a-17c1ebad357d-C",
+      "source_url": "https://www.usaspending.gov/recipient/8c32c01f-9046-62ae-194a-17c1ebad357d-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "ARIZONA HEALTH CARE COST CONTAINMENT SYSTEM",
+      "amount": 18931726551.23,
+      "uei": "LJGVPF5ULHJ3",
+      "recipient_id": "ab4b0d9e-2a56-a67b-1fb7-b54a68b680ed-C",
+      "source_url": "https://www.usaspending.gov/recipient/ab4b0d9e-2a56-a67b-1fb7-b54a68b680ed-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "VA DEPARTMENT OF MEDICAL ASSISTANCE SERVICE",
+      "amount": 16786453341.14,
+      "uei": "V3KPBX5HSYG5",
+      "recipient_id": "a194755f-097d-0f4c-c54e-1d8ded019647-C",
+      "source_url": "https://www.usaspending.gov/recipient/a194755f-097d-0f4c-c54e-1d8ded019647-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "THE COMMONWEALTH OF MASSACHUSETTS",
+      "amount": 16212962400.44,
+      "uei": "FXV5JB3EPZ99",
+      "recipient_id": "6510eb1d-53e3-9b34-8c1e-d86561a5943f-C",
+      "source_url": "https://www.usaspending.gov/recipient/6510eb1d-53e3-9b34-8c1e-d86561a5943f-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "OREGON HEALTH AUTHORITY-PUBLIC HEALTH",
+      "amount": 15880393206.79,
+      "uei": "HFJRBHKCBPR5",
+      "recipient_id": "b3e32144-65b9-3c63-e683-7ab9082cc57c-C",
+      "source_url": "https://www.usaspending.gov/recipient/b3e32144-65b9-3c63-e683-7ab9082cc57c-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "DEPARTMENT OF SOCIAL SERVICES MISSO",
+      "amount": 15816425724.09,
+      "uei": "LFNCGSDCDYN3",
+      "recipient_id": "a4379b11-a66f-f3ea-bd64-87bfb5f67c4f-C",
+      "source_url": "https://www.usaspending.gov/recipient/a4379b11-a66f-f3ea-bd64-87bfb5f67c4f-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "GEORGIA DEPARTMENT OF COMMUNITY HEALTH",
+      "amount": 14941027994.63,
+      "uei": "UKB5A1E2CLK3",
+      "recipient_id": "77537a91-a69e-5409-f811-2cde4d3dfa32-C",
+      "source_url": "https://www.usaspending.gov/recipient/77537a91-a69e-5409-f811-2cde4d3dfa32-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "INDIANA FAMILY AND SOCIAL SERV",
+      "amount": 14835836831.16,
+      "uei": "ZHQ4KM8L3XS5",
+      "recipient_id": "c9f988e3-3c14-0c79-c788-2e82ba10da6b-C",
+      "source_url": "https://www.usaspending.gov/recipient/c9f988e3-3c14-0c79-c788-2e82ba10da6b-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "LOUSIANA DEPARTMENT OF HEALTH",
+      "amount": 14634580787.0,
+      "uei": "NW9QDHBX7ZM7",
+      "recipient_id": "1cb29f60-2807-86ae-921c-b729674432a4-C",
+      "source_url": "https://www.usaspending.gov/recipient/1cb29f60-2807-86ae-921c-b729674432a4-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "MINNESOTA DEPARTMENT OF HUMAN SERVICES",
+      "amount": 14124529222.37,
+      "uei": "C9VSHGHNKGQ6",
+      "recipient_id": "c9031f93-5fd5-0d09-1790-0db2c2b6f4f9-C",
+      "source_url": "https://www.usaspending.gov/recipient/c9031f93-5fd5-0d09-1790-0db2c2b6f4f9-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "MARYLAND DEPARTMENT OF HEALTH",
+      "amount": 12871556104.34,
+      "uei": "UU7MFZ2K3GN3",
+      "recipient_id": "edd8fac4-22da-43f1-0175-5bb355765231-C",
+      "source_url": "https://www.usaspending.gov/recipient/edd8fac4-22da-43f1-0175-5bb355765231-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "FINANCE & ADMINISTRATION TENNESSEE DEPAR",
+      "amount": 12002259862.0,
+      "uei": "MLYKVSPJP5J3",
+      "recipient_id": "a01292ea-3dbc-caf6-1fa6-644e231aaaae-C",
+      "source_url": "https://www.usaspending.gov/recipient/a01292ea-3dbc-caf6-1fa6-644e231aaaae-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "STATE OF COLORADO - DEPT OF HEALTH CARE POLICY & FINANCING",
+      "amount": 11675916934.17,
+      "uei": "NY7VB61GCKZ1",
+      "recipient_id": "364bdfe1-0f43-e00a-bf4d-8c892477b625-C",
+      "source_url": "https://www.usaspending.gov/recipient/364bdfe1-0f43-e00a-bf4d-8c892477b625-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "DEPARTMENT OF SOCIAL SERVICES CALIFORNIA",
+      "amount": 9779306545.16,
+      "uei": "LDJ1MM9L56K7",
+      "recipient_id": "399c3bd7-89c1-4663-c5f6-9809acd0f8cd-C",
+      "source_url": "https://www.usaspending.gov/recipient/399c3bd7-89c1-4663-c5f6-9809acd0f8cd-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "NEW MEXICO HEALTH CARE AUTHORITY",
+      "amount": 9778269833.63,
+      "uei": "K49NN52HU4L7",
+      "recipient_id": "6b0068dc-b614-c5ff-73d2-47770c94f06d-C",
+      "source_url": "https://www.usaspending.gov/recipient/6b0068dc-b614-c5ff-73d2-47770c94f06d-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "STATE OF WISCONSIN DEPARTMENT OF HEALTH SERVICES",
+      "amount": 9557559798.47,
+      "uei": "CG2SZ7HCNV54",
+      "recipient_id": "40188f83-1182-cf06-f69e-0b8ed8c7fa34-C",
+      "source_url": "https://www.usaspending.gov/recipient/40188f83-1182-cf06-f69e-0b8ed8c7fa34-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "OKLAHOMA HEALTH CARE AUTHORITY",
+      "amount": 8481123160.0,
+      "uei": "LHGLG1GVME61",
+      "recipient_id": "c020e954-2f7a-6afd-2e95-ade11248cfdd-C",
+      "source_url": "https://www.usaspending.gov/recipient/c020e954-2f7a-6afd-2e95-ade11248cfdd-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "DEPARTMENT OF HEALTH HUMAN SERVICES",
+      "amount": 8371691920.32,
+      "uei": "V1KXFRCQMGL5",
+      "recipient_id": "8768eab4-5d91-e1c3-aa52-8b409b390df7-C",
+      "source_url": "https://www.usaspending.gov/recipient/8768eab4-5d91-e1c3-aa52-8b409b390df7-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "DEPARTMENT OF SOCIAL SERVICES CONNECTICUT",
+      "amount": 7749625568.66,
+      "uei": "NZMLYKS24FW3",
+      "recipient_id": "b8fb4d90-184d-263d-6ff5-63677d1d4641-C",
+      "source_url": "https://www.usaspending.gov/recipient/b8fb4d90-184d-263d-6ff5-63677d1d4641-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "DEPARTMENT OF EDUCATION CALIFORNIA",
+      "amount": 7435578774.13,
+      "uei": "HWECY7CDW9Y7",
+      "recipient_id": "2ab0e4a1-2761-2380-7a3d-9f54f1ceaaf5-C",
+      "source_url": "https://www.usaspending.gov/recipient/2ab0e4a1-2761-2380-7a3d-9f54f1ceaaf5-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "HUMAN SERVICES, ARKANSAS DEPARTMENT OF",
+      "amount": 7184944685.0,
+      "uei": "J23JDJBMLCU3",
+      "recipient_id": "0285e57b-f554-3065-488f-550207900cb6-C",
+      "source_url": "https://www.usaspending.gov/recipient/0285e57b-f554-3065-488f-550207900cb6-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "IA DEPARTMENT OF HUMAN SERVICES",
+      "amount": 6816402502.63,
+      "uei": "Q7P9B28J8BY4",
+      "recipient_id": "4b731bf8-5172-c817-b801-2c97f1eac837-C",
+      "source_url": "https://www.usaspending.gov/recipient/4b731bf8-5172-c817-b801-2c97f1eac837-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "ALABAMA MEDICAID AGENCY",
+      "amount": 6707431142.0,
+      "uei": "YW1KQLMLHM16",
+      "recipient_id": "af2c59a2-69f1-a3c3-f045-17601ad59df9-C",
+      "source_url": "https://www.usaspending.gov/recipient/af2c59a2-69f1-a3c3-f045-17601ad59df9-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "NEVADA DEPARTMENT OF HUMAN SERVICES",
+      "amount": 6434985037.2,
+      "uei": "EN3NUE2UEUY3",
+      "recipient_id": "7ca5a970-7308-52a5-57b7-8006057373a6-C",
+      "source_url": "https://www.usaspending.gov/recipient/7ca5a970-7308-52a5-57b7-8006057373a6-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "MISSISSIPPI DIVISION OF MEDICAID",
+      "amount": 6285607319.0,
+      "uei": "LPLVDHX9D2E1",
+      "recipient_id": "582b98c9-29ea-ce05-e693-3222e3a9394e-C",
+      "source_url": "https://www.usaspending.gov/recipient/582b98c9-29ea-ce05-e693-3222e3a9394e-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "HEALTH AND HUMAN RESOURCES, WEST VIRGINIA DEPARTMENT OF",
+      "amount": 5671038675.45,
+      "uei": "QNGXLCD91XM3",
+      "recipient_id": "b444f4f7-9dd2-8c3d-d3a4-f9db339be60a-C",
+      "source_url": "https://www.usaspending.gov/recipient/b444f4f7-9dd2-8c3d-d3a4-f9db339be60a-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "DEPARTMENT OF TRANSPORTATION CALIFORNIA",
+      "amount": 5373241511.42,
+      "uei": "UK66CLD4DX71",
+      "recipient_id": "96835974-d068-a460-18f6-f7ffe322d778-C",
+      "source_url": "https://www.usaspending.gov/recipient/96835974-d068-a460-18f6-f7ffe322d778-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "NATIONAL RAILROAD PASSENGER CORPORATION",
+      "amount": 5188187933.58,
+      "uei": "M22USH2CHRG1",
+      "recipient_id": "1c016378-9f72-add6-5e1e-143336fcfd85-C",
+      "source_url": "https://www.usaspending.gov/recipient/1c016378-9f72-add6-5e1e-143336fcfd85-C/latest",
+      "kind": "grant"
+    },
+    {
+      "name": "KANSAS DEPARTMENT OF HEALTH & ENVIRONMENT",
+      "amount": 5119348691.7,
+      "uei": "CGSTLVM57LM5",
+      "recipient_id": "a979b72d-405b-9084-547e-f9999b3d7f25-C",
+      "source_url": "https://www.usaspending.gov/recipient/a979b72d-405b-9084-547e-f9999b3d7f25-C/latest",
+      "kind": "grant"
+    }
+  ],
+  "infrastructure": [
+    {
+      "name": "DEPARTMENT OF TRANSPORTATION CALIFORNIA",
+      "amount": 5373241511.42,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "NATIONAL RAILROAD PASSENGER CORPORATION",
+      "amount": 5188187933.58,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "TEXAS DEPARTMENT OF TRANSPORTATION",
+      "amount": 5008634806.7,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "TRANSPORTATION NORTH CAROLINA DEPARTMENT",
+      "amount": 3181339096.0,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "PENNSYLVANIA DEPARTMENT OF TRANSPORTATION",
+      "amount": 2527320136.17,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "METROPOLITAN TRANSPORTATION AUTHORITY",
+      "amount": 2391197990.0,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "OHIO DEPARTMENT OF TRANSPORTATION",
+      "amount": 2383450997.59,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "MINNESOTA DEPARTMENT OF TRANSPORTATION",
+      "amount": 2196291890.35,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "DEPARTMENT OF TRANSPORTATION NEW YORK",
+      "amount": 1972120337.55,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "STATE OF FLORIDA DEPARTMENT OF TRANSPORTATION",
+      "amount": 1952291080.87,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "ILLINOIS DEPARTMENT OF TRANSPORTATION",
+      "amount": 1920920956.23,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "GEORGIA DEPARTMENT OF TRANSPORTATION",
+      "amount": 1722127850.59,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "DEPARTMENT OF TRANSPORTATION CONNECTICUT",
+      "amount": 1435605210.11,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "TRANSPORTATION, MICHIGAN DEPARTMENT OF",
+      "amount": 1322115351.21,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "MISSOURI DEPARTMENT OF TRANSPORTATION",
+      "amount": 1101860853.57,
+      "uei": null,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "GATEWAY DEVELOPMENT COMMISSION",
+      "amount": 2200000000.0,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": false,
+      "description": "APPLICATION PURPOSE: THE PURPOSE IS TO CONSTRUCT THE HUDSON TUNNEL PROJECT (HTP).; ACTIVITIES PERFORMED: THE HTP INCLUDES THREE ELEMENTS: 1) THE CONSTRUCTION OF A NEW HUDSON RIVER TUNNEL BETWEEN NEW YORK AND NEW JERSEY; 2) THE REHABILITATION OF THE EXISTING NORTH RIVER TUNNEL UNDER THE HUDSON RIVER; AND 3) LONG ISLAND RAIL ROAD (LIRR) EMERGENCY SERVICES BUILDING (ESB) UTILITY RELOCATION EARLY WORK",
+      "award_id": "NY-2024-015",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "DEPARTMENT OF ECONOMIC DEVELOPMENT MISSOURI",
+      "amount": 1735323221.0,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "description": "THE BEAD PROGRAM PROVIDES FEDERAL FUNDING FOR GRANTS TO STATES AND TERRITORIES FOR BROADBAND DEPLOYMENT ACTIVITIES. THE PROGRAM'S PRINCIPAL FOCUS IS DEPLOYING BROADBAND INFRASTRUCTURE TO UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS. THE PROPOSED PROJECT INCLUDES THE FOLLOWING ACTIVITIES: 1) LAST-MILE BROADBAND DEPLOYMENT PROJECTS; 2) PROGRAMMATIC ACTIVITIES ASSOCIATED WITH BEAD (E.G., CHALLENGE AN",
+      "award_id": "2920B275N",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "COUNTY OF MAUI",
+      "amount": 1639381000.0,
+      "agency": "Department of Housing and Urban Development",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HUD) AS AUTHORIZED UNDER TITLE I OF THE HOUSING AND COMMUNITY DEVELOPMENT ACT OF 1974, AS AMENDED. THE MAIN PURPOSE OF CDBG-DR FUNDS IS TO REBUILD DISASTER-IMPACT",
+      "award_id": "B-25-UU-15-0001",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "MICHIGAN DEPARTMENT OF LABOR AND ECONOMIC OPPORTUNITY",
+      "amount": 1559362479.52,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES: RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATIONS, AND PROCESSES COMMISSION H",
+      "award_id": "2620B109",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "DEPARTMENT OF INFORMATION TECHNOLOGY",
+      "amount": 1532999481.0,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.ACTIVITIES TO BE PERFORMED: THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES:  RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATION",
+      "award_id": "3720B087",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "DEPARTMENT OF COMMERCE NORTH CAROLINA",
+      "amount": 1428120000.0,
+      "agency": "Department of Housing and Urban Development",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HUD) AS AUTHORIZED UNDER TITLE I OF THE HOUSING AND COMMUNITY DEVELOPMENT ACT OF 1974, AS AMENDED. THE MAIN PURPOSE OF CDBG-DR FUNDS IS TO REBUILD DISASTER-IMPACT",
+      "award_id": "B-25-DU-37-0001",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "DEPARTMENT OF COMMUNITY & ECONOMIC DEVELOPMENT PENNSYLVANIA",
+      "amount": 1161778272.0,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES:  RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATIONS, AND PROCESSES COMMISSION ",
+      "award_id": "4220B085",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "COUNTY OF LEE",
+      "amount": 1107881000.0,
+      "agency": "Department of Housing and Urban Development",
+      "kind": "grant",
+      "theme": "infrastructure",
+      "government": true,
+      "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HUD) AS AUTHORIZED UNDER TITLE I OF THE HOUSING AND COMMUNITY DEVELOPMENT ACT OF 1974, AS AMENDED. THE MAIN PURPOSE OF CDBG-DR FUNDS IS TO REBUILD DISASTER-IMPACT",
+      "award_id": "B-23-UN-12-0002",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "HARRIS CORPORATION",
+      "amount": 959551819.86,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "RAYTHEON COMPANY",
+      "amount": 657159056.83,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "ROHDE & SCHWARZ USA, INC.",
+      "amount": 403216041.73,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "INDRA AIR TRAFFIC, INC.",
+      "amount": 383163395.49,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "PTSI MANAGED SERVICES INC",
+      "amount": 304598959.15,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "TOTE SERVICES, LLC",
+      "amount": 220490834.56,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "PERATON INC.",
+      "amount": 212075900.21,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "FREQUENTIS USA, INC",
+      "amount": 173037899.24,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "CDW GOVERNMENT LLC",
+      "amount": 156165330.29,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "THE MITRE CORPORATION",
+      "amount": 134746926.89,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "LEIDOS, INC.",
+      "amount": 130932445.19,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "L3HARRIS TECHNOLOGIES, INC.",
+      "amount": 127210796.87,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "SAAB INC",
+      "amount": 124476336.93,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "PATRIOT CONTRACT SERVICES, LLC",
+      "amount": 122129281.75,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "NOBLIS, INC.",
+      "amount": 120204578.73,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "JACOBS ENGINEERING GROUP INC.",
+      "amount": 50720149.84,
+      "uei": "LKTBLK9RBZ53",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/bb8c7e05-030c-2abc-d88e-7f565abbae82-C/latest"
+    },
+    {
+      "name": "GRANITE CONSTRUCTION COMPANY",
+      "amount": 20920600.52,
+      "uei": "VAYJNMM2KBE5",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/5c5c255f-88aa-e029-7b17-f53d64e0734a-C/latest"
+    },
+    {
+      "name": "AECOM TECHNICAL SERVICES, INC.",
+      "amount": 15708128.45,
+      "uei": "EPUXNLX5EYC4",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/5613b50e-28cb-41f8-331e-2fc18e08b0ae-C/latest"
+    },
+    {
+      "name": "KIMLEY-HORN AND ASSOCIATES INC",
+      "amount": 14563573.46,
+      "uei": "V8PKGG6NLKV6",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/03f18659-f2a7-dc7b-301f-8458166856c0-C/latest"
+    },
+    {
+      "name": "WSP USA INC.",
+      "amount": 14054531.28,
+      "uei": "YHN4DV1JJVF8",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/050c6167-b328-3b17-51aa-60babe9a0872-C/latest"
+    },
+    {
+      "name": "ATKINSREALIS USA INC",
+      "amount": 12389190.4,
+      "uei": "M9WDC4KT38X4",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/99609cf5-858b-285c-f7ca-42ffcc394d30-C/latest"
+    },
+    {
+      "name": "HDR ENGINEERING, INC.",
+      "amount": 9199082.99,
+      "uei": "KBCXMJ2WXRK7",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/d7c1b155-c532-02b4-25ab-33c9694225b0-C/latest"
+    },
+    {
+      "name": "STANTEC-VOLKERT-JMT A JV",
+      "amount": 4082741.62,
+      "uei": "R311HLSGNF23",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/fbc6c649-b7a3-e2a5-46c6-c124f9736126-C/latest"
+    },
+    {
+      "name": "TRANSYSTEMS CORPORATION",
+      "amount": 3525581.32,
+      "uei": "M3QZCWH5LB14",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/e275161f-1b46-9768-6214-a31e35d290ca-C/latest"
+    },
+    {
+      "name": "CDM SMITH INC.",
+      "amount": 2147412.66,
+      "uei": "SK8BJTEP5KB3",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/d09c1e13-e6ec-2248-a945-cd3cccb974d5-C/latest"
+    },
+    {
+      "name": "MICHAEL BAKER INTERNATIONAL, INC.",
+      "amount": 1985101.68,
+      "uei": "FJQMSBGAVSR1",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/1d98d730-6c96-cbe9-38c5-569554217d6c-C/latest"
+    },
+    {
+      "name": "HNTB CORPORATION",
+      "amount": 1255703.13,
+      "uei": "RHXDZZEKQ3X7",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "theme": "infrastructure",
+      "government": false,
+      "source_url": "https://www.usaspending.gov/recipient/547964e8-7535-74a5-cdc5-0c729109d32d-C/latest"
+    }
+  ],
+  "retail_crime": [
+    {
+      "name": "ALSIP VILLAGE OF",
+      "amount": 372000.0,
+      "agency": "Department of Justice",
+      "kind": "grant",
+      "theme": "retail-crime",
+      "government": true,
+      "description": "THE PURPOSE OF THIS PROJECT IS TO IMPROVE THE FUNCTIONING OF THE ALSIP POLICE DEPARTMENT BY ADVANCING TECHNOLOGY UPGRADES. THIS WILL ALLOW THE ALSIP POLICE DEPARTMENT TO RESPOND, INVESTIGATE, AND APPREHEND OFFENDERS FOR ORGANIZED RETAIL CRIME AND HUMAN TRAFFICKING. THE VILLAGE OF ALSIP SPANS APPROXIMATELY 6.5 MILES AND SERVES A POPULATION OF 19,063 ACCORDING TO THE 2020 CENSUS(U.S CENSUS BUREAU, 2020). THE VILLAGE ALSO HOSTS AN ENTRANCE AND EXIT RAMP TO THE I-294 EXPRESSWAY, FIVE HOTELS, AND SEV",
+      "award_id": "15PBJA24GG00137BRND",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "DEPARTMENT OF STATE POLICE MICHIGAN",
+      "amount": 323365.0,
+      "agency": "Department of Justice",
+      "kind": "grant",
+      "theme": "retail-crime",
+      "government": true,
+      "description": "IN OCTOBER 2022, THE MICHIGAN STATE POLICE (MSP) AND THE MICHIGAN ATTORNEY GENERALS OFFICE (MIAG) CREATED THE FOCUSED ORGANIZED RETAIL CRIMES ENFORCEMENT TEAM (TASK FORCE). TASK FORCE INVESTIGATORS PURSUED LARGE SCALE ORGANIZED RETAIL CRIME (ORC) GROUPS THAT PRIMARILY TARGETED RETAIL OUTLETS IN LARGE URBAN CENTERS IN THE STATE OF MICHIGAN. AS THE TASK FORCE EVOLVED IT BEGAN TO ENCOUNTER LARGE SCALE INTELLECTUAL PROPERTY CRIME (IPC)\n\n IN EARLY 2023, THE TASK FORCE BEGAN TO WORK CLOSELY WITH THREE",
+      "award_id": "15PBJA24GG02399INTE",
+      "source_url": "https://www.usaspending.gov/"
+    },
+    {
+      "name": "CITY OF SANTA MONICA",
+      "amount": 44021.0,
+      "agency": "Department of Justice",
+      "kind": "grant",
+      "theme": "retail-crime",
+      "government": true,
+      "description": "THEJUSTICE ASSISTANT GRANT (JAG) PROGRAM, ONCE ALLOCATED TO SANTA MONICA, WILL BE USED TO FUND OVERTIME SPECIFICALLY FOR THE NEWLY ESTABLISHED REAL TIME CRIME CENTER (RTCC). THE FOCUS IS AIMED TO CATCH-UP AND SURPASS THE ORGANIZED RETAIL THEFT (ORT) GROUPS WHO SEEK TO INCREASE UTILIZATION OF TECHNOLOGY TO ENHANCE THE SOPHISTICATION AND EFFICACY OF THEIR OPERATIONS.\n\nTHE CITY OF SANTA MONICA WILL UTILIZE FY2024 JAG DOLLARS TO FUND OVERTIME, SPECIFICALLY FOR THE NEWLY ESTABLISHED REAL TIME CRIME C",
+      "award_id": "15PBJA24GG05052JAGX",
+      "source_url": "https://www.usaspending.gov/"
+    }
+  ]
+}

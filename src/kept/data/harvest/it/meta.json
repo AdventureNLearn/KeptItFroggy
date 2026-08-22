@@ -1,0 +1,14 @@
+{
+  "iso2": "it",
+  "name": "Italy",
+  "chamber": "Camera dei Deputati",
+  "session": "XIX legislatura (2022–)",
+  "seats": 400,
+  "counts": {
+    "members": 400,
+    "sitting": 400
+  },
+  "roster_source": "https://www.wikidata.org/wiki/Q18558478",
+  "incomplete": false,
+  "note": "Currently sitting from Wikidata P39 with no end date. Party is profile, not the score."
+}

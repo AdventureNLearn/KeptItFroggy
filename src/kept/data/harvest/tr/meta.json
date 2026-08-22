@@ -1,0 +1,14 @@
+{
+  "iso2": "tr",
+  "name": "Türkiye",
+  "chamber": "Grand National Assembly",
+  "session": "28th term, 4th legislative year",
+  "seats": 0,
+  "counts": {
+    "members": 591,
+    "sitting": 591
+  },
+  "roster_source": "https://www.tbmm.gov.tr/milletvekili/AllList",
+  "incomplete": false,
+  "note": "Currently sitting 28th-term TBMM deputies from tbmm.gov.tr AllList. Vacancies not padded. Party is profile, not the score."
+}

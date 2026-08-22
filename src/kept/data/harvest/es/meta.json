@@ -1,0 +1,14 @@
+{
+  "iso2": "es",
+  "name": "Spain",
+  "chamber": "Congreso de los Diputados",
+  "session": "XV Legislatura (2023–)",
+  "seats": 350,
+  "counts": {
+    "members": 350,
+    "sitting": 350
+  },
+  "roster_source": "https://www.congreso.es/webpublica/opendata/diputados/DiputadosActivos__20260820050006.json",
+  "incomplete": false,
+  "note": "Currently sitting deputies from Congreso open data DiputadosActivos. Party is profile, not the score."
+}

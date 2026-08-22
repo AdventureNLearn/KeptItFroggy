@@ -1,0 +1,2647 @@
+{
+  "iso2": "us",
+  "source_url": "https://lda.gov/api/v1/",
+  "retrieved": "2026-08-21",
+  "year": 2026,
+  "incomplete": true,
+  "note": "Partial LDA crawl: 900 Q2 2026 quarterly activity reports (LD-2 client names as filed) and 141 LD-203 contribution reports with items. A client is not attached to a Representative. LD-203 honorees attach only when the honoree name uniquely matches a sitting House member. Senate payees skipped. Not the full register.",
+  "filings_ld2": 900,
+  "filings_ld203": 141,
+  "unique_clients": 890,
+  "honorees_matched": 114,
+  "items": [
+    {
+      "name": "LUMEN TECHNOLOGIES, INC.",
+      "amount": 740000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Telecommunications"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/2c17a3f9-8b3a-4d3d-b0ca-642b60899a6a/print/"
+    },
+    {
+      "name": "MEDITERRANEAN SHIPPING COMPANY (USA) INC.",
+      "amount": 300000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Trade (domestic/foreign)",
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/a356c2b7-69eb-4683-8c13-d9a1091d1ad2/print/"
+    },
+    {
+      "name": "TRULIEVE CANNABIS CORP.",
+      "amount": 300000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Banking"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/3cefe2d4-8e0c-4fbe-9cc6-8927bf873b59/print/"
+    },
+    {
+      "name": "JUMP CRYPTO HOLDINGS LLC",
+      "amount": 290000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Financial Institutions/Investments/Securities",
+        "Taxation/Internal Revenue Code"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/0b9d3371-b370-480b-a72d-e6636ade5fd9/print/"
+    },
+    {
+      "name": "SASOL CHEMICALS USA LLC",
+      "amount": 260000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Energy/Nuclear"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/3e4cb826-9c69-4f7c-9654-41915d2298f8/print/"
+    },
+    {
+      "name": "LEADING BUILDERS OF AMERICA",
+      "amount": 250000.0,
+      "filings": 2,
+      "house": true,
+      "issues": [
+        "Banking",
+        "Budget/Appropriations",
+        "Clean Air and Water (quality)",
+        "Energy/Nuclear",
+        "Housing",
+        "Immigration",
+        "Labor Issues/Antitrust/Workplace",
+        "Taxation/Internal Revenue Code"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/bdfd6776-0143-4e83-bca6-e003fce98471/print/"
+    },
+    {
+      "name": "CONNECTIONS HEALTH SOLUTIONS",
+      "amount": 230000.0,
+      "filings": 2,
+      "house": true,
+      "issues": [
+        "Health Issues",
+        "Medicare/Medicaid"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/1f3e6f7d-8b17-440f-9f98-727d489e9349/print/"
+    },
+    {
+      "name": "HACKENSACK MERIDIAN HEALTH",
+      "amount": 230000.0,
+      "filings": 2,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Education",
+        "Health Issues",
+        "Immigration",
+        "Medicare/Medicaid",
+        "Pharmacy",
+        "Science/Technology"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/bdb100a9-5197-4ef4-894c-512cbb51cf24/print/"
+    },
+    {
+      "name": "MIDSIZED BIOTECH ALLIANCE OF AMERICA (MBAA)",
+      "amount": 230000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Medicare/Medicaid",
+        "Pharmacy"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/92bb14fa-bc92-4728-b649-884b933ad40d/print/"
+    },
+    {
+      "name": "RIVIAN AUTOMOTIVE, LLC",
+      "amount": 220000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Automotive Industry",
+        "Manufacturing",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/f1d65151-70d0-4ce6-aa1c-3b32c5023921/print/"
+    },
+    {
+      "name": "ROBOTIC RESEARCH OPCO, LLC (DBA FORTERRA)",
+      "amount": 210000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Defense",
+        "Homeland Security",
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/3c1e585b-8232-45e5-bb6b-762b76f39c2f/print/"
+    },
+    {
+      "name": "AMERICAN AIRLINES, INC.",
+      "amount": 200000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Aviation/Airlines/Airports",
+        "Budget/Appropriations"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/233bde38-31d9-48f2-8fff-79858c05051a/print/"
+    },
+    {
+      "name": "INSPIRE BRANDS, INC.",
+      "amount": 170000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Labor Issues/Antitrust/Workplace",
+        "Taxation/Internal Revenue Code",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/55d29a99-cb9e-4fb4-ac20-e410c08ded77/print/"
+    },
+    {
+      "name": "THE UNIVERSITY OF FLORIDA BOARD OF TRUSTEES",
+      "amount": 160000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Defense",
+        "Education",
+        "Health Issues",
+        "Immigration",
+        "Medical/Disease Research/Clinical Labs",
+        "Science/Technology",
+        "Small Business"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/9c4e8ef3-9df7-4e68-99af-410a9f7a3d74/print/"
+    },
+    {
+      "name": "BICYCLE THERAPEUTICS",
+      "amount": 150000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Health Issues",
+        "Pharmacy"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/73c3c6e4-0bf2-46cc-afc6-30ab22956f70/print/"
+    },
+    {
+      "name": "WIKIMEDIA FOUNDATION, INC.",
+      "amount": 150000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Science/Technology"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/8aff30bf-024e-4ca8-a93c-e313d4302a88/print/"
+    },
+    {
+      "name": "AIRPORTS FOR THE USVI",
+      "amount": 150000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Homeland Security"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/f8457ac9-d393-4a8c-949f-ab8f82e59aa6/print/"
+    },
+    {
+      "name": "LAW OFFICE OF MICHAEL R. DAVIS, LLC D/B/A/ MRDLAW (OBO DEEP MILE NETWORKS, LLC)",
+      "amount": 150000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [],
+      "source_url": "https://lda.gov/filings/public/filing/1f44c79c-f1da-4a7d-8019-4c5c78569ae9/print/"
+    },
+    {
+      "name": "AMERICAN FIDELITY CORPORATION",
+      "amount": 150000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Taxation/Internal Revenue Code"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/7c8da572-7706-4ab3-90e9-131d2a553e09/print/"
+    },
+    {
+      "name": "AMERICAN COLLEGE OF CLINICAL PHARMACY",
+      "amount": 144981.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Education",
+        "Health Issues",
+        "Medical/Disease Research/Clinical Labs",
+        "Medicare/Medicaid",
+        "Pharmacy"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/c3f3fd1b-b246-4382-9e81-ec1248d89e9a/print/"
+    },
+    {
+      "name": "ALKERMES, INC.",
+      "amount": 140000.0,
+      "filings": 2,
+      "house": true,
+      "issues": [
+        "Medicare/Medicaid",
+        "Pharmacy"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/29a1f11a-d0e7-457c-90c9-e999a1ff4b84/print/"
+    },
+    {
+      "name": "CONSEJO COORDINADOR EMPRESARIAL",
+      "amount": 140000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/5c9fb29b-d1e6-4ebe-899b-8b645e1e2ab8/print/"
+    },
+    {
+      "name": "OCCIDENTAL PETROLEUM CORPORATION",
+      "amount": 140000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [
+        "Energy/Nuclear",
+        "Taxation/Internal Revenue Code"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/72d1c374-799e-4562-be6d-c0d1d27f6e65/print/"
+    },
+    {
+      "name": "INTERNATIONAL CODE COUNCIL (ICC)",
+      "amount": 140000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Copyright/Patent/Trademark",
+        "Disaster Planning/Emergencies",
+        "Housing"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/d9f2ea97-3d52-477a-898a-908708650583/print/"
+    },
+    {
+      "name": "INTERNATIONAL ALLIANCE OF THEATRICAL STAGE EMPLOYEES",
+      "amount": 135000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Arts/Entertainment",
+        "Budget/Appropriations",
+        "Copyright/Patent/Trademark",
+        "Health Issues",
+        "Labor Issues/Antitrust/Workplace",
+        "Retirement",
+        "Taxation/Internal Revenue Code",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/3bc5f2b8-fc5a-4ab0-905c-6c170275ffd2/print/"
+    },
+    {
+      "name": "CORETSU INC.",
+      "amount": 130000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Government Issues"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/9a416bdb-7068-43e3-9780-3150f4f5bd08/print/"
+    },
+    {
+      "name": "DIRECT CHASSISLINK, INC.",
+      "amount": 125959.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/315496c9-cbde-4e5a-921c-38b3e7d1198e/print/"
+    },
+    {
+      "name": "CAPE",
+      "amount": 120000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [
+        "Defense"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/f73ccf5a-76a0-474d-a210-96de082fcec2/print/"
+    },
+    {
+      "name": "IVANHOE ATLANTIC (FORMERLY HIGH POWER EXPLORATION INC.)",
+      "amount": 120000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Natural Resources"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/de6b736d-015f-4859-b3c4-569023a4c254/print/"
+    },
+    {
+      "name": "W. L. GORE & ASSOCIATES, INC.",
+      "amount": 120000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Environment/Superfund"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/e9b5e324-d886-4795-8701-de8fb4c5a939/print/"
+    },
+    {
+      "name": "ANCHOR LABS, INC.",
+      "amount": 120000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Banking",
+        "Financial Institutions/Investments/Securities",
+        "Taxation/Internal Revenue Code"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/4a44fb98-fb40-4296-94d6-7b6f89f20ca7/print/"
+    },
+    {
+      "name": "ASTRO MECHANICA",
+      "amount": 115000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Aerospace",
+        "Aviation/Airlines/Airports",
+        "Defense"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/b117ec39-cf9e-4add-bd33-10d2c0ad06e3/print/"
+    },
+    {
+      "name": "UNION PACIFIC RAILROAD COMPANY",
+      "amount": 110000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Railroads"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/872eabac-7544-4154-baa2-8f1bb2be32eb/print/"
+    },
+    {
+      "name": "CARNIVAL CORPORATION",
+      "amount": 110000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Energy/Nuclear",
+        "Taxation/Internal Revenue Code",
+        "Travel/Tourism"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/5416a1ac-59c9-4443-a590-a7bdcb2632c6/print/"
+    },
+    {
+      "name": "HERMEUS CORP.",
+      "amount": 105000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Aerospace",
+        "Aviation/Airlines/Airports",
+        "Defense",
+        "Government Issues",
+        "Science/Technology",
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/be2079b7-7f84-40e3-b9a9-6e38bdf8cd6c/print/"
+    },
+    {
+      "name": "ASTRANIS SPACE TECHNOLOGIES, INC.",
+      "amount": 105000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Aerospace"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/c123d504-cd98-45da-94eb-d17a2c2a80fd/print/"
+    },
+    {
+      "name": "LEGO SYSTEMS, INC.",
+      "amount": 100000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Consumer Issues/Safety/Products",
+        "Education",
+        "Environment/Superfund",
+        "Science/Technology",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/7fc0dc4d-fc76-4c61-8baf-d004f40bef38/print/"
+    },
+    {
+      "name": "PHARMACEUTICAL RESEARCH AND MANUFACTURERS OF AMERICA",
+      "amount": 90000.0,
+      "filings": 2,
+      "house": true,
+      "issues": [
+        "Health Issues",
+        "Pharmacy",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/aa3eb538-0c20-4355-8a76-28e9975067d0/print/"
+    },
+    {
+      "name": "LOUISIANA ENERGY SERVICES, LLC DBA URENCO USA",
+      "amount": 90000.0,
+      "filings": 2,
+      "house": true,
+      "issues": [
+        "Energy/Nuclear",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/780a059c-d6ae-43e5-8a34-3657fb137360/print/"
+    },
+    {
+      "name": "HIGHLAND ELECTRIC FLEETS, INC.",
+      "amount": 90000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/a119ea9c-bc4b-4971-b5d6-245fc892db8d/print/"
+    },
+    {
+      "name": "TETRA PAK, INC.",
+      "amount": 90000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Environment/Superfund",
+        "Tariff (miscellaneous tariff bills)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/97fbf2c8-5c93-4d32-b49c-5e3504aaaeb4/print/"
+    },
+    {
+      "name": "NORSK HYDRO USA, LLC",
+      "amount": 90000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Energy/Nuclear",
+        "Labor Issues/Antitrust/Workplace",
+        "Taxation/Internal Revenue Code",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/e29283c7-ff9c-4551-93dc-4f91e8a79191/print/"
+    },
+    {
+      "name": "DREXEL UNIVERSITY",
+      "amount": 90000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Defense",
+        "Education",
+        "Government Issues",
+        "Medicare/Medicaid"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/0afbdeb3-d306-40dd-9d78-c3adfd67912f/print/"
+    },
+    {
+      "name": "FUTURE OF LIFE INSTITUTE",
+      "amount": 90000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Science/Technology"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/397a27b9-8651-40fb-97fb-82ad91cd560c/print/"
+    },
+    {
+      "name": "BIONTECH US INC.",
+      "amount": 90000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [
+        "Government Issues"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/b828e958-9c23-45f8-86e8-0003ef294229/print/"
+    },
+    {
+      "name": "EARLY WARNING SERVICES, LLC",
+      "amount": 90000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Banking",
+        "Financial Institutions/Investments/Securities",
+        "Science/Technology"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/1d5c77d2-8158-426b-bbf9-ea06e964f3e3/print/"
+    },
+    {
+      "name": "PALANTIR",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Science/Technology"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/8b2c5d49-8aad-454d-aaa8-e26752eb9bc8/print/"
+    },
+    {
+      "name": "CLIMBING KITES LLC",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Agriculture",
+        "Beverage Industry",
+        "Budget/Appropriations",
+        "Food Industry (safety, labeling, etc.)",
+        "Health Issues"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/327dd03c-3956-4b88-bd04-5265ec83253b/print/"
+    },
+    {
+      "name": "BULLISH GLOBAL",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Financial Institutions/Investments/Securities"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/cf06a0d2-5789-457b-a3ef-15a3a305e3bf/print/"
+    },
+    {
+      "name": "HILLPOINTE, LLC",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Housing"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/a070d927-ed4d-4910-99de-473cd52c112f/print/"
+    },
+    {
+      "name": "INGEVITY CORPORATION",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [
+        "Agriculture",
+        "Chemicals/Chemical Industry",
+        "Clean Air and Water (quality)",
+        "Roads/Highway"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/4331b1ef-50a8-4dd9-abf0-1809a499115b/print/"
+    },
+    {
+      "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION (SAIC)",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Science/Technology",
+        "Veterans"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/6c2e9ae7-459d-45c2-89c1-1ac470076715/print/"
+    },
+    {
+      "name": "INGERSOLL RAND INC.",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Energy/Nuclear",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/2264e6ed-860f-4730-98da-1d594f6746e1/print/"
+    },
+    {
+      "name": "FEDEX CORPORATION",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Taxation/Internal Revenue Code",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/0d21e9d2-57fd-43ac-8a81-31c9e3feb309/print/"
+    },
+    {
+      "name": "ABBVIE INC.",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Health Issues",
+        "Taxation/Internal Revenue Code"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/d3f79ead-efa8-4585-9725-341ed6f72c3a/print/"
+    },
+    {
+      "name": "NATIONAL ASSOCIATION OF HOME BUILDERS",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Clean Air and Water (quality)",
+        "Energy/Nuclear",
+        "Environment/Superfund",
+        "Housing",
+        "Labor Issues/Antitrust/Workplace",
+        "Taxation/Internal Revenue Code",
+        "Trade (domestic/foreign)"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/ee367810-ab85-4b43-9f7d-89bf55e654c3/print/"
+    },
+    {
+      "name": "SALLIE MAE BANK",
+      "amount": 80000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Education"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/8104482e-0664-4d24-9d26-31d4b9b79794/print/"
+    },
+    {
+      "name": "CAREFIRST BLUECROSS BLUESHIELD",
+      "amount": 78000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Insurance"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/8b87423e-1182-45bd-801f-383b162836f5/print/"
+    },
+    {
+      "name": "B&H FOTO & ELECTRONICS CORP",
+      "amount": 75000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/beafcbb3-512e-4249-86d1-f820b25f6180/print/"
+    },
+    {
+      "name": "WORLD DOG ALLIANCE",
+      "amount": 75000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Agriculture",
+        "Animals",
+        "Budget/Appropriations"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/ae765a4b-ec7a-4829-a39d-1a52c751cada/print/"
+    },
+    {
+      "name": "?C3.AI, INC.",
+      "amount": 75000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Defense"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/5daf7171-2b82-4270-bf8e-217064b6684d/print/"
+    },
+    {
+      "name": "CONSUMER REPORTS, INC.",
+      "amount": 75000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [
+        "Budget/Appropriations"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/e19d934a-d6e7-43e0-a8c5-f2b7c2847613/print/"
+    },
+    {
+      "name": "TIKTOK USDS JOINT VENTURE LLC",
+      "amount": 75000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Communications/Broadcasting/Radio/TV"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/ea9fe1c2-8acc-43a0-afa0-baaf9c0b31fe/print/"
+    },
+    {
+      "name": "TIKTOK INC.",
+      "amount": 75000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Telecommunications"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/48b31fea-ace9-477f-b490-e0dbdbab8646/print/"
+    },
+    {
+      "name": "NATIONAL POTATO COUNCIL",
+      "amount": 72500.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Agriculture",
+        "Budget/Appropriations",
+        "Environment/Superfund",
+        "Food Industry (safety, labeling, etc.)",
+        "Immigration",
+        "Taxation/Internal Revenue Code",
+        "Trade (domestic/foreign)",
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/c2c64b33-f111-48b4-bf04-8e3cab719208/print/"
+    },
+    {
+      "name": "SKYRYSE, INC.",
+      "amount": 70000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Aviation/Airlines/Airports",
+        "Budget/Appropriations",
+        "Defense"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/46ff1afd-0409-4300-956a-4d31c315df33/print/"
+    },
+    {
+      "name": "PANTHEON DATA (FKA THE KENIFIC GROUP)",
+      "amount": 70000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/538f2eb7-e901-479e-81e6-5999d8baef70/print/"
+    },
+    {
+      "name": "CONSERVATIVES FOR PROPERTY RIGHTS",
+      "amount": 70000.0,
+      "filings": 1,
+      "house": false,
+      "issues": [],
+      "source_url": "https://lda.gov/filings/public/filing/6e19df92-aef7-4ef1-bb0d-d346d3fffcae/print/"
+    },
+    {
+      "name": "DELTA COUNCIL",
+      "amount": 67603.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Agriculture",
+        "Budget/Appropriations"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/4fa64a06-c13c-4cc3-8bf5-6488a1b75a1b/print/"
+    },
+    {
+      "name": "CLEARPATH ACTION FOR CONSERVATIVE CLEAN ENERGY, INC.",
+      "amount": 65000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Energy/Nuclear"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/988c744a-9a50-44e9-be66-a6f23e715463/print/"
+    },
+    {
+      "name": "AMERICAN CHIROPRACTIC ASSOCIATION",
+      "amount": 63025.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Defense",
+        "Health Issues",
+        "Medicare/Medicaid",
+        "Veterans"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/878e631d-fe73-4140-8576-4c87ecb58756/print/"
+    },
+    {
+      "name": "COMCAST CORPORATION",
+      "amount": 60000.0,
+      "filings": 2,
+      "house": true,
+      "issues": [
+        "Consumer Issues/Safety/Products",
+        "Taxation/Internal Revenue Code",
+        "Telecommunications"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/5780ae9b-ab9a-4df2-b240-d154eef9c35b/print/"
+    },
+    {
+      "name": "INVIVYD, INC.",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Health Issues",
+        "Manufacturing"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/4fe21f5a-a8c6-478e-ab25-923bbc007d15/print/"
+    },
+    {
+      "name": "UNIVERSITY OF KANSAS",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Education",
+        "Sports/Athletics"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/39ea8e70-93ef-47a9-ae7e-3179575499e4/print/"
+    },
+    {
+      "name": "PASCUA YAQUI TRIBE",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Indian/Native American Affairs"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/c3e42784-0f4f-4fb8-9457-ef9964587f51/print/"
+    },
+    {
+      "name": "CTIA-THE WIRELESS ASSOCIATION",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Telecommunications"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/8890bd86-6458-4ec0-b092-93d19a48b676/print/"
+    },
+    {
+      "name": "IQVIA",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Health Issues",
+        "Medical/Disease Research/Clinical Labs",
+        "Pharmacy"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/4d1e3e17-a994-4e67-8f5b-4b319cc93dde/print/"
+    },
+    {
+      "name": "AEVEX AEROSPACE",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Defense"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/0b5c0318-dc79-4989-9902-1df5cf309537/print/"
+    },
+    {
+      "name": "BORDER TRADE ALLIANCE",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Trade (domestic/foreign)",
+        "Transportation"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/3523734e-ba11-40c0-a364-66408b4a517f/print/"
+    },
+    {
+      "name": "PLUMBING-HEATING-COOLING CONTRACTORS--NATIONAL ASSOCIATION",
+      "amount": 60000.0,
+      "filings": 1,
+      "house": true,
+      "issues": [
+        "Budget/Appropriations",
+        "Chemicals/Chemical Industry",
+        "Clean Air and Water (quality)",
+        "Education",
+        "Energy/Nuclear",
+        "Fuel/Gas/Oil",
+        "Labor Issues/Antitrust/Workplace",
+        "Urban Development/Municipalities"
+      ],
+      "source_url": "https://lda.gov/filings/public/filing/562acfd2-04ef-418a-83dd-e1b2d15d3fa2/print/"
+    }
+  ],
+  "issues": [
+    {
+      "code": "BUD",
+      "name": "Budget/Appropriations",
+      "filings": 201
+    },
+    {
+      "code": "HCR",
+      "name": "Health Issues",
+      "filings": 137
+    },
+    {
+      "code": "DEF",
+      "name": "Defense",
+      "filings": 118
+    },
+    {
+      "code": "TRA",
+      "name": "Transportation",
+      "filings": 82
+    },
+    {
+      "code": "MMM",
+      "name": "Medicare/Medicaid",
+      "filings": 64
+    },
+    {
+      "code": "TRD",
+      "name": "Trade (domestic/foreign)",
+      "filings": 60
+    },
+    {
+      "code": "ENG",
+      "name": "Energy/Nuclear",
+      "filings": 60
+    },
+    {
+      "code": "FOR",
+      "name": "Foreign Relations",
+      "filings": 59
+    },
+    {
+      "code": "TAX",
+      "name": "Taxation/Internal Revenue Code",
+      "filings": 59
+    },
+    {
+      "code": "FIN",
+      "name": "Financial Institutions/Investments/Securities",
+      "filings": 58
+    },
+    {
+      "code": "AGR",
+      "name": "Agriculture",
+      "filings": 49
+    },
+    {
+      "code": "EDU",
+      "name": "Education",
+      "filings": 45
+    },
+    {
+      "code": "NAT",
+      "name": "Natural Resources",
+      "filings": 36
+    },
+    {
+      "code": "SCI",
+      "name": "Science/Technology",
+      "filings": 36
+    },
+    {
+      "code": "LBR",
+      "name": "Labor Issues/Antitrust/Workplace",
+      "filings": 35
+    },
+    {
+      "code": "ENV",
+      "name": "Environment/Superfund",
+      "filings": 33
+    },
+    {
+      "code": "TEC",
+      "name": "Telecommunications",
+      "filings": 27
+    },
+    {
+      "code": "GOV",
+      "name": "Government Issues",
+      "filings": 24
+    },
+    {
+      "code": "PHA",
+      "name": "Pharmacy",
+      "filings": 24
+    },
+    {
+      "code": "HOM",
+      "name": "Homeland Security",
+      "filings": 23
+    },
+    {
+      "code": "BAN",
+      "name": "Banking",
+      "filings": 19
+    },
+    {
+      "code": "HOU",
+      "name": "Housing",
+      "filings": 18
+    },
+    {
+      "code": "LAW",
+      "name": "Law Enforcement/Crime/Criminal Justice",
+      "filings": 17
+    },
+    {
+      "code": "ECN",
+      "name": "Economics/Economic Development",
+      "filings": 17
+    }
+  ],
+  "members": [
+    {
+      "member_name": "Mike Flood",
+      "member_id": "F000474",
+      "amount": 46000.0,
+      "filings": 11,
+      "registrants": [
+        {
+          "name": "THE MAJORITY GROUP, LLC",
+          "amount": 46000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/efa9d323-7005-40ba-b9e3-bb6fb7959547/print/"
+    },
+    {
+      "member_name": "Katherine M. Clark",
+      "member_id": "C001101",
+      "amount": 21500.0,
+      "filings": 5,
+      "registrants": [
+        {
+          "name": "INTEL CORPORATION",
+          "amount": 8500.0
+        },
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 8500.0
+        },
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 3500.0
+        },
+        {
+          "name": "PHARMACEUTICAL RESEARCH AND MANUFACTURERS OF AMERICA",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Jeff Crank",
+      "member_id": "C001137",
+      "amount": 14500.0,
+      "filings": 9,
+      "registrants": [
+        {
+          "name": "KELLOGG, BROWN AND ROOT (KBR)",
+          "amount": 14000.0
+        },
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5d313876-c8da-49e5-8c1f-308526a03024/print/"
+    },
+    {
+      "member_name": "Frank Pallone, Jr.",
+      "member_id": "P000034",
+      "amount": 12500.0,
+      "filings": 4,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 7000.0
+        },
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 5500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Mike Rogers",
+      "member_id": "R000575",
+      "amount": 10500.0,
+      "filings": 5,
+      "registrants": [
+        {
+          "name": "KELLOGG, BROWN AND ROOT (KBR)",
+          "amount": 10000.0
+        },
+        {
+          "name": "AMAZON.COM SERVICES LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/7cc3f203-2480-469d-9875-20ba5431c845/print/"
+    },
+    {
+      "member_name": "George Whitesides",
+      "member_id": "W000830",
+      "amount": 8000.0,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "VELOS",
+          "amount": 7000.0
+        },
+        {
+          "name": "BWX TECHNOLOGIES, INC.",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/65f7abe9-b835-46b0-a8e3-59a07d1a1f17/print/"
+    },
+    {
+      "member_name": "Adrian Smith",
+      "member_id": "S001172",
+      "amount": 7500.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "BRIGHTSPRING HEALTH SERVICES",
+          "amount": 5000.0
+        },
+        {
+          "name": "S-3 GROUP",
+          "amount": 2500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/fa8f8a4a-9f6d-4667-b5b5-21fb64d3ef06/print/"
+    },
+    {
+      "member_name": "Mike Johnson",
+      "member_id": "J000299",
+      "amount": 7500.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "K&L GATES, LLP",
+          "amount": 7500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/3f736156-cb86-4f47-95bd-44e5a239a07b/print/"
+    },
+    {
+      "member_name": "Jason Smith",
+      "member_id": "S001195",
+      "amount": 5000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "S-3 GROUP",
+          "amount": 4500.0
+        },
+        {
+          "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION (IBM)",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/4d2b2361-3d16-45f1-bce1-1061db42ca67/print/"
+    },
+    {
+      "member_name": "Lori Trahan",
+      "member_id": "T000482",
+      "amount": 4500.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 3500.0
+        },
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Steven Horsford",
+      "member_id": "H001066",
+      "amount": 4500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 4500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Ken Calvert",
+      "member_id": "C000059",
+      "amount": 4500.0,
+      "filings": 5,
+      "registrants": [
+        {
+          "name": "KELLOGG, BROWN AND ROOT (KBR)",
+          "amount": 4000.0
+        },
+        {
+          "name": "THE JACKSON GROUP, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/eb2fc5b7-74ee-4e34-95dc-3d77fcceca12/print/"
+    },
+    {
+      "member_name": "Ed Case",
+      "member_id": "C001055",
+      "amount": 4000.0,
+      "filings": 5,
+      "registrants": [
+        {
+          "name": "JOCELYN HONG & ASSOCIATES",
+          "amount": 3500.0
+        },
+        {
+          "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/84372ef5-e1e6-498b-ba62-238d0c108f85/print/"
+    },
+    {
+      "member_name": "Troy A. Carter",
+      "member_id": "C001125",
+      "amount": 4000.0,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "JONES WALKER, LLP",
+          "amount": 3000.0
+        },
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/6515321c-2b16-46da-b6f2-2a44a4f1efa8/print/"
+    },
+    {
+      "member_name": "Juan Ciscomani",
+      "member_id": "C001133",
+      "amount": 4000.0,
+      "filings": 8,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 4000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/493b3327-1cfc-4789-846e-19574d9060f8/print/"
+    },
+    {
+      "member_name": "Russell Fry",
+      "member_id": "F000478",
+      "amount": 4000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "THORN RUN PARTNERS",
+          "amount": 3500.0
+        },
+        {
+          "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/1a682ca8-4d1a-4f12-9eec-1c97d0c8ddd4/print/"
+    },
+    {
+      "member_name": "Trent Kelly",
+      "member_id": "K000388",
+      "amount": 4000.0,
+      "filings": 4,
+      "registrants": [
+        {
+          "name": "KELLOGG, BROWN AND ROOT (KBR)",
+          "amount": 4000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/ef25378f-38db-468f-b16d-6a13941e9b9c/print/"
+    },
+    {
+      "member_name": "Robert B. Aderholt",
+      "member_id": "A000055",
+      "amount": 4000.0,
+      "filings": 4,
+      "registrants": [
+        {
+          "name": "KELLOGG, BROWN AND ROOT (KBR)",
+          "amount": 4000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/ef25378f-38db-468f-b16d-6a13941e9b9c/print/"
+    },
+    {
+      "member_name": "Greg Stanton",
+      "member_id": "S001211",
+      "amount": 3500.0,
+      "filings": 6,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 2500.0
+        },
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/493b3327-1cfc-4789-846e-19574d9060f8/print/"
+    },
+    {
+      "member_name": "Mike Carey",
+      "member_id": "C001126",
+      "amount": 3500.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 3500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Kim Schrier",
+      "member_id": "S001216",
+      "amount": 3500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 3500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Suzan K. DelBene",
+      "member_id": "D000617",
+      "amount": 3500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 3500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Troy Balderson",
+      "member_id": "B001306",
+      "amount": 3500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "S-3 GROUP",
+          "amount": 3500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/1994203a-8fb5-49b6-8f7c-db0dad1b9ca6/print/"
+    },
+    {
+      "member_name": "Andy Harris",
+      "member_id": "H001052",
+      "amount": 3322.59,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "DISTILLED SPIRITS COUNCIL OF THE U.S., INC.",
+          "amount": 3322.59
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/8e2f6b78-afcd-44ba-b126-24f1982dd66c/print/"
+    },
+    {
+      "member_name": "Ritchie Torres",
+      "member_id": "T000486",
+      "amount": 3040.0,
+      "filings": 10,
+      "registrants": [
+        {
+          "name": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+          "amount": 3040.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/95d0dd44-7c26-4d0a-b761-2358f6f5898e/print/"
+    },
+    {
+      "member_name": "Adriano Espaillat",
+      "member_id": "E000297",
+      "amount": 2500.0,
+      "filings": 6,
+      "registrants": [
+        {
+          "name": "THE TRUSTEES OF COLUMBIA UNIVERSITY IN THE CITY OF NEW YORK",
+          "amount": 2500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/23977326-f720-4091-8a12-bb0c2ec54ae0/print/"
+    },
+    {
+      "member_name": "Diana DeGette",
+      "member_id": "D000197",
+      "amount": 2500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 2500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Linda T. Sánchez",
+      "member_id": "S001156",
+      "amount": 2500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 2500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Blake D. Moore",
+      "member_id": "M001213",
+      "amount": 2500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "S-3 GROUP",
+          "amount": 2500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/1994203a-8fb5-49b6-8f7c-db0dad1b9ca6/print/"
+    },
+    {
+      "member_name": "Adelita S. Grijalva",
+      "member_id": "G000606",
+      "amount": 2250.0,
+      "filings": 6,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 2250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/493b3327-1cfc-4789-846e-19574d9060f8/print/"
+    },
+    {
+      "member_name": "Brad Finstad",
+      "member_id": "F000475",
+      "amount": 2041.02,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 2041.02
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5d313876-c8da-49e5-8c1f-308526a03024/print/"
+    },
+    {
+      "member_name": "Kathy Castor",
+      "member_id": "C001066",
+      "amount": 2000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 1000.0
+        },
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Jeff Hurd",
+      "member_id": "H001100",
+      "amount": 2000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 2000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/493b3327-1cfc-4789-846e-19574d9060f8/print/"
+    },
+    {
+      "member_name": "Teresa Leger Fernandez",
+      "member_id": "L000273",
+      "amount": 2000.0,
+      "filings": 6,
+      "registrants": [
+        {
+          "name": "STEPHEN WARD CONSULTING, LLC",
+          "amount": 2000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/d99c1416-0d95-4fff-8b59-cc53ae5f3834/print/"
+    },
+    {
+      "member_name": "Scott H. Peters",
+      "member_id": "P000608",
+      "amount": 2000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 1500.0
+        },
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Brian K. Fitzpatrick",
+      "member_id": "F000466",
+      "amount": 2000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 2000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Rudy Yakym III",
+      "member_id": "Y000067",
+      "amount": 2000.0,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "AMAZON.COM SERVICES LLC",
+          "amount": 2000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/7032fc43-8009-4cbf-9828-9344bd7b1e9f/print/"
+    },
+    {
+      "member_name": "Adam Smith",
+      "member_id": "S000510",
+      "amount": 2000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "ANCHOR & ARROW LLC",
+          "amount": 1500.0
+        },
+        {
+          "name": "RTX CORPORATION AND AFFILIATES",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/bc6abf93-22f2-41a6-8971-13fcea4bbfe6/print/"
+    },
+    {
+      "member_name": "Michelle Fischbach",
+      "member_id": "F000470",
+      "amount": 1520.51,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 1520.51
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5d313876-c8da-49e5-8c1f-308526a03024/print/"
+    },
+    {
+      "member_name": "Grace Meng",
+      "member_id": "M001188",
+      "amount": 1500.0,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "JOCELYN HONG & ASSOCIATES",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/84372ef5-e1e6-498b-ba62-238d0c108f85/print/"
+    },
+    {
+      "member_name": "Eugene Simon Vindman",
+      "member_id": "V000138",
+      "amount": 1500.0,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 1000.0
+        },
+        {
+          "name": "ANCHOR & ARROW LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Mike Thompson",
+      "member_id": "T000460",
+      "amount": 1500.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 1000.0
+        },
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Jimmy Patronis",
+      "member_id": "P000622",
+      "amount": 1500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "CONVERGE PUBLIC STRATEGIES",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/fca3d092-7a87-4a9f-90cd-8c41f3738f0a/print/"
+    },
+    {
+      "member_name": "Steve Scalise",
+      "member_id": "S001176",
+      "amount": 1500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "PHARMACEUTICAL RESEARCH AND MANUFACTURERS OF AMERICA",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/884fb8e0-2681-4adc-a6d7-143216865811/print/"
+    },
+    {
+      "member_name": "William R. Timmons IV",
+      "member_id": "T000480",
+      "amount": 1500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "THORN RUN PARTNERS",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/2821ce75-0e3c-4027-9175-e886cfecf2db/print/"
+    },
+    {
+      "member_name": "Ashley Hinson",
+      "member_id": "H001091",
+      "amount": 1500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "THORN RUN PARTNERS",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/2821ce75-0e3c-4027-9175-e886cfecf2db/print/"
+    },
+    {
+      "member_name": "John H. Rutherford",
+      "member_id": "R000609",
+      "amount": 1500.0,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "THE JACKSON GROUP, LLC",
+          "amount": 1000.0
+        },
+        {
+          "name": "AIRBUS AMERICAS, INC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/6c49cfd0-582d-42e0-af21-8e5fa8fc95e4/print/"
+    },
+    {
+      "member_name": "Jennifer L. McClellan",
+      "member_id": "M001227",
+      "amount": 1500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Celeste Maloy",
+      "member_id": "M001228",
+      "amount": 1500.0,
+      "filings": 3,
+      "registrants": [
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/9553662c-e631-49dd-8467-d9940494a600/print/"
+    },
+    {
+      "member_name": "Lisa C. McClain",
+      "member_id": "M001136",
+      "amount": 1500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/e9b772b3-5549-4aee-ad74-ed64d06f5238/print/"
+    },
+    {
+      "member_name": "Nikki Budzinski",
+      "member_id": "B001315",
+      "amount": 1500.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+          "amount": 1000.0
+        },
+        {
+          "name": "KAZMI ADVISORS, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/635a82f7-d7e5-41da-b00c-be2bcb9694f8/print/"
+    },
+    {
+      "member_name": "Brad Knott",
+      "member_id": "K000405",
+      "amount": 1500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "S-3 GROUP",
+          "amount": 1500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/1994203a-8fb5-49b6-8f7c-db0dad1b9ca6/print/"
+    },
+    {
+      "member_name": "John B. Larson",
+      "member_id": "L000557",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "RED+BLUE STRATEGIES",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/dac5ac6d-f78a-4c4b-b34d-fcaeb2a64b99/print/"
+    },
+    {
+      "member_name": "Marcy Kaptur",
+      "member_id": "K000009",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "BWX TECHNOLOGIES, INC.",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/83465fbd-820b-4940-bf74-688235dc80ce/print/"
+    },
+    {
+      "member_name": "Ann Wagner",
+      "member_id": "W000812",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "THORN RUN PARTNERS",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/2821ce75-0e3c-4027-9175-e886cfecf2db/print/"
+    },
+    {
+      "member_name": "Tim Moore",
+      "member_id": "M001236",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "THORN RUN PARTNERS",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/2821ce75-0e3c-4027-9175-e886cfecf2db/print/"
+    },
+    {
+      "member_name": "Michael R. Turner",
+      "member_id": "T000463",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "AIRBUS AMERICAS, INC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/987ef713-d935-4645-ab9e-7d55eb05b911/print/"
+    },
+    {
+      "member_name": "Gabe Vasquez",
+      "member_id": "V000136",
+      "amount": 1000.0,
+      "filings": 4,
+      "registrants": [
+        {
+          "name": "STEPHEN WARD CONSULTING, LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/d99c1416-0d95-4fff-8b59-cc53ae5f3834/print/"
+    },
+    {
+      "member_name": "Dale W. Strong",
+      "member_id": "S001220",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "JONES WALKER, LLP",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/1c78ddee-1042-4c9d-8f6d-da30968185e3/print/"
+    },
+    {
+      "member_name": "David Rouzer",
+      "member_id": "R000603",
+      "amount": 1000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 500.0
+        },
+        {
+          "name": "MULLEN CONSULTING LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Gabe Evans",
+      "member_id": "E000300",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Bruce Westerman",
+      "member_id": "W000821",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Mariannette Miller-Meeks",
+      "member_id": "M001215",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "APEX CLEAN ENERGY, INC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/53837652-a345-46a7-99e7-51e896466576/print/"
+    },
+    {
+      "member_name": "Derrick Van Orden",
+      "member_id": "V000135",
+      "amount": 1000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "STONINGTON GLOBAL",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/3e70781c-4118-4a7d-9388-b5d0c35a7eef/print/"
+    },
+    {
+      "member_name": "Angie Craig",
+      "member_id": "C001119",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Johnny Olszewski, Jr.",
+      "member_id": "O000176",
+      "amount": 1000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Susie Lee",
+      "member_id": "L000590",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Richard E. Neal",
+      "member_id": "N000015",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Sarah McBride",
+      "member_id": "M001238",
+      "amount": 1000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        },
+        {
+          "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Pete Aguilar",
+      "member_id": "A000371",
+      "amount": 1000.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        },
+        {
+          "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Sanford D. Bishop, Jr.",
+      "member_id": "B000490",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/635a82f7-d7e5-41da-b00c-be2bcb9694f8/print/"
+    },
+    {
+      "member_name": "Joe Courtney",
+      "member_id": "C001069",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "ANCHOR & ARROW LLC",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/bc6abf93-22f2-41a6-8971-13fcea4bbfe6/print/"
+    },
+    {
+      "member_name": "April McClain Delaney",
+      "member_id": "M001232",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "SQUIRE PATTON BOGGS",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/a7f5f03d-9199-44a2-9082-0c0e68d624c3/print/"
+    },
+    {
+      "member_name": "John W. Mannion",
+      "member_id": "M001231",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "AMERICAN NETWORK OF COMMUNITY OPTIONS AND RESOURCES",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/20cba4e8-26ef-422c-b448-4a6089a6a861/print/"
+    },
+    {
+      "member_name": "Bryan Steil",
+      "member_id": "S001213",
+      "amount": 1000.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "BLUE RIDGE LAW & POLICY, P.C.",
+          "amount": 1000.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/c7466caf-89c4-436d-9d08-cb07ae59b6d7/print/"
+    },
+    {
+      "member_name": "Kristen McDonald Rivet",
+      "member_id": "M001237",
+      "amount": 941.98,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "DISTILLED SPIRITS COUNCIL OF THE U.S., INC.",
+          "amount": 941.98
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/a0f02cdb-bea7-44b8-8554-5add0c173597/print/"
+    },
+    {
+      "member_name": "Andrew R. Garbarino",
+      "member_id": "G000597",
+      "amount": 750.0,
+      "filings": 2,
+      "registrants": [
+        {
+          "name": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+          "amount": 500.0
+        },
+        {
+          "name": "NYU LANGONE HOSPITALS (FORMERLY NYU HOSPITALS CENTER)",
+          "amount": 250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/479e067d-07b8-479e-8e85-3d172ae2e2fa/print/"
+    },
+    {
+      "member_name": "Andy Barr",
+      "member_id": "B001282",
+      "amount": 750.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "S-3 GROUP",
+          "amount": 750.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/1994203a-8fb5-49b6-8f7c-db0dad1b9ca6/print/"
+    },
+    {
+      "member_name": "Yassamin Ansari",
+      "member_id": "A000381",
+      "amount": 534.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 534.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/493b3327-1cfc-4789-846e-19574d9060f8/print/"
+    },
+    {
+      "member_name": "Ronny Jackson",
+      "member_id": "J000304",
+      "amount": 520.51,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 520.51
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5d313876-c8da-49e5-8c1f-308526a03024/print/"
+    },
+    {
+      "member_name": "Jimmy Gomez",
+      "member_id": "G000585",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/493b3327-1cfc-4789-846e-19574d9060f8/print/"
+    },
+    {
+      "member_name": "Young Kim",
+      "member_id": "K000397",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "THORN RUN PARTNERS",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/2821ce75-0e3c-4027-9175-e886cfecf2db/print/"
+    },
+    {
+      "member_name": "John J. McGuire III",
+      "member_id": "M001239",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5d313876-c8da-49e5-8c1f-308526a03024/print/"
+    },
+    {
+      "member_name": "August Pfluger",
+      "member_id": "P000048",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5d313876-c8da-49e5-8c1f-308526a03024/print/"
+    },
+    {
+      "member_name": "Jake Ellzey",
+      "member_id": "E000071",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "J.A. GREEN AND COMPANY",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5d313876-c8da-49e5-8c1f-308526a03024/print/"
+    },
+    {
+      "member_name": "Raja Krishnamoorthi",
+      "member_id": "K000391",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "ACCENTURE, LLP",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/cfbaaebf-7c09-48e8-a856-ac475184d348/print/"
+    },
+    {
+      "member_name": "Suzanne Bonamici",
+      "member_id": "B001278",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "COLUMBIA STRATEGIC COUNSEL",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/b73a3eb2-48a5-49d3-9a84-6d90673af01e/print/"
+    },
+    {
+      "member_name": "Morgan McGarvey",
+      "member_id": "M001220",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Andrea Salinas",
+      "member_id": "S001226",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Debbie Dingell",
+      "member_id": "D000624",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Emilia Strong Sykes",
+      "member_id": "S001223",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Adam Gray",
+      "member_id": "G000605",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Veronica Escobar",
+      "member_id": "E000299",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Chrissy Houlahan",
+      "member_id": "H001085",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Lizzie Fletcher",
+      "member_id": "F000468",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Greg Landsman",
+      "member_id": "L000601",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Tim Walberg",
+      "member_id": "W000798",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/e9b772b3-5549-4aee-ad74-ed64d06f5238/print/"
+    },
+    {
+      "member_name": "Stephanie I. Bice",
+      "member_id": "B000740",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/e9b772b3-5549-4aee-ad74-ed64d06f5238/print/"
+    },
+    {
+      "member_name": "Michael A. Rulli",
+      "member_id": "R000619",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/e9b772b3-5549-4aee-ad74-ed64d06f5238/print/"
+    },
+    {
+      "member_name": "Nick LaLota",
+      "member_id": "L000598",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NAVIGATORS GLOBAL LLC (FORMERLY DC NAVIGATORS, LLC)",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/e9b772b3-5549-4aee-ad74-ed64d06f5238/print/"
+    },
+    {
+      "member_name": "John R. Moolenaar",
+      "member_id": "M001194",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/f916e1fa-43d5-4c10-83cd-2fa810a16ffc/print/"
+    },
+    {
+      "member_name": "Hillary J. Scholten",
+      "member_id": "S001221",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/f916e1fa-43d5-4c10-83cd-2fa810a16ffc/print/"
+    },
+    {
+      "member_name": "Derek Tran",
+      "member_id": "T000491",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "ANCHOR & ARROW LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/bc6abf93-22f2-41a6-8971-13fcea4bbfe6/print/"
+    },
+    {
+      "member_name": "Sarah Elfreth",
+      "member_id": "E000301",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "RTX CORPORATION AND AFFILIATES",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/e44ec494-67c9-4b65-a783-4c28a562f074/print/"
+    },
+    {
+      "member_name": "David G. Valadao",
+      "member_id": "V000129",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "AMAZON.COM SERVICES LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/7cc3f203-2480-469d-9875-20ba5431c845/print/"
+    },
+    {
+      "member_name": "Lance Gooden",
+      "member_id": "G000589",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "AMAZON.COM SERVICES LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/7cc3f203-2480-469d-9875-20ba5431c845/print/"
+    },
+    {
+      "member_name": "Joyce Beatty",
+      "member_id": "B001281",
+      "amount": 500.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KAZMI ADVISORS, LLC",
+          "amount": 500.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/1780e6b7-4ac0-4470-ab8c-8476d074de6a/print/"
+    },
+    {
+      "member_name": "Melanie A. Stansbury",
+      "member_id": "S001218",
+      "amount": 250.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "NEXXUS CONSULTING, LLC",
+          "amount": 250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/493b3327-1cfc-4789-846e-19574d9060f8/print/"
+    },
+    {
+      "member_name": "Laura Gillen",
+      "member_id": "G000602",
+      "amount": 250.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+          "amount": 250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/680b53f4-8a6a-4a56-b495-134ea2f07147/print/"
+    },
+    {
+      "member_name": "Josh Riley",
+      "member_id": "R000622",
+      "amount": 250.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "MR. AARON OESTERLE",
+          "amount": 250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/8da8118c-1b35-440d-9f05-dfab49f69d72/print/"
+    },
+    {
+      "member_name": "Mark B. Messmer",
+      "member_id": "M001233",
+      "amount": 250.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "CASSIDY & ASSOCIATES, INC.",
+          "amount": 250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/5765f240-c5fe-4d9f-ad15-4164fe17093a/print/"
+    },
+    {
+      "member_name": "Valerie P. Foushee",
+      "member_id": "F000477",
+      "amount": 250.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "ALTANA TECHNOLOGIES",
+          "amount": 250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/4baf8032-da05-4bae-8c94-40217b655d14/print/"
+    },
+    {
+      "member_name": "Lois Frankel",
+      "member_id": "F000462",
+      "amount": 250.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "OGR",
+          "amount": 250.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/ae203f90-0911-419f-b0b3-cf5edc6adbcc/print/"
+    },
+    {
+      "member_name": "Brian Babin",
+      "member_id": "B001291",
+      "amount": 200.0,
+      "filings": 1,
+      "registrants": [
+        {
+          "name": "BLUEWATER STRATEGIES",
+          "amount": 200.0
+        }
+      ],
+      "source_url": "https://lda.gov/filings/public/contribution/a5089329-a239-4ea9-bee3-6bc6ed6faa92/print/"
+    }
+  ]
+}

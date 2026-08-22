@@ -1,0 +1,8093 @@
+{
+  "iso2": "us",
+  "source_url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "U.S. House Clerk MemberData.xml, 119th Congress 2nd session. Standing and Intelligence select assignments as the Clerk filed them. Chair only where the Clerk printed Chair/Chairman. Subcommittees not loaded. We do not invent seating.",
+  "items": [
+    {
+      "member_name": "Nicholas J. Begich III",
+      "last": "Begich",
+      "first": "Nicholas",
+      "bioguide": "B001323",
+      "district": "AK00",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Barry Moore",
+      "last": "Moore",
+      "first": "Barry",
+      "bioguide": "M001212",
+      "district": "AL01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Shomari Figures",
+      "last": "Figures",
+      "first": "Shomari",
+      "bioguide": "F000481",
+      "district": "AL02",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Rogers",
+      "last": "Rogers",
+      "first": "Mike",
+      "bioguide": "R000575",
+      "district": "AL03",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "chair",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert B. Aderholt",
+      "last": "Aderholt",
+      "first": "Robert",
+      "bioguide": "A000055",
+      "district": "AL04",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Dale W. Strong",
+      "last": "Strong",
+      "first": "Dale",
+      "bioguide": "S001220",
+      "district": "AL05",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gary J. Palmer",
+      "last": "Palmer",
+      "first": "Gary",
+      "bioguide": "P000609",
+      "district": "AL06",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Terri A. Sewell",
+      "last": "Sewell",
+      "first": "Terri",
+      "bioguide": "S001185",
+      "district": "AL07",
+      "committees": [
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Eric A. \"Rick\" Crawford",
+      "last": "Crawford",
+      "first": "Eric",
+      "bioguide": "C001087",
+      "district": "AR01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "intelligence",
+          "role": "chair",
+          "comcode": "IG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "J. French Hill",
+      "last": "Hill",
+      "first": "J.",
+      "bioguide": "H001072",
+      "district": "AR02",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "chair",
+          "comcode": "BA00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Steve Womack",
+      "last": "Womack",
+      "first": "Steve",
+      "bioguide": "W000809",
+      "district": "AR03",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Bruce Westerman",
+      "last": "Westerman",
+      "first": "Bruce",
+      "bioguide": "W000821",
+      "district": "AR04",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "chair",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Aumua Amata Coleman Radewagen",
+      "last": "Radewagen",
+      "first": "Aumua Amata",
+      "bioguide": "R000600",
+      "district": "AQ00",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "David Schweikert",
+      "last": "Schweikert",
+      "first": "David",
+      "bioguide": "S001183",
+      "district": "AZ01",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Elijah Crane",
+      "last": "Crane",
+      "first": "Elijah",
+      "bioguide": "C001132",
+      "district": "AZ02",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Yassamin Ansari",
+      "last": "Ansari",
+      "first": "Yassamin",
+      "bioguide": "A000381",
+      "district": "AZ03",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Greg Stanton",
+      "last": "Stanton",
+      "first": "Greg",
+      "bioguide": "S001211",
+      "district": "AZ04",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Andy Biggs",
+      "last": "Biggs",
+      "first": "Andy",
+      "bioguide": "B001302",
+      "district": "AZ05",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Juan Ciscomani",
+      "last": "Ciscomani",
+      "first": "Juan",
+      "bioguide": "C001133",
+      "district": "AZ06",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Adelita S. Grijalva",
+      "last": "Grijalva",
+      "first": "Adelita",
+      "bioguide": "G000606",
+      "district": "AZ07",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Abraham J. Hamadeh",
+      "last": "Hamadeh",
+      "first": "Abraham",
+      "bioguide": "H001098",
+      "district": "AZ08",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Paul A. Gosar",
+      "last": "Gosar",
+      "first": "Paul",
+      "bioguide": "G000565",
+      "district": "AZ09",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "James Gallagher",
+      "last": "Gallagher",
+      "first": "James",
+      "bioguide": "G000607",
+      "district": "CA01",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jared Huffman",
+      "last": "Huffman",
+      "first": "Jared",
+      "bioguide": "H001068",
+      "district": "CA02",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kevin Kiley",
+      "last": "Kiley",
+      "first": "Kevin",
+      "bioguide": "K000401",
+      "district": "CA03",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Thompson",
+      "last": "Thompson",
+      "first": "Mike",
+      "bioguide": "T000460",
+      "district": "CA04",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tom McClintock",
+      "last": "McClintock",
+      "first": "Tom",
+      "bioguide": "M001177",
+      "district": "CA05",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ami Bera",
+      "last": "Bera",
+      "first": "Ami",
+      "bioguide": "B001287",
+      "district": "CA06",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Doris O. Matsui",
+      "last": "Matsui",
+      "first": "Doris",
+      "bioguide": "M001163",
+      "district": "CA07",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "John Garamendi",
+      "last": "Garamendi",
+      "first": "John",
+      "bioguide": "G000559",
+      "district": "CA08",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Josh Harder",
+      "last": "Harder",
+      "first": "Josh",
+      "bioguide": "H001090",
+      "district": "CA09",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mark DeSaulnier",
+      "last": "DeSaulnier",
+      "first": "Mark",
+      "bioguide": "D000623",
+      "district": "CA10",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lateefah Simon",
+      "last": "Simon",
+      "first": "Lateefah",
+      "bioguide": "S001231",
+      "district": "CA12",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Adam Gray",
+      "last": "Gray",
+      "first": "Adam",
+      "bioguide": "G000605",
+      "district": "CA13",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kevin Mullin",
+      "last": "Mullin",
+      "first": "Kevin",
+      "bioguide": "M001225",
+      "district": "CA15",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sam T. Liccardo",
+      "last": "Liccardo",
+      "first": "Sam",
+      "bioguide": "L000607",
+      "district": "CA16",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ro Khanna",
+      "last": "Khanna",
+      "first": "Ro",
+      "bioguide": "K000389",
+      "district": "CA17",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Zoe Lofgren",
+      "last": "Lofgren",
+      "first": "Zoe",
+      "bioguide": "L000397",
+      "district": "CA18",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jimmy Panetta",
+      "last": "Panetta",
+      "first": "Jimmy",
+      "bioguide": "P000613",
+      "district": "CA19",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Vince Fong",
+      "last": "Fong",
+      "first": "Vince",
+      "bioguide": "F000480",
+      "district": "CA20",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jim Costa",
+      "last": "Costa",
+      "first": "Jim",
+      "bioguide": "C001059",
+      "district": "CA21",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "David G. Valadao",
+      "last": "Valadao",
+      "first": "David",
+      "bioguide": "V000129",
+      "district": "CA22",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jay Obernolte",
+      "last": "Obernolte",
+      "first": "Jay",
+      "bioguide": "O000019",
+      "district": "CA23",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Salud O. Carbajal",
+      "last": "Carbajal",
+      "first": "Salud",
+      "bioguide": "C001112",
+      "district": "CA24",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Raul Ruiz",
+      "last": "Ruiz",
+      "first": "Raul",
+      "bioguide": "R000599",
+      "district": "CA25",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Julia Brownley",
+      "last": "Brownley",
+      "first": "Julia",
+      "bioguide": "B001285",
+      "district": "CA26",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "George Whitesides",
+      "last": "Whitesides",
+      "first": "George",
+      "bioguide": "W000830",
+      "district": "CA27",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Judy Chu",
+      "last": "Chu",
+      "first": "Judy",
+      "bioguide": "C001080",
+      "district": "CA28",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Luz M. Rivas",
+      "last": "Rivas",
+      "first": "Luz",
+      "bioguide": "R000620",
+      "district": "CA29",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Laura Friedman",
+      "last": "Friedman",
+      "first": "Laura",
+      "bioguide": "F000483",
+      "district": "CA30",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gilbert Ray Cisneros, Jr.",
+      "last": "Cisneros",
+      "first": "Gilbert",
+      "bioguide": "C001123",
+      "district": "CA31",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brad Sherman",
+      "last": "Sherman",
+      "first": "Brad",
+      "bioguide": "S000344",
+      "district": "CA32",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Pete Aguilar",
+      "last": "Aguilar",
+      "first": "Pete",
+      "bioguide": "A000371",
+      "district": "CA33",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jimmy Gomez",
+      "last": "Gomez",
+      "first": "Jimmy",
+      "bioguide": "G000585",
+      "district": "CA34",
+      "committees": [
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Norma J. Torres",
+      "last": "Torres",
+      "first": "Norma",
+      "bioguide": "T000474",
+      "district": "CA35",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ted Lieu",
+      "last": "Lieu",
+      "first": "Ted",
+      "bioguide": "L000582",
+      "district": "CA36",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sydney Kamlager-Dove",
+      "last": "Kamlager-Dove",
+      "first": "Sydney",
+      "bioguide": "K000400",
+      "district": "CA37",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Linda T. Sánchez",
+      "last": "Sánchez",
+      "first": "Linda",
+      "bioguide": "S001156",
+      "district": "CA38",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mark Takano",
+      "last": "Takano",
+      "first": "Mark",
+      "bioguide": "T000472",
+      "district": "CA39",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Young Kim",
+      "last": "Kim",
+      "first": "Young",
+      "bioguide": "K000397",
+      "district": "CA40",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ken Calvert",
+      "last": "Calvert",
+      "first": "Ken",
+      "bioguide": "C000059",
+      "district": "CA41",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert Garcia",
+      "last": "Garcia",
+      "first": "Robert",
+      "bioguide": "G000598",
+      "district": "CA42",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Maxine Waters",
+      "last": "Waters",
+      "first": "Maxine",
+      "bioguide": "W000187",
+      "district": "CA43",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nanette Diaz Barragán",
+      "last": "Barragán",
+      "first": "Nanette",
+      "bioguide": "B001300",
+      "district": "CA44",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Derek Tran",
+      "last": "Tran",
+      "first": "Derek",
+      "bioguide": "T000491",
+      "district": "CA45",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "J. Luis Correa",
+      "last": "Correa",
+      "first": "J.",
+      "bioguide": "C001110",
+      "district": "CA46",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Dave Min",
+      "last": "Min",
+      "first": "Dave",
+      "bioguide": "M001241",
+      "district": "CA47",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Darrell Issa",
+      "last": "Issa",
+      "first": "Darrell",
+      "bioguide": "I000056",
+      "district": "CA48",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Levin",
+      "last": "Levin",
+      "first": "Mike",
+      "bioguide": "L000593",
+      "district": "CA49",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Scott H. Peters",
+      "last": "Peters",
+      "first": "Scott",
+      "bioguide": "P000608",
+      "district": "CA50",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sara Jacobs",
+      "last": "Jacobs",
+      "first": "Sara",
+      "bioguide": "J000305",
+      "district": "CA51",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Juan Vargas",
+      "last": "Vargas",
+      "first": "Juan",
+      "bioguide": "V000130",
+      "district": "CA52",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Diana DeGette",
+      "last": "DeGette",
+      "first": "Diana",
+      "bioguide": "D000197",
+      "district": "CO01",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Joe Neguse",
+      "last": "Neguse",
+      "first": "Joe",
+      "bioguide": "N000191",
+      "district": "CO02",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jeff Hurd",
+      "last": "Hurd",
+      "first": "Jeff",
+      "bioguide": "H001100",
+      "district": "CO03",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lauren Boebert",
+      "last": "Boebert",
+      "first": "Lauren",
+      "bioguide": "B000825",
+      "district": "CO04",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jeff Crank",
+      "last": "Crank",
+      "first": "Jeff",
+      "bioguide": "C001137",
+      "district": "CO05",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jason Crow",
+      "last": "Crow",
+      "first": "Jason",
+      "bioguide": "C001121",
+      "district": "CO06",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brittany Pettersen",
+      "last": "Pettersen",
+      "first": "Brittany",
+      "bioguide": "P000620",
+      "district": "CO07",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gabe Evans",
+      "last": "Evans",
+      "first": "Gabe",
+      "bioguide": "E000300",
+      "district": "CO08",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "John B. Larson",
+      "last": "Larson",
+      "first": "John",
+      "bioguide": "L000557",
+      "district": "CT01",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Joe Courtney",
+      "last": "Courtney",
+      "first": "Joe",
+      "bioguide": "C001069",
+      "district": "CT02",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Rosa L. DeLauro",
+      "last": "DeLauro",
+      "first": "Rosa",
+      "bioguide": "D000216",
+      "district": "CT03",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "James A. Himes",
+      "last": "Himes",
+      "first": "James",
+      "bioguide": "H001047",
+      "district": "CT04",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jahana Hayes",
+      "last": "Hayes",
+      "first": "Jahana",
+      "bioguide": "H001081",
+      "district": "CT05",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Eleanor Holmes Norton",
+      "last": "Norton",
+      "first": "Eleanor",
+      "bioguide": "N000147",
+      "district": "DC00",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sarah McBride",
+      "last": "McBride",
+      "first": "Sarah",
+      "bioguide": "M001238",
+      "district": "DE00",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jimmy Patronis",
+      "last": "Patronis",
+      "first": "Jimmy",
+      "bioguide": "P000622",
+      "district": "FL01",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Neal P. Dunn",
+      "last": "Dunn",
+      "first": "Neal",
+      "bioguide": "D000628",
+      "district": "FL02",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kat Cammack",
+      "last": "Cammack",
+      "first": "Kat",
+      "bioguide": "C001039",
+      "district": "FL03",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Aaron Bean",
+      "last": "Bean",
+      "first": "Aaron",
+      "bioguide": "B001314",
+      "district": "FL04",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "John H. Rutherford",
+      "last": "Rutherford",
+      "first": "John",
+      "bioguide": "R000609",
+      "district": "FL05",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Randy Fine",
+      "last": "Fine",
+      "first": "Randy",
+      "bioguide": "F000484",
+      "district": "FL06",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Cory Mills",
+      "last": "Mills",
+      "first": "Cory",
+      "bioguide": "M001216",
+      "district": "FL07",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Haridopolos",
+      "last": "Haridopolos",
+      "first": "Mike",
+      "bioguide": "H001099",
+      "district": "FL08",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Darren Soto",
+      "last": "Soto",
+      "first": "Darren",
+      "bioguide": "S001200",
+      "district": "FL09",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Maxwell Frost",
+      "last": "Frost",
+      "first": "Maxwell",
+      "bioguide": "F000476",
+      "district": "FL10",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Daniel Webster",
+      "last": "Webster",
+      "first": "Daniel",
+      "bioguide": "W000806",
+      "district": "FL11",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gus M. Bilirakis",
+      "last": "Bilirakis",
+      "first": "Gus",
+      "bioguide": "B001257",
+      "district": "FL12",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Anna Paulina Luna",
+      "last": "Luna",
+      "first": "Anna Paulina",
+      "bioguide": "L000596",
+      "district": "FL13",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kathy Castor",
+      "last": "Castor",
+      "first": "Kathy",
+      "bioguide": "C001066",
+      "district": "FL14",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Laurel M. Lee",
+      "last": "Lee",
+      "first": "Laurel",
+      "bioguide": "L000597",
+      "district": "FL15",
+      "committees": [
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Vern Buchanan",
+      "last": "Buchanan",
+      "first": "Vern",
+      "bioguide": "B001260",
+      "district": "FL16",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "W. Gregory Steube",
+      "last": "Steube",
+      "first": "W.",
+      "bioguide": "S001214",
+      "district": "FL17",
+      "committees": [
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Scott Franklin",
+      "last": "Franklin",
+      "first": "Scott",
+      "bioguide": "F000472",
+      "district": "FL18",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Byron Donalds",
+      "last": "Donalds",
+      "first": "Byron",
+      "bioguide": "D000032",
+      "district": "FL19",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brian J. Mast",
+      "last": "Mast",
+      "first": "Brian",
+      "bioguide": "M001199",
+      "district": "FL21",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "chair",
+          "comcode": "FA00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lois Frankel",
+      "last": "Frankel",
+      "first": "Lois",
+      "bioguide": "F000462",
+      "district": "FL22",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jared Moskowitz",
+      "last": "Moskowitz",
+      "first": "Jared",
+      "bioguide": "M001217",
+      "district": "FL23",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Frederica S. Wilson",
+      "last": "Wilson",
+      "first": "Frederica",
+      "bioguide": "W000808",
+      "district": "FL24",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Debbie Wasserman Schultz",
+      "last": "Wasserman Schultz",
+      "first": "Debbie",
+      "bioguide": "W000797",
+      "district": "FL25",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mario Diaz-Balart",
+      "last": "Diaz-Balart",
+      "first": "Mario",
+      "bioguide": "D000600",
+      "district": "FL26",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Maria Elvira Salazar",
+      "last": "Salazar",
+      "first": "Maria",
+      "bioguide": "S000168",
+      "district": "FL27",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Carlos A. Gimenez",
+      "last": "Gimenez",
+      "first": "Carlos",
+      "bioguide": "G000593",
+      "district": "FL28",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Earl L. \"Buddy\" Carter",
+      "last": "Carter",
+      "first": "Earl",
+      "bioguide": "C001103",
+      "district": "GA01",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sanford D. Bishop, Jr.",
+      "last": "Bishop",
+      "first": "Sanford",
+      "bioguide": "B000490",
+      "district": "GA02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brian Jack",
+      "last": "Jack",
+      "first": "Brian",
+      "bioguide": "J000311",
+      "district": "GA03",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Henry C. \"Hank\" Johnson, Jr.",
+      "last": "Johnson",
+      "first": "Henry",
+      "bioguide": "J000288",
+      "district": "GA04",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nikema Williams",
+      "last": "Williams",
+      "first": "Nikema",
+      "bioguide": "W000788",
+      "district": "GA05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lucy McBath",
+      "last": "McBath",
+      "first": "Lucy",
+      "bioguide": "M001208",
+      "district": "GA06",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Richard McCormick",
+      "last": "McCormick",
+      "first": "Richard",
+      "bioguide": "M001218",
+      "district": "GA07",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Austin Scott",
+      "last": "Scott",
+      "first": "Austin",
+      "bioguide": "S001189",
+      "district": "GA08",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Andrew S. Clyde",
+      "last": "Clyde",
+      "first": "Andrew",
+      "bioguide": "C001116",
+      "district": "GA09",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Collins",
+      "last": "Collins",
+      "first": "Mike",
+      "bioguide": "C001129",
+      "district": "GA10",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Barry Loudermilk",
+      "last": "Loudermilk",
+      "first": "Barry",
+      "bioguide": "L000583",
+      "district": "GA11",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Rick W. Allen",
+      "last": "Allen",
+      "first": "Rick",
+      "bioguide": "A000372",
+      "district": "GA12",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Clay Fuller",
+      "last": "Fuller",
+      "first": "Clay",
+      "bioguide": "F000485",
+      "district": "GA14",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "James C. Moylan",
+      "last": "Moylan",
+      "first": "James",
+      "bioguide": "M001219",
+      "district": "GU00",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ed Case",
+      "last": "Case",
+      "first": "Ed",
+      "bioguide": "C001055",
+      "district": "HI01",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jill N. Tokuda",
+      "last": "Tokuda",
+      "first": "Jill",
+      "bioguide": "T000487",
+      "district": "HI02",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mariannette Miller-Meeks",
+      "last": "Miller-Meeks",
+      "first": "Mariannette",
+      "bioguide": "M001215",
+      "district": "IA01",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ashley Hinson",
+      "last": "Hinson",
+      "first": "Ashley",
+      "bioguide": "H001091",
+      "district": "IA02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Zachary Nunn",
+      "last": "Nunn",
+      "first": "Zachary",
+      "bioguide": "N000193",
+      "district": "IA03",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Randy Feenstra",
+      "last": "Feenstra",
+      "first": "Randy",
+      "bioguide": "F000446",
+      "district": "IA04",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Russ Fulcher",
+      "last": "Fulcher",
+      "first": "Russ",
+      "bioguide": "F000469",
+      "district": "ID01",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael K. Simpson",
+      "last": "Simpson",
+      "first": "Michael",
+      "bioguide": "S001148",
+      "district": "ID02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jonathan L. Jackson",
+      "last": "Jackson",
+      "first": "Jonathan",
+      "bioguide": "J000309",
+      "district": "IL01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robin L. Kelly",
+      "last": "Kelly",
+      "first": "Robin",
+      "bioguide": "K000385",
+      "district": "IL02",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Delia C. Ramirez",
+      "last": "Ramirez",
+      "first": "Delia",
+      "bioguide": "R000617",
+      "district": "IL03",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jesús G. \"Chuy\" García",
+      "last": "García",
+      "first": "Jesús",
+      "bioguide": "G000586",
+      "district": "IL04",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Quigley",
+      "last": "Quigley",
+      "first": "Mike",
+      "bioguide": "Q000023",
+      "district": "IL05",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sean Casten",
+      "last": "Casten",
+      "first": "Sean",
+      "bioguide": "C001117",
+      "district": "IL06",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Danny K. Davis",
+      "last": "Davis",
+      "first": "Danny",
+      "bioguide": "D000096",
+      "district": "IL07",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Raja Krishnamoorthi",
+      "last": "Krishnamoorthi",
+      "first": "Raja",
+      "bioguide": "K000391",
+      "district": "IL08",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Janice D. Schakowsky",
+      "last": "Schakowsky",
+      "first": "Janice",
+      "bioguide": "S001145",
+      "district": "IL09",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Bradley Scott Schneider",
+      "last": "Schneider",
+      "first": "Bradley",
+      "bioguide": "S001190",
+      "district": "IL10",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Bill Foster",
+      "last": "Foster",
+      "first": "Bill",
+      "bioguide": "F000454",
+      "district": "IL11",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Bost",
+      "last": "Bost",
+      "first": "Mike",
+      "bioguide": "B001295",
+      "district": "IL12",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "chair",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nikki Budzinski",
+      "last": "Budzinski",
+      "first": "Nikki",
+      "bioguide": "B001315",
+      "district": "IL13",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lauren Underwood",
+      "last": "Underwood",
+      "first": "Lauren",
+      "bioguide": "U000040",
+      "district": "IL14",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mary E. Miller",
+      "last": "Miller",
+      "first": "Mary",
+      "bioguide": "M001211",
+      "district": "IL15",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Darin LaHood",
+      "last": "LaHood",
+      "first": "Darin",
+      "bioguide": "L000585",
+      "district": "IL16",
+      "committees": [
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Eric Sorensen",
+      "last": "Sorensen",
+      "first": "Eric",
+      "bioguide": "S001225",
+      "district": "IL17",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Frank J. Mrvan",
+      "last": "Mrvan",
+      "first": "Frank",
+      "bioguide": "M001214",
+      "district": "IN01",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Rudy Yakym III",
+      "last": "Yakym",
+      "first": "Rudy",
+      "bioguide": "Y000067",
+      "district": "IN02",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Marlin A. Stutzman",
+      "last": "Stutzman",
+      "first": "Marlin",
+      "bioguide": "S001188",
+      "district": "IN03",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        }
+      ]
+    },
+    {
+      "member_name": "James R. Baird",
+      "last": "Baird",
+      "first": "James",
+      "bioguide": "B001307",
+      "district": "IN04",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jefferson Shreve",
+      "last": "Shreve",
+      "first": "Jefferson",
+      "bioguide": "S001229",
+      "district": "IN06",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "André Carson",
+      "last": "Carson",
+      "first": "André",
+      "bioguide": "C001072",
+      "district": "IN07",
+      "committees": [
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mark B. Messmer",
+      "last": "Messmer",
+      "first": "Mark",
+      "bioguide": "M001233",
+      "district": "IN08",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Erin Houchin",
+      "last": "Houchin",
+      "first": "Erin",
+      "bioguide": "H001093",
+      "district": "IN09",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tracey Mann",
+      "last": "Mann",
+      "first": "Tracey",
+      "bioguide": "M000871",
+      "district": "KS01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Derek Schmidt",
+      "last": "Schmidt",
+      "first": "Derek",
+      "bioguide": "S001228",
+      "district": "KS02",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sharice Davids",
+      "last": "Davids",
+      "first": "Sharice",
+      "bioguide": "D000629",
+      "district": "KS03",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ron Estes",
+      "last": "Estes",
+      "first": "Ron",
+      "bioguide": "E000298",
+      "district": "KS04",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "James Comer",
+      "last": "Comer",
+      "first": "James",
+      "bioguide": "C001108",
+      "district": "KY01",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "chair",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brett Guthrie",
+      "last": "Guthrie",
+      "first": "Brett",
+      "bioguide": "G000558",
+      "district": "KY02",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "chair",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Morgan McGarvey",
+      "last": "McGarvey",
+      "first": "Morgan",
+      "bioguide": "M001220",
+      "district": "KY03",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Thomas Massie",
+      "last": "Massie",
+      "first": "Thomas",
+      "bioguide": "M001184",
+      "district": "KY04",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Harold Rogers",
+      "last": "Rogers",
+      "first": "Harold",
+      "bioguide": "R000395",
+      "district": "KY05",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Andy Barr",
+      "last": "Barr",
+      "first": "Andy",
+      "bioguide": "B001282",
+      "district": "KY06",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Troy A. Carter",
+      "last": "Carter",
+      "first": "Troy",
+      "bioguide": "C001125",
+      "district": "LA02",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Clay Higgins",
+      "last": "Higgins",
+      "first": "Clay",
+      "bioguide": "H001077",
+      "district": "LA03",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Julia Letlow",
+      "last": "Letlow",
+      "first": "Julia",
+      "bioguide": "L000595",
+      "district": "LA05",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Cleo Fields",
+      "last": "Fields",
+      "first": "Cleo",
+      "bioguide": "F000110",
+      "district": "LA06",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Richard E. Neal",
+      "last": "Neal",
+      "first": "Richard",
+      "bioguide": "N000015",
+      "district": "MA01",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "James P. McGovern",
+      "last": "McGovern",
+      "first": "James",
+      "bioguide": "M000312",
+      "district": "MA02",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lori Trahan",
+      "last": "Trahan",
+      "first": "Lori",
+      "bioguide": "T000482",
+      "district": "MA03",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jake Auchincloss",
+      "last": "Auchincloss",
+      "first": "Jake",
+      "bioguide": "A000148",
+      "district": "MA04",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Seth Moulton",
+      "last": "Moulton",
+      "first": "Seth",
+      "bioguide": "M001196",
+      "district": "MA06",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ayanna Pressley",
+      "last": "Pressley",
+      "first": "Ayanna",
+      "bioguide": "P000617",
+      "district": "MA07",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Stephen F. Lynch",
+      "last": "Lynch",
+      "first": "Stephen",
+      "bioguide": "L000562",
+      "district": "MA08",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "William R. Keating",
+      "last": "Keating",
+      "first": "William",
+      "bioguide": "K000375",
+      "district": "MA09",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Andy Harris",
+      "last": "Harris",
+      "first": "Andy",
+      "bioguide": "H001052",
+      "district": "MD01",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Johnny Olszewski, Jr.",
+      "last": "Olszewski",
+      "first": "Johnny",
+      "bioguide": "O000176",
+      "district": "MD02",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sarah Elfreth",
+      "last": "Elfreth",
+      "first": "Sarah",
+      "bioguide": "E000301",
+      "district": "MD03",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Glenn Ivey",
+      "last": "Ivey",
+      "first": "Glenn",
+      "bioguide": "I000058",
+      "district": "MD04",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Steny H. Hoyer",
+      "last": "Hoyer",
+      "first": "Steny",
+      "bioguide": "H000874",
+      "district": "MD05",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "April McClain Delaney",
+      "last": "McClain Delaney",
+      "first": "April",
+      "bioguide": "M001232",
+      "district": "MD06",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kweisi Mfume",
+      "last": "Mfume",
+      "first": "Kweisi",
+      "bioguide": "M000687",
+      "district": "MD07",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jamie Raskin",
+      "last": "Raskin",
+      "first": "Jamie",
+      "bioguide": "R000606",
+      "district": "MD08",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Chellie Pingree",
+      "last": "Pingree",
+      "first": "Chellie",
+      "bioguide": "P000597",
+      "district": "ME01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jared F. Golden",
+      "last": "Golden",
+      "first": "Jared",
+      "bioguide": "G000592",
+      "district": "ME02",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jack Bergman",
+      "last": "Bergman",
+      "first": "Jack",
+      "bioguide": "B001301",
+      "district": "MI01",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "John R. Moolenaar",
+      "last": "Moolenaar",
+      "first": "John",
+      "bioguide": "M001194",
+      "district": "MI02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Hillary J. Scholten",
+      "last": "Scholten",
+      "first": "Hillary",
+      "bioguide": "S001221",
+      "district": "MI03",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Bill Huizenga",
+      "last": "Huizenga",
+      "first": "Bill",
+      "bioguide": "H001058",
+      "district": "MI04",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tim Walberg",
+      "last": "Walberg",
+      "first": "Tim",
+      "bioguide": "W000798",
+      "district": "MI05",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "chair",
+          "comcode": "ED00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Debbie Dingell",
+      "last": "Dingell",
+      "first": "Debbie",
+      "bioguide": "D000624",
+      "district": "MI06",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tom Barrett",
+      "last": "Barrett",
+      "first": "Tom",
+      "bioguide": "B001321",
+      "district": "MI07",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kristen McDonald Rivet",
+      "last": "McDonald Rivet",
+      "first": "Kristen",
+      "bioguide": "M001237",
+      "district": "MI08",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lisa C. McClain",
+      "last": "McClain",
+      "first": "Lisa",
+      "bioguide": "M001136",
+      "district": "MI09",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "John James",
+      "last": "James",
+      "first": "John",
+      "bioguide": "J000307",
+      "district": "MI10",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Haley M. Stevens",
+      "last": "Stevens",
+      "first": "Haley",
+      "bioguide": "S001215",
+      "district": "MI11",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Rashida Tlaib",
+      "last": "Tlaib",
+      "first": "Rashida",
+      "bioguide": "T000481",
+      "district": "MI12",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Shri Thanedar",
+      "last": "Thanedar",
+      "first": "Shri",
+      "bioguide": "T000488",
+      "district": "MI13",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brad Finstad",
+      "last": "Finstad",
+      "first": "Brad",
+      "bioguide": "F000475",
+      "district": "MN01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Angie Craig",
+      "last": "Craig",
+      "first": "Angie",
+      "bioguide": "C001119",
+      "district": "MN02",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kelly Morrison",
+      "last": "Morrison",
+      "first": "Kelly",
+      "bioguide": "M001234",
+      "district": "MN03",
+      "committees": [
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Betty McCollum",
+      "last": "McCollum",
+      "first": "Betty",
+      "bioguide": "M001143",
+      "district": "MN04",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ilhan Omar",
+      "last": "Omar",
+      "first": "Ilhan",
+      "bioguide": "O000173",
+      "district": "MN05",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tom Emmer",
+      "last": "Emmer",
+      "first": "Tom",
+      "bioguide": "E000294",
+      "district": "MN06",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michelle Fischbach",
+      "last": "Fischbach",
+      "first": "Michelle",
+      "bioguide": "F000470",
+      "district": "MN07",
+      "committees": [
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Pete Stauber",
+      "last": "Stauber",
+      "first": "Pete",
+      "bioguide": "S001212",
+      "district": "MN08",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Wesley Bell",
+      "last": "Bell",
+      "first": "Wesley",
+      "bioguide": "B001324",
+      "district": "MO01",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ann Wagner",
+      "last": "Wagner",
+      "first": "Ann",
+      "bioguide": "W000812",
+      "district": "MO02",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert F. Onder, Jr.",
+      "last": "Onder",
+      "first": "Robert",
+      "bioguide": "O000177",
+      "district": "MO03",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mark Alford",
+      "last": "Alford",
+      "first": "Mark",
+      "bioguide": "A000379",
+      "district": "MO04",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Emanuel Cleaver",
+      "last": "Cleaver",
+      "first": "Emanuel",
+      "bioguide": "C001061",
+      "district": "MO05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sam Graves",
+      "last": "Graves",
+      "first": "Sam",
+      "bioguide": "G000546",
+      "district": "MO06",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "chair",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Eric Burlison",
+      "last": "Burlison",
+      "first": "Eric",
+      "bioguide": "B001316",
+      "district": "MO07",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jason Smith",
+      "last": "Smith",
+      "first": "Jason",
+      "bioguide": "S001195",
+      "district": "MO08",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "chair",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kimberlyn King-Hinds",
+      "last": "King-Hinds",
+      "first": "Kimberlyn",
+      "bioguide": "K000404",
+      "district": "MP00",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Trent Kelly",
+      "last": "Kelly",
+      "first": "Trent",
+      "bioguide": "K000388",
+      "district": "MS01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Bennie G. Thompson",
+      "last": "Thompson",
+      "first": "Bennie",
+      "bioguide": "T000193",
+      "district": "MS02",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael Guest",
+      "last": "Guest",
+      "first": "Michael",
+      "bioguide": "G000591",
+      "district": "MS03",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "ethics",
+          "role": "chair",
+          "comcode": "SO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Ezell",
+      "last": "Ezell",
+      "first": "Mike",
+      "bioguide": "E000235",
+      "district": "MS04",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ryan K. Zinke",
+      "last": "Zinke",
+      "first": "Ryan",
+      "bioguide": "Z000018",
+      "district": "MT01",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Troy Downing",
+      "last": "Downing",
+      "first": "Troy",
+      "bioguide": "D000634",
+      "district": "MT02",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Donald G. Davis",
+      "last": "Davis",
+      "first": "Donald",
+      "bioguide": "D000230",
+      "district": "NC01",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Deborah K. Ross",
+      "last": "Ross",
+      "first": "Deborah",
+      "bioguide": "R000305",
+      "district": "NC02",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gregory F. Murphy",
+      "last": "Murphy",
+      "first": "Gregory",
+      "bioguide": "M001210",
+      "district": "NC03",
+      "committees": [
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Valerie P. Foushee",
+      "last": "Foushee",
+      "first": "Valerie",
+      "bioguide": "F000477",
+      "district": "NC04",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Virginia Foxx",
+      "last": "Foxx",
+      "first": "Virginia",
+      "bioguide": "F000450",
+      "district": "NC05",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "rules",
+          "role": "chair",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Addison P. McDowell",
+      "last": "McDowell",
+      "first": "Addison",
+      "bioguide": "M001240",
+      "district": "NC06",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "David Rouzer",
+      "last": "Rouzer",
+      "first": "David",
+      "bioguide": "R000603",
+      "district": "NC07",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mark Harris",
+      "last": "Harris",
+      "first": "Mark",
+      "bioguide": "H001102",
+      "district": "NC08",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Richard Hudson",
+      "last": "Hudson",
+      "first": "Richard",
+      "bioguide": "H001067",
+      "district": "NC09",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Pat Harrigan",
+      "last": "Harrigan",
+      "first": "Pat",
+      "bioguide": "H001101",
+      "district": "NC10",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Chuck Edwards",
+      "last": "Edwards",
+      "first": "Chuck",
+      "bioguide": "E000246",
+      "district": "NC11",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Alma S. Adams",
+      "last": "Adams",
+      "first": "Alma",
+      "bioguide": "A000370",
+      "district": "NC12",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brad Knott",
+      "last": "Knott",
+      "first": "Brad",
+      "bioguide": "K000405",
+      "district": "NC13",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tim Moore",
+      "last": "Moore",
+      "first": "Tim",
+      "bioguide": "M001236",
+      "district": "NC14",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Julie Fedorchak",
+      "last": "Fedorchak",
+      "first": "Julie",
+      "bioguide": "F000482",
+      "district": "ND00",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Flood",
+      "last": "Flood",
+      "first": "Mike",
+      "bioguide": "F000474",
+      "district": "NE01",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Don Bacon",
+      "last": "Bacon",
+      "first": "Don",
+      "bioguide": "B001298",
+      "district": "NE02",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Adrian Smith",
+      "last": "Smith",
+      "first": "Adrian",
+      "bioguide": "S001172",
+      "district": "NE03",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Chris Pappas",
+      "last": "Pappas",
+      "first": "Chris",
+      "bioguide": "P000614",
+      "district": "NH01",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Maggie Goodlander",
+      "last": "Goodlander",
+      "first": "Maggie",
+      "bioguide": "G000604",
+      "district": "NH02",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Donald Norcross",
+      "last": "Norcross",
+      "first": "Donald",
+      "bioguide": "N000188",
+      "district": "NJ01",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jefferson Van Drew",
+      "last": "Van Drew",
+      "first": "Jefferson",
+      "bioguide": "V000133",
+      "district": "NJ02",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Herbert C. Conaway, Jr.",
+      "last": "Conaway",
+      "first": "Herbert",
+      "bioguide": "C001136",
+      "district": "NJ03",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Christopher H. Smith",
+      "last": "Smith",
+      "first": "Christopher",
+      "bioguide": "S000522",
+      "district": "NJ04",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Josh Gottheimer",
+      "last": "Gottheimer",
+      "first": "Josh",
+      "bioguide": "G000583",
+      "district": "NJ05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Frank Pallone, Jr.",
+      "last": "Pallone",
+      "first": "Frank",
+      "bioguide": "P000034",
+      "district": "NJ06",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Thomas H. Kean, Jr.",
+      "last": "Kean",
+      "first": "Thomas",
+      "bioguide": "K000398",
+      "district": "NJ07",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert Menendez",
+      "last": "Menendez",
+      "first": "Robert",
+      "bioguide": "M001226",
+      "district": "NJ08",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nellie Pou",
+      "last": "Pou",
+      "first": "Nellie",
+      "bioguide": "P000621",
+      "district": "NJ09",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "LaMonica McIver",
+      "last": "McIver",
+      "first": "LaMonica",
+      "bioguide": "M001229",
+      "district": "NJ10",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Analilia Mejia",
+      "last": "Mejia",
+      "first": "Analilia",
+      "bioguide": "M001246",
+      "district": "NJ11",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Bonnie Watson Coleman",
+      "last": "Watson Coleman",
+      "first": "Bonnie",
+      "bioguide": "W000822",
+      "district": "NJ12",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Melanie A. Stansbury",
+      "last": "Stansbury",
+      "first": "Melanie",
+      "bioguide": "S001218",
+      "district": "NM01",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gabe Vasquez",
+      "last": "Vasquez",
+      "first": "Gabe",
+      "bioguide": "V000136",
+      "district": "NM02",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Teresa Leger Fernandez",
+      "last": "Leger Fernandez",
+      "first": "Teresa",
+      "bioguide": "L000273",
+      "district": "NM03",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Dina Titus",
+      "last": "Titus",
+      "first": "Dina",
+      "bioguide": "T000468",
+      "district": "NV01",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mark E. Amodei",
+      "last": "Amodei",
+      "first": "Mark",
+      "bioguide": "A000369",
+      "district": "NV02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Susie Lee",
+      "last": "Lee",
+      "first": "Susie",
+      "bioguide": "L000590",
+      "district": "NV03",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Steven Horsford",
+      "last": "Horsford",
+      "first": "Steven",
+      "bioguide": "H001066",
+      "district": "NV04",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nick LaLota",
+      "last": "LaLota",
+      "first": "Nick",
+      "bioguide": "L000598",
+      "district": "NY01",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Andrew R. Garbarino",
+      "last": "Garbarino",
+      "first": "Andrew",
+      "bioguide": "G000597",
+      "district": "NY02",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "chair",
+          "comcode": "HM00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Thomas R. Suozzi",
+      "last": "Suozzi",
+      "first": "Thomas",
+      "bioguide": "S001201",
+      "district": "NY03",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Laura Gillen",
+      "last": "Gillen",
+      "first": "Laura",
+      "bioguide": "G000602",
+      "district": "NY04",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gregory W. Meeks",
+      "last": "Meeks",
+      "first": "Gregory",
+      "bioguide": "M001137",
+      "district": "NY05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Grace Meng",
+      "last": "Meng",
+      "first": "Grace",
+      "bioguide": "M001188",
+      "district": "NY06",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nydia M. Velázquez",
+      "last": "Velázquez",
+      "first": "Nydia",
+      "bioguide": "V000081",
+      "district": "NY07",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Yvette D. Clarke",
+      "last": "Clarke",
+      "first": "Yvette",
+      "bioguide": "C001067",
+      "district": "NY09",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Daniel S. Goldman",
+      "last": "Goldman",
+      "first": "Daniel",
+      "bioguide": "G000599",
+      "district": "NY10",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nicole Malliotakis",
+      "last": "Malliotakis",
+      "first": "Nicole",
+      "bioguide": "M000317",
+      "district": "NY11",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jerrold Nadler",
+      "last": "Nadler",
+      "first": "Jerrold",
+      "bioguide": "N000002",
+      "district": "NY12",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Adriano Espaillat",
+      "last": "Espaillat",
+      "first": "Adriano",
+      "bioguide": "E000297",
+      "district": "NY13",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Alexandria Ocasio-Cortez",
+      "last": "Ocasio-Cortez",
+      "first": "Alexandria",
+      "bioguide": "O000172",
+      "district": "NY14",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ritchie Torres",
+      "last": "Torres",
+      "first": "Ritchie",
+      "bioguide": "T000486",
+      "district": "NY15",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "George Latimer",
+      "last": "Latimer",
+      "first": "George",
+      "bioguide": "L000606",
+      "district": "NY16",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael Lawler",
+      "last": "Lawler",
+      "first": "Michael",
+      "bioguide": "L000599",
+      "district": "NY17",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Patrick Ryan",
+      "last": "Ryan",
+      "first": "Patrick",
+      "bioguide": "R000579",
+      "district": "NY18",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Josh Riley",
+      "last": "Riley",
+      "first": "Josh",
+      "bioguide": "R000622",
+      "district": "NY19",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Paul Tonko",
+      "last": "Tonko",
+      "first": "Paul",
+      "bioguide": "T000469",
+      "district": "NY20",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Elise M. Stefanik",
+      "last": "Stefanik",
+      "first": "Elise",
+      "bioguide": "S001196",
+      "district": "NY21",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "John W. Mannion",
+      "last": "Mannion",
+      "first": "John",
+      "bioguide": "M001231",
+      "district": "NY22",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nicholas A. Langworthy",
+      "last": "Langworthy",
+      "first": "Nicholas",
+      "bioguide": "L000600",
+      "district": "NY23",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Claudia Tenney",
+      "last": "Tenney",
+      "first": "Claudia",
+      "bioguide": "T000478",
+      "district": "NY24",
+      "committees": [
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Joseph D. Morelle",
+      "last": "Morelle",
+      "first": "Joseph",
+      "bioguide": "M001206",
+      "district": "NY25",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Timothy M. Kennedy",
+      "last": "Kennedy",
+      "first": "Timothy",
+      "bioguide": "K000402",
+      "district": "NY26",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Greg Landsman",
+      "last": "Landsman",
+      "first": "Greg",
+      "bioguide": "L000601",
+      "district": "OH01",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "David J. Taylor",
+      "last": "Taylor",
+      "first": "David",
+      "bioguide": "T000490",
+      "district": "OH02",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Joyce Beatty",
+      "last": "Beatty",
+      "first": "Joyce",
+      "bioguide": "B001281",
+      "district": "OH03",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jim Jordan",
+      "last": "Jordan",
+      "first": "Jim",
+      "bioguide": "J000289",
+      "district": "OH04",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "judiciary",
+          "role": "chair",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert E. Latta",
+      "last": "Latta",
+      "first": "Robert",
+      "bioguide": "L000566",
+      "district": "OH05",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael A. Rulli",
+      "last": "Rulli",
+      "first": "Michael",
+      "bioguide": "R000619",
+      "district": "OH06",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Max L. Miller",
+      "last": "Miller",
+      "first": "Max",
+      "bioguide": "M001222",
+      "district": "OH07",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Warren Davidson",
+      "last": "Davidson",
+      "first": "Warren",
+      "bioguide": "D000626",
+      "district": "OH08",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Marcy Kaptur",
+      "last": "Kaptur",
+      "first": "Marcy",
+      "bioguide": "K000009",
+      "district": "OH09",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael R. Turner",
+      "last": "Turner",
+      "first": "Michael",
+      "bioguide": "T000463",
+      "district": "OH10",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Shontel M. Brown",
+      "last": "Brown",
+      "first": "Shontel",
+      "bioguide": "B001313",
+      "district": "OH11",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Troy Balderson",
+      "last": "Balderson",
+      "first": "Troy",
+      "bioguide": "B001306",
+      "district": "OH12",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Emilia Strong Sykes",
+      "last": "Sykes",
+      "first": "Emilia",
+      "bioguide": "S001223",
+      "district": "OH13",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "David P. Joyce",
+      "last": "Joyce",
+      "first": "David",
+      "bioguide": "J000295",
+      "district": "OH14",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Carey",
+      "last": "Carey",
+      "first": "Mike",
+      "bioguide": "C001126",
+      "district": "OH15",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kevin Hern",
+      "last": "Hern",
+      "first": "Kevin",
+      "bioguide": "H001082",
+      "district": "OK01",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Josh Brecheen",
+      "last": "Brecheen",
+      "first": "Josh",
+      "bioguide": "B001317",
+      "district": "OK02",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Frank D. Lucas",
+      "last": "Lucas",
+      "first": "Frank",
+      "bioguide": "L000491",
+      "district": "OK03",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tom Cole",
+      "last": "Cole",
+      "first": "Tom",
+      "bioguide": "C001053",
+      "district": "OK04",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "chair",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Stephanie I. Bice",
+      "last": "Bice",
+      "first": "Stephanie",
+      "bioguide": "B000740",
+      "district": "OK05",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Suzanne Bonamici",
+      "last": "Bonamici",
+      "first": "Suzanne",
+      "bioguide": "B001278",
+      "district": "OR01",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Cliff Bentz",
+      "last": "Bentz",
+      "first": "Cliff",
+      "bioguide": "B000668",
+      "district": "OR02",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Maxine Dexter",
+      "last": "Dexter",
+      "first": "Maxine",
+      "bioguide": "D000635",
+      "district": "OR03",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Val T. Hoyle",
+      "last": "Hoyle",
+      "first": "Val",
+      "bioguide": "H001094",
+      "district": "OR04",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Janelle S. Bynum",
+      "last": "Bynum",
+      "first": "Janelle",
+      "bioguide": "B001326",
+      "district": "OR05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Andrea Salinas",
+      "last": "Salinas",
+      "first": "Andrea",
+      "bioguide": "S001226",
+      "district": "OR06",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brian K. Fitzpatrick",
+      "last": "Fitzpatrick",
+      "first": "Brian",
+      "bioguide": "F000466",
+      "district": "PA01",
+      "committees": [
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brendan F. Boyle",
+      "last": "Boyle",
+      "first": "Brendan",
+      "bioguide": "B001296",
+      "district": "PA02",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Dwight Evans",
+      "last": "Evans",
+      "first": "Dwight",
+      "bioguide": "E000296",
+      "district": "PA03",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Madeleine Dean",
+      "last": "Dean",
+      "first": "Madeleine",
+      "bioguide": "D000631",
+      "district": "PA04",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mary Gay Scanlon",
+      "last": "Scanlon",
+      "first": "Mary Gay",
+      "bioguide": "S001205",
+      "district": "PA05",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Chrissy Houlahan",
+      "last": "Houlahan",
+      "first": "Chrissy",
+      "bioguide": "H001085",
+      "district": "PA06",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ryan Mackenzie",
+      "last": "Mackenzie",
+      "first": "Ryan",
+      "bioguide": "M001230",
+      "district": "PA07",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert P. Bresnahan, Jr.",
+      "last": "Bresnahan",
+      "first": "Robert",
+      "bioguide": "B001327",
+      "district": "PA08",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Daniel Meuser",
+      "last": "Meuser",
+      "first": "Daniel",
+      "bioguide": "M001204",
+      "district": "PA09",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Scott Perry",
+      "last": "Perry",
+      "first": "Scott",
+      "bioguide": "P000605",
+      "district": "PA10",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lloyd Smucker",
+      "last": "Smucker",
+      "first": "Lloyd",
+      "bioguide": "S001199",
+      "district": "PA11",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Summer L. Lee",
+      "last": "Lee",
+      "first": "Summer",
+      "bioguide": "L000602",
+      "district": "PA12",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "John Joyce",
+      "last": "Joyce",
+      "first": "John",
+      "bioguide": "J000302",
+      "district": "PA13",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Guy Reschenthaler",
+      "last": "Reschenthaler",
+      "first": "Guy",
+      "bioguide": "R000610",
+      "district": "PA14",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Glenn Thompson",
+      "last": "Thompson",
+      "first": "Glenn",
+      "bioguide": "T000467",
+      "district": "PA15",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "chair",
+          "comcode": "AG00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Kelly",
+      "last": "Kelly",
+      "first": "Mike",
+      "bioguide": "K000376",
+      "district": "PA16",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Christopher R. Deluzio",
+      "last": "Deluzio",
+      "first": "Christopher",
+      "bioguide": "D000530",
+      "district": "PA17",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Pablo José Hernández",
+      "last": "Hernández",
+      "first": "Pablo",
+      "bioguide": "H001103",
+      "district": "PR00",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gabe Amo",
+      "last": "Amo",
+      "first": "Gabe",
+      "bioguide": "A000380",
+      "district": "RI01",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Seth Magaziner",
+      "last": "Magaziner",
+      "first": "Seth",
+      "bioguide": "M001223",
+      "district": "RI02",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nancy Mace",
+      "last": "Mace",
+      "first": "Nancy",
+      "bioguide": "M000194",
+      "district": "SC01",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Joe Wilson",
+      "last": "Wilson",
+      "first": "Joe",
+      "bioguide": "W000795",
+      "district": "SC02",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sheri Biggs",
+      "last": "Biggs",
+      "first": "Sheri",
+      "bioguide": "B001325",
+      "district": "SC03",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "William R. Timmons IV",
+      "last": "Timmons",
+      "first": "William",
+      "bioguide": "T000480",
+      "district": "SC04",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ralph Norman",
+      "last": "Norman",
+      "first": "Ralph",
+      "bioguide": "N000190",
+      "district": "SC05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "James E. Clyburn",
+      "last": "Clyburn",
+      "first": "James",
+      "bioguide": "C000537",
+      "district": "SC06",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Russell Fry",
+      "last": "Fry",
+      "first": "Russell",
+      "bioguide": "F000478",
+      "district": "SC07",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Dusty Johnson",
+      "last": "Johnson",
+      "first": "Dusty",
+      "bioguide": "J000301",
+      "district": "SD00",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Diana Harshbarger",
+      "last": "Harshbarger",
+      "first": "Diana",
+      "bioguide": "H001086",
+      "district": "TN01",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tim Burchett",
+      "last": "Burchett",
+      "first": "Tim",
+      "bioguide": "B001309",
+      "district": "TN02",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Charles J. \"Chuck\" Fleischmann",
+      "last": "Fleischmann",
+      "first": "Charles",
+      "bioguide": "F000459",
+      "district": "TN03",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Scott DesJarlais",
+      "last": "DesJarlais",
+      "first": "Scott",
+      "bioguide": "D000616",
+      "district": "TN04",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Andrew Ogles",
+      "last": "Ogles",
+      "first": "Andrew",
+      "bioguide": "O000175",
+      "district": "TN05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "John W. Rose",
+      "last": "Rose",
+      "first": "John",
+      "bioguide": "R000612",
+      "district": "TN06",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Matt Van Epps",
+      "last": "Van Epps",
+      "first": "Matt",
+      "bioguide": "V000139",
+      "district": "TN07",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "David Kustoff",
+      "last": "Kustoff",
+      "first": "David",
+      "bioguide": "K000392",
+      "district": "TN08",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Steve Cohen",
+      "last": "Cohen",
+      "first": "Steve",
+      "bioguide": "C001068",
+      "district": "TN09",
+      "committees": [
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Nathaniel Moran",
+      "last": "Moran",
+      "first": "Nathaniel",
+      "bioguide": "M001224",
+      "district": "TX01",
+      "committees": [
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Dan Crenshaw",
+      "last": "Crenshaw",
+      "first": "Dan",
+      "bioguide": "C001120",
+      "district": "TX02",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Keith Self",
+      "last": "Self",
+      "first": "Keith",
+      "bioguide": "S001224",
+      "district": "TX03",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Pat Fallon",
+      "last": "Fallon",
+      "first": "Pat",
+      "bioguide": "F000246",
+      "district": "TX04",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lance Gooden",
+      "last": "Gooden",
+      "first": "Lance",
+      "bioguide": "G000589",
+      "district": "TX05",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jake Ellzey",
+      "last": "Ellzey",
+      "first": "Jake",
+      "bioguide": "E000071",
+      "district": "TX06",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lizzie Fletcher",
+      "last": "Fletcher",
+      "first": "Lizzie",
+      "bioguide": "F000468",
+      "district": "TX07",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Morgan Luttrell",
+      "last": "Luttrell",
+      "first": "Morgan",
+      "bioguide": "L000603",
+      "district": "TX08",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Al Green",
+      "last": "Green",
+      "first": "Al",
+      "bioguide": "G000553",
+      "district": "TX09",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael T. McCaul",
+      "last": "McCaul",
+      "first": "Michael",
+      "bioguide": "M001157",
+      "district": "TX10",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "August Pfluger",
+      "last": "Pfluger",
+      "first": "August",
+      "bioguide": "P000048",
+      "district": "TX11",
+      "committees": [
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Craig A. Goldman",
+      "last": "Goldman",
+      "first": "Craig",
+      "bioguide": "G000601",
+      "district": "TX12",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ronny Jackson",
+      "last": "Jackson",
+      "first": "Ronny",
+      "bioguide": "J000304",
+      "district": "TX13",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Randy K. Weber, Sr.",
+      "last": "Weber",
+      "first": "Randy",
+      "bioguide": "W000814",
+      "district": "TX14",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Monica De La Cruz",
+      "last": "De La Cruz",
+      "first": "Monica",
+      "bioguide": "D000594",
+      "district": "TX15",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Veronica Escobar",
+      "last": "Escobar",
+      "first": "Veronica",
+      "bioguide": "E000299",
+      "district": "TX16",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Pete Sessions",
+      "last": "Sessions",
+      "first": "Pete",
+      "bioguide": "S000250",
+      "district": "TX17",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Christian D. Menefee",
+      "last": "Menefee",
+      "first": "Christian",
+      "bioguide": "M001245",
+      "district": "TX18",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jodey C. Arrington",
+      "last": "Arrington",
+      "first": "Jodey",
+      "bioguide": "A000375",
+      "district": "TX19",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "chair",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Joaquin Castro",
+      "last": "Castro",
+      "first": "Joaquin",
+      "bioguide": "C001091",
+      "district": "TX20",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        }
+      ]
+    },
+    {
+      "member_name": "Chip Roy",
+      "last": "Roy",
+      "first": "Chip",
+      "bioguide": "R000614",
+      "district": "TX21",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Troy E. Nehls",
+      "last": "Nehls",
+      "first": "Troy",
+      "bioguide": "N000026",
+      "district": "TX22",
+      "committees": [
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Beth Van Duyne",
+      "last": "Van Duyne",
+      "first": "Beth",
+      "bioguide": "V000134",
+      "district": "TX24",
+      "committees": [
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Roger Williams",
+      "last": "Williams",
+      "first": "Roger",
+      "bioguide": "W000816",
+      "district": "TX25",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "small-business",
+          "role": "chair",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brandon Gill",
+      "last": "Gill",
+      "first": "Brandon",
+      "bioguide": "G000603",
+      "district": "TX26",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael Cloud",
+      "last": "Cloud",
+      "first": "Michael",
+      "bioguide": "C001115",
+      "district": "TX27",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Henry Cuellar",
+      "last": "Cuellar",
+      "first": "Henry",
+      "bioguide": "C001063",
+      "district": "TX28",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Sylvia R. Garcia",
+      "last": "Garcia",
+      "first": "Sylvia",
+      "bioguide": "G000587",
+      "district": "TX29",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jasmine Crockett",
+      "last": "Crockett",
+      "first": "Jasmine",
+      "bioguide": "C001130",
+      "district": "TX30",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "John R. Carter",
+      "last": "Carter",
+      "first": "John",
+      "bioguide": "C001051",
+      "district": "TX31",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Julie Johnson",
+      "last": "Johnson",
+      "first": "Julie",
+      "bioguide": "J000310",
+      "district": "TX32",
+      "committees": [
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Marc A. Veasey",
+      "last": "Veasey",
+      "first": "Marc",
+      "bioguide": "V000131",
+      "district": "TX33",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Vicente Gonzalez",
+      "last": "Gonzalez",
+      "first": "Vicente",
+      "bioguide": "G000581",
+      "district": "TX34",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Greg Casar",
+      "last": "Casar",
+      "first": "Greg",
+      "bioguide": "C001131",
+      "district": "TX35",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Brian Babin",
+      "last": "Babin",
+      "first": "Brian",
+      "bioguide": "B001291",
+      "district": "TX36",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "chair",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Lloyd Doggett",
+      "last": "Doggett",
+      "first": "Lloyd",
+      "bioguide": "D000399",
+      "district": "TX37",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Wesley Hunt",
+      "last": "Hunt",
+      "first": "Wesley",
+      "bioguide": "H001095",
+      "district": "TX38",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Blake D. Moore",
+      "last": "Moore",
+      "first": "Blake",
+      "bioguide": "M001213",
+      "district": "UT01",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Celeste Maloy",
+      "last": "Maloy",
+      "first": "Celeste",
+      "bioguide": "M001228",
+      "district": "UT02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mike Kennedy",
+      "last": "Kennedy",
+      "first": "Mike",
+      "bioguide": "K000403",
+      "district": "UT03",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "Burgess Owens",
+      "last": "Owens",
+      "first": "Burgess",
+      "bioguide": "O000086",
+      "district": "UT04",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert J. Wittman",
+      "last": "Wittman",
+      "first": "Robert",
+      "bioguide": "W000804",
+      "district": "VA01",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jennifer A. Kiggans",
+      "last": "Kiggans",
+      "first": "Jennifer",
+      "bioguide": "K000399",
+      "district": "VA02",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Robert C. \"Bobby\" Scott",
+      "last": "Scott",
+      "first": "Robert",
+      "bioguide": "S000185",
+      "district": "VA03",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        }
+      ]
+    },
+    {
+      "member_name": "Jennifer L. McClellan",
+      "last": "McClellan",
+      "first": "Jennifer",
+      "bioguide": "M001227",
+      "district": "VA04",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "John J. McGuire III",
+      "last": "McGuire",
+      "first": "John",
+      "bioguide": "M001239",
+      "district": "VA05",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        }
+      ]
+    },
+    {
+      "member_name": "Ben Cline",
+      "last": "Cline",
+      "first": "Ben",
+      "bioguide": "C001118",
+      "district": "VA06",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Eugene Simon Vindman",
+      "last": "Vindman",
+      "first": "Eugene",
+      "bioguide": "V000138",
+      "district": "VA07",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Donald S. Beyer, Jr.",
+      "last": "Beyer",
+      "first": "Donald",
+      "bioguide": "B001292",
+      "district": "VA08",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "H. Morgan Griffith",
+      "last": "Griffith",
+      "first": "H.",
+      "bioguide": "G000568",
+      "district": "VA09",
+      "committees": [
+        {
+          "id": "house-administration",
+          "role": "member",
+          "comcode": "HA00"
+        },
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        },
+        {
+          "id": "rules",
+          "role": "member",
+          "comcode": "RU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Suhas Subramanyam",
+      "last": "Subramanyam",
+      "first": "Suhas",
+      "bioguide": "S001230",
+      "district": "VA10",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "ethics",
+          "role": "member",
+          "comcode": "SO00"
+        },
+        {
+          "id": "science-space-and-technology",
+          "role": "member",
+          "comcode": "SY00"
+        }
+      ]
+    },
+    {
+      "member_name": "James R. Walkinshaw",
+      "last": "Walkinshaw",
+      "first": "James",
+      "bioguide": "W000831",
+      "district": "VA11",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "homeland-security",
+          "role": "member",
+          "comcode": "HM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Stacey E. Plaskett",
+      "last": "Plaskett",
+      "first": "Stacey",
+      "bioguide": "P000610",
+      "district": "VI00",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "intelligence",
+          "role": "member",
+          "comcode": "IG00"
+        },
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Becca Balint",
+      "last": "Balint",
+      "first": "Becca",
+      "bioguide": "B001318",
+      "district": "VT00",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Suzan K. DelBene",
+      "last": "DelBene",
+      "first": "Suzan",
+      "bioguide": "D000617",
+      "district": "WA01",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Rick Larsen",
+      "last": "Larsen",
+      "first": "Rick",
+      "bioguide": "L000560",
+      "district": "WA02",
+      "committees": [
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Marie Gluesenkamp Perez",
+      "last": "Perez",
+      "first": "Marie",
+      "bioguide": "G000600",
+      "district": "WA03",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Dan Newhouse",
+      "last": "Newhouse",
+      "first": "Dan",
+      "bioguide": "N000189",
+      "district": "WA04",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Michael Baumgartner",
+      "last": "Baumgartner",
+      "first": "Michael",
+      "bioguide": "B001322",
+      "district": "WA05",
+      "committees": [
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Emily Randall",
+      "last": "Randall",
+      "first": "Emily",
+      "bioguide": "R000621",
+      "district": "WA06",
+      "committees": [
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        }
+      ]
+    },
+    {
+      "member_name": "Pramila Jayapal",
+      "last": "Jayapal",
+      "first": "Pramila",
+      "bioguide": "J000298",
+      "district": "WA07",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Kim Schrier",
+      "last": "Schrier",
+      "first": "Kim",
+      "bioguide": "S001216",
+      "district": "WA08",
+      "committees": [
+        {
+          "id": "energy-and-commerce",
+          "role": "member",
+          "comcode": "IF00"
+        }
+      ]
+    },
+    {
+      "member_name": "Adam Smith",
+      "last": "Smith",
+      "first": "Adam",
+      "bioguide": "S000510",
+      "district": "WA09",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        }
+      ]
+    },
+    {
+      "member_name": "Marilyn Strickland",
+      "last": "Strickland",
+      "first": "Marilyn",
+      "bioguide": "S001159",
+      "district": "WA10",
+      "committees": [
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        }
+      ]
+    },
+    {
+      "member_name": "Bryan Steil",
+      "last": "Steil",
+      "first": "Bryan",
+      "bioguide": "S001213",
+      "district": "WI01",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "house-administration",
+          "role": "chair",
+          "comcode": "HA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Mark Pocan",
+      "last": "Pocan",
+      "first": "Mark",
+      "bioguide": "P000607",
+      "district": "WI02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        },
+        {
+          "id": "foreign-affairs",
+          "role": "member",
+          "comcode": "FA00"
+        }
+      ]
+    },
+    {
+      "member_name": "Derrick Van Orden",
+      "last": "Van Orden",
+      "first": "Derrick",
+      "bioguide": "V000135",
+      "district": "WI03",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "armed-services",
+          "role": "member",
+          "comcode": "AS00"
+        },
+        {
+          "id": "veterans-affairs",
+          "role": "member",
+          "comcode": "VR00"
+        }
+      ]
+    },
+    {
+      "member_name": "Gwen Moore",
+      "last": "Moore",
+      "first": "Gwen",
+      "bioguide": "M001160",
+      "district": "WI04",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Scott Fitzgerald",
+      "last": "Fitzgerald",
+      "first": "Scott",
+      "bioguide": "F000471",
+      "district": "WI05",
+      "committees": [
+        {
+          "id": "financial-services",
+          "role": "member",
+          "comcode": "BA00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Glenn Grothman",
+      "last": "Grothman",
+      "first": "Glenn",
+      "bioguide": "G000576",
+      "district": "WI06",
+      "committees": [
+        {
+          "id": "budget",
+          "role": "member",
+          "comcode": "BU00"
+        },
+        {
+          "id": "education-and-workforce",
+          "role": "member",
+          "comcode": "ED00"
+        },
+        {
+          "id": "oversight-and-government-reform",
+          "role": "member",
+          "comcode": "GO00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Thomas P. Tiffany",
+      "last": "Tiffany",
+      "first": "Thomas",
+      "bioguide": "T000165",
+      "district": "WI07",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    },
+    {
+      "member_name": "Tony Wied",
+      "last": "Wied",
+      "first": "Tony",
+      "bioguide": "W000829",
+      "district": "WI08",
+      "committees": [
+        {
+          "id": "agriculture",
+          "role": "member",
+          "comcode": "AG00"
+        },
+        {
+          "id": "transportation-and-infrastructure",
+          "role": "member",
+          "comcode": "PW00"
+        },
+        {
+          "id": "small-business",
+          "role": "member",
+          "comcode": "SM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Carol D. Miller",
+      "last": "Miller",
+      "first": "Carol",
+      "bioguide": "M001205",
+      "district": "WV01",
+      "committees": [
+        {
+          "id": "ways-and-means",
+          "role": "member",
+          "comcode": "WM00"
+        }
+      ]
+    },
+    {
+      "member_name": "Riley M. Moore",
+      "last": "Moore",
+      "first": "Riley",
+      "bioguide": "M001235",
+      "district": "WV02",
+      "committees": [
+        {
+          "id": "appropriations",
+          "role": "member",
+          "comcode": "AP00"
+        }
+      ]
+    },
+    {
+      "member_name": "Harriet M. Hageman",
+      "last": "Hageman",
+      "first": "Harriet",
+      "bioguide": "H001096",
+      "district": "WY00",
+      "committees": [
+        {
+          "id": "natural-resources",
+          "role": "member",
+          "comcode": "II00"
+        },
+        {
+          "id": "judiciary",
+          "role": "member",
+          "comcode": "JU00"
+        }
+      ]
+    }
+  ]
+}

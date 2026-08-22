@@ -1,0 +1,440 @@
+{
+  "at": "2026-08-21T22:23:14.000Z",
+  "desks": 28,
+  "catalog_objects": 12,
+  "still_empty_rows": {
+    "members": 0,
+    "parties": 0,
+    "pledges": 28,
+    "votes": 28,
+    "gap": 28,
+    "committees": 28,
+    "ethics": 28,
+    "money": 27,
+    "institutional": 28,
+    "issues": 25
+  },
+  "roster": {
+    "gate": "sitting-members",
+    "sitting_total": 13631,
+    "desks_with_names": 28,
+    "desks_incomplete_flag": 0,
+    "holes": [
+      {
+        "iso2": "ca",
+        "sitting": 338,
+        "claimed": 343,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "338 of claimed 343; not padded"
+      },
+      {
+        "iso2": "mx",
+        "sitting": 496,
+        "claimed": 500,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "496 of claimed 500; not padded"
+      },
+      {
+        "iso2": "ng",
+        "sitting": 358,
+        "claimed": 360,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "358 of claimed 360; not padded"
+      },
+      {
+        "iso2": "za",
+        "sitting": 398,
+        "claimed": 400,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "398 of claimed 400; not padded"
+      },
+      {
+        "iso2": "cn",
+        "sitting": 2849,
+        "claimed": 2977,
+        "party_unknown": 1192,
+        "no_district": 0,
+        "note": "2849 of claimed 2977; not padded; party unknown 1192/2849; not invented"
+      },
+      {
+        "iso2": "in",
+        "sitting": 540,
+        "claimed": 543,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "540 of claimed 543; not padded"
+      },
+      {
+        "iso2": "il",
+        "sitting": 118,
+        "claimed": 120,
+        "party_unknown": 0,
+        "no_district": 118,
+        "note": "118 of claimed 120; not padded; district blank 118/118; not invented"
+      },
+      {
+        "iso2": "de",
+        "sitting": 630,
+        "claimed": null,
+        "party_unknown": 620,
+        "no_district": 596,
+        "note": "party unknown 620/630; not invented; district blank 596/630; not invented"
+      },
+      {
+        "iso2": "it",
+        "sitting": 400,
+        "claimed": null,
+        "party_unknown": 334,
+        "no_district": 395,
+        "note": "party unknown 334/400; not invented; district blank 395/400; not invented"
+      },
+      {
+        "iso2": "ua",
+        "sitting": 392,
+        "claimed": 450,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "392 of claimed 450; not padded"
+      },
+      {
+        "iso2": "id",
+        "sitting": 569,
+        "claimed": 580,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "569 of claimed 580; not padded"
+      },
+      {
+        "iso2": "tr",
+        "sitting": 591,
+        "claimed": 600,
+        "party_unknown": 0,
+        "no_district": 0,
+        "note": "591 of claimed 600; not padded"
+      },
+      {
+        "iso2": "ke",
+        "sitting": 348,
+        "claimed": 349,
+        "party_unknown": 1,
+        "no_district": 0,
+        "note": "348 of claimed 349; not padded"
+      }
+    ],
+    "desks": [
+      {
+        "iso2": "us",
+        "sitting": 437,
+        "claimed": 435,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 3,
+        "source_url": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
+        "note": "Currently sitting only. Party is profile, not the score."
+      },
+      {
+        "iso2": "ca",
+        "sitting": 338,
+        "claimed": 343,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 6,
+        "source_url": "https://www.ourcommons.ca/members/en/search/csv",
+        "note": "Currently sitting House of Commons from ourcommons.ca CSV (no End Date). Vacancies not padded. Party is profile, not the score."
+      },
+      {
+        "iso2": "kr",
+        "sitting": 302,
+        "claimed": null,
+        "incomplete": false,
+        "party_unknown": 3,
+        "no_district": 0,
+        "parties": 9,
+        "source_url": "https://en.wikipedia.org/wiki/List_of_members_of_the_National_Assembly_(South_Korea),_2024–2028",
+        "note": "Currently sitting only. Party is profile, not the score."
+      },
+      {
+        "iso2": "mx",
+        "sitting": 496,
+        "claimed": 500,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 7,
+        "source_url": "https://es.wikipedia.org/wiki/Anexo:LXVI_Legislatura_del_Congreso_de_la_Unión_de_México",
+        "note": "Currently sitting LXVI Chamber 496 of statutory 500 (4 vacant listed, not padded). Party is profile, not the score. Members not rewritten this closeout."
+      },
+      {
+        "iso2": "ar",
+        "sitting": 257,
+        "claimed": 257,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 20,
+        "source_url": "https://datos.hcdn.gob.ar/dataset/a80e0fa7-d73a-4ed1-9dec-80465e368951/resource/638cf72a-f993-4211-80e1-43984a529e4f/download/diputados_actuales2.0.json",
+        "note": "Currently sitting from HCDN Datos Abiertos composición actual. Party is profile, not the score."
+      },
+      {
+        "iso2": "br",
+        "sitting": 513,
+        "claimed": 513,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 22,
+        "source_url": "https://dadosabertos.camara.leg.br/api/v2/deputados?ordem=ASC&ordenarPor=nome",
+        "note": "Currently sitting (em exercício, legislatura 57) from Câmara dados abertos. Party is profile, not the score."
+      },
+      {
+        "iso2": "ng",
+        "sitting": 358,
+        "claimed": 360,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 12,
+        "source_url": "https://naltf.gov.ng/honorable-members/",
+        "note": "Sitting House roster 358 vs seats 360. Official nass.gov.ng dump 245; naltf.gov.ng 358; Wikipedia 138. Honest incomplete."
+      },
+      {
+        "iso2": "za",
+        "sitting": 398,
+        "claimed": 400,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 18,
+        "source_url": "https://pmg.org.za/page/National%20Assembly%20Members",
+        "note": "Sitting National Assembly roster 398 vs seats 400. Sources: https://www.parliament.gov.za/group-details?chamber=2; https://www.parliament.gov.za/members-of-parliament; https://pmg.org.za/page/National%20Assembly%20Members; https://en.wikipedia.org/wiki/List_of_National_Assembly_members_of_the_28th_Parliament_of_South_Africa. Honest incomplete."
+      },
+      {
+        "iso2": "cn",
+        "sitting": 2849,
+        "claimed": 2977,
+        "incomplete": false,
+        "party_unknown": 1192,
+        "no_district": 0,
+        "parties": 13,
+        "source_url": "https://zh.wikipedia.org/wiki/第十四屆全國人民代表大會代表名單",
+        "note": "Verified sitting names from Wikipedia 「第十四屆全國人民代表大會代表名單」 (page states 2858 current vs 2977 elected). Official npc.gov.cn index was not a machine-readable full roster. Honest incomplete. Do not invent names. Party is profile, not the score."
+      },
+      {
+        "iso2": "in",
+        "sitting": 540,
+        "claimed": 543,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 41,
+        "source_url": "https://sansad.in/api_ls/member?loksabha=18",
+        "note": "Currently sitting from Digital Sansad 18th Lok Sabha API (status=Sitting). Vacancies not padded. Party is profile, not the score."
+      },
+      {
+        "iso2": "il",
+        "sitting": 118,
+        "claimed": 120,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 118,
+        "parties": 13,
+        "source_url": "https://www.wikidata.org/wiki/Q4047513",
+        "note": "Currently sitting from Wikidata P39 with no end date (118 of statutory 120; not padded). Party is profile, not the score. Members not rewritten this closeout."
+      },
+      {
+        "iso2": "jp",
+        "sitting": 465,
+        "claimed": 465,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 8,
+        "source_url": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/member/mem_a.htm",
+        "note": "Currently sitting House of Representatives from official English A–Z mem_*.htm (Shift_JIS). Merged with prior 305; deduped by id/name. Unclosed </a> rows on later letters included. Party is profile, not the score."
+      },
+      {
+        "iso2": "tw",
+        "sitting": 113,
+        "claimed": 113,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 4,
+        "source_url": "https://zh.wikipedia.org/wiki/立法院第十一屆立法委員名單",
+        "note": "Currently sitting 11th Legislative Yuan from Wikipedia member tables (district, indigenous, party-list). Leavers table excluded. Party is profile, not the score."
+      },
+      {
+        "iso2": "gb",
+        "sitting": 650,
+        "claimed": null,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 18,
+        "source_url": "https://members-api.parliament.uk/api/Members/Search?House=Commons&IsCurrentMember=true",
+        "note": "Currently sitting only. Party is profile, not the score."
+      },
+      {
+        "iso2": "de",
+        "sitting": 630,
+        "claimed": null,
+        "incomplete": false,
+        "party_unknown": 620,
+        "no_district": 596,
+        "parties": 5,
+        "source_url": "https://www.wikidata.org/wiki/Q1939555",
+        "note": "Currently sitting from Wikidata P39 with no end date. Party is profile, not the score."
+      },
+      {
+        "iso2": "fr",
+        "sitting": 595,
+        "claimed": null,
+        "incomplete": false,
+        "party_unknown": 23,
+        "no_district": 12,
+        "parties": 16,
+        "source_url": "https://www.wikidata.org/wiki/Q3044918",
+        "note": "Currently sitting from Wikidata P39 with no end date. Party is profile, not the score."
+      },
+      {
+        "iso2": "it",
+        "sitting": 400,
+        "claimed": null,
+        "incomplete": false,
+        "party_unknown": 334,
+        "no_district": 395,
+        "parties": 7,
+        "source_url": "https://www.wikidata.org/wiki/Q18558478",
+        "note": "Currently sitting from Wikidata P39 with no end date. Party is profile, not the score."
+      },
+      {
+        "iso2": "es",
+        "sitting": 350,
+        "claimed": 350,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 16,
+        "source_url": "https://www.congreso.es/webpublica/opendata/diputados/DiputadosActivos__20260820050006.json",
+        "note": "Currently sitting deputies from Congreso open data DiputadosActivos. Party is profile, not the score."
+      },
+      {
+        "iso2": "pl",
+        "sitting": 460,
+        "claimed": 460,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 12,
+        "source_url": "https://api.sejm.gov.pl/sejm/term10/MP",
+        "note": "Currently sitting 10th-term Sejm deputies from api.sejm.gov.pl (active=true). Party is profile, not the score."
+      },
+      {
+        "iso2": "ua",
+        "sitting": 392,
+        "claimed": 450,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 9,
+        "source_url": "https://data.rada.gov.ua/ogd/mps/skl9/mps09-data.csv",
+        "note": "Currently sitting People's Deputies of the 9th convocation from data.rada.gov.ua. 392 sitting of 450 statutory seats (58 vacant; wartime, no full election since 2019). Vacancies not padded. Party/caucus is profile, not the score."
+      },
+      {
+        "iso2": "au",
+        "sitting": 151,
+        "claimed": 151,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 9,
+        "source_url": "https://en.wikipedia.org/wiki/Members_of_the_Australian_House_of_Representatives,_2025–2028",
+        "note": "Currently sitting House members, 48th Parliament (Wikipedia current-term list). Vacant seats not padded. Party is profile, not the score."
+      },
+      {
+        "iso2": "nz",
+        "sitting": 123,
+        "claimed": 123,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 6,
+        "source_url": "https://en.wikipedia.org/wiki/54th_New_Zealand_Parliament",
+        "note": "Currently sitting 54th Parliament MPs from Wikipedia current-term party tables. Party is profile, not the score."
+      },
+      {
+        "iso2": "id",
+        "sitting": 569,
+        "claimed": 580,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 8,
+        "source_url": "https://id.wikipedia.org/wiki/Daftar_anggota_Dewan_Perwakilan_Rakyat_Republik_Indonesia_2024–2029",
+        "note": "Currently sitting DPR 2024–2029 from Indonesian Wikipedia Nama/Fraksi tables. First-of-dapil rows restored (prior parser treated dapil links as names). Faction-tagged rows only (sums to 580). Official dpr.go.id returned 403. Party is profile, not the score."
+      },
+      {
+        "iso2": "ph",
+        "sitting": 317,
+        "claimed": 316,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 72,
+        "source_url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_House_of_Representatives_of_the_Philippines",
+        "note": "Currently sitting House members, 20th Congress (Wikipedia current list). Party is profile, not the score."
+      },
+      {
+        "iso2": "tr",
+        "sitting": 591,
+        "claimed": 600,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 16,
+        "source_url": "https://www.tbmm.gov.tr/milletvekili/AllList",
+        "note": "Currently sitting 28th-term TBMM deputies from tbmm.gov.tr AllList. Vacancies not padded. Party is profile, not the score."
+      },
+      {
+        "iso2": "eg",
+        "sitting": 596,
+        "claimed": 596,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 16,
+        "source_url": "https://www.parliament.gov.eg/MembersDetails.aspx",
+        "note": "Currently sitting from parliament.gov.eg MembersDetails.aspx?id=1..596. Speaker (id 572) from ParliamentPresident.aspx because the detail page is empty. Party is profile, not the score. 596 vs expected 596."
+      },
+      {
+        "iso2": "ke",
+        "sitting": 348,
+        "claimed": 349,
+        "incomplete": false,
+        "party_unknown": 1,
+        "no_district": 0,
+        "parties": 25,
+        "source_url": "https://www.parliament.go.ke/the-national-assembly/mps",
+        "note": "Currently sitting National Assembly. Merged Wikipedia constituency + county women kit with official parliament.go.ke nominated members. Three name-order dupes dropped. Speaker excluded. One nominated slot unverified, not padded. Party is profile, not the score."
+      },
+      {
+        "iso2": "gh",
+        "sitting": 275,
+        "claimed": 275,
+        "incomplete": false,
+        "party_unknown": 0,
+        "no_district": 0,
+        "parties": 3,
+        "source_url": "https://en.wikipedia.org/wiki/List_of_MPs_elected_in_the_2024_Ghanaian_general_election",
+        "note": "Currently sitting MPs from Wikipedia 2024 Ghanaian general election list. Party is profile, not the score."
+      }
+    ],
+    "note": "populate-full.mjs seeds empty rows; do not re-run it over this tree. Sitting names landed via pull+dedup. Korea remix roster stays the canonical Korean-language kit. Votes/pledges/money remain a later gate. Do not invent names."
+  }
+}

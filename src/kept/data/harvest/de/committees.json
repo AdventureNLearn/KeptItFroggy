@@ -1,0 +1,57 @@
+{
+  "iso2": "de",
+  "source_url": "https://www.bundestag.de/ausschuesse",
+  "retrieved": "2026-08-21",
+  "incomplete": true,
+  "note": "Partial list from bundestag.de/ausschuesse. Remaining Ausschüsse not loaded. Chairs not harvested.",
+  "items": [
+    {
+      "id": "wirtschaft-energie",
+      "kind": "standing",
+      "name_en": "Economy and Energy",
+      "name_native": "Wirtschaft und Energie",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "recht",
+      "kind": "standing",
+      "name_en": "Law and Consumer Protection",
+      "name_native": "Recht und Verbraucherschutz",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "tourismus",
+      "kind": "standing",
+      "name_en": "Tourism",
+      "name_native": "Tourismus",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "wohnen",
+      "kind": "standing",
+      "name_en": "Housing, Urban Development, Building and Municipalities",
+      "name_native": "Wohnen, Stadtentwicklung, Bauwesen und Kommunen",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "nachhaltigkeit",
+      "kind": "standing",
+      "name_en": "Parliamentary Advisory Council on Sustainable Development",
+      "name_native": "Parlamentarischer Beirat für nachhaltige Entwicklung und Zukunftsfragen",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "haushalt",
+      "kind": "standing",
+      "name_en": "Budget",
+      "name_native": "Haushalt",
+      "seats": null,
+      "regulatory": true
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "iso2": "gb",
+  "source_url": "https://committees-api.parliament.uk/api/Committees?House=1&CommitteeStatus=Current",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Current House of Commons select committees from parliament.uk. Delegated-legislation and private bills omitted. Chairs not harvested.",
+  "items": [
+    {
+      "id": "administration",
+      "kind": "special",
+      "name_en": "Administration Committee",
+      "name_native": "Administration Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "backbench-business",
+      "kind": "special",
+      "name_en": "Backbench Business Committee",
+      "name_native": "Backbench Business Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "business-and-trade",
+      "kind": "standing",
+      "name_en": "Business and Trade Committee",
+      "name_native": "Business and Trade Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "committee-of-privileges",
+      "kind": "special",
+      "name_en": "Committee of Privileges",
+      "name_native": "Committee of Privileges",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "committee-of-selection",
+      "kind": "special",
+      "name_en": "Committee of Selection",
+      "name_native": "Committee of Selection",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "standards",
+      "kind": "special",
+      "name_en": "Committee on Standards",
+      "name_native": "Committee on Standards",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "committees-on-arms-export-controls",
+      "kind": "special",
+      "name_en": "Committees on Arms Export Controls",
+      "name_native": "Committees on Arms Export Controls",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "culture-media-and-sport",
+      "kind": "standing",
+      "name_en": "Culture, Media and Sport Committee",
+      "name_native": "Culture, Media and Sport Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "defence",
+      "kind": "standing",
+      "name_en": "Defence Committee",
+      "name_native": "Defence Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "education",
+      "kind": "standing",
+      "name_en": "Education Committee",
+      "name_native": "Education Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "energy-security-and-net-zero",
+      "kind": "standing",
+      "name_en": "Energy Security and Net Zero Committee",
+      "name_native": "Energy Security and Net Zero Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "environment-food-and-rural-affairs",
+      "kind": "standing",
+      "name_en": "Environment, Food and Rural Affairs Committee",
+      "name_native": "Environment, Food and Rural Affairs Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "environmental-audit",
+      "kind": "standing",
+      "name_en": "Environmental Audit Committee",
+      "name_native": "Environmental Audit Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "finance",
+      "kind": "standing",
+      "name_en": "Finance Committee (Commons)",
+      "name_native": "Finance Committee (Commons)",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "foreign-affairs",
+      "kind": "standing",
+      "name_en": "Foreign Affairs Committee",
+      "name_native": "Foreign Affairs Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "health-and-social-care",
+      "kind": "standing",
+      "name_en": "Health and Social Care Committee",
+      "name_native": "Health and Social Care Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "home-affairs",
+      "kind": "standing",
+      "name_en": "Home Affairs Committee",
+      "name_native": "Home Affairs Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "housing-communities-and-local-government",
+      "kind": "standing",
+      "name_en": "Housing, Communities and Local Government Committee",
+      "name_native": "Housing, Communities and Local Government Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "international-development",
+      "kind": "standing",
+      "name_en": "International Development Committee",
+      "name_native": "International Development Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "justice",
+      "kind": "standing",
+      "name_en": "Justice Committee",
+      "name_native": "Justice Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "liaison",
+      "kind": "special",
+      "name_en": "Liaison Committee (Commons)",
+      "name_native": "Liaison Committee (Commons)",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "members-estimate",
+      "kind": "special",
+      "name_en": "Members Estimate Committee",
+      "name_native": "Members Estimate Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "modernisation",
+      "kind": "special",
+      "name_en": "Modernisation Committee",
+      "name_native": "Modernisation Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "northern-ireland-affairs",
+      "kind": "standing",
+      "name_en": "Northern Ireland Affairs Committee",
+      "name_native": "Northern Ireland Affairs Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "petitions",
+      "kind": "special",
+      "name_en": "Petitions Committee",
+      "name_native": "Petitions Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "procedure",
+      "kind": "special",
+      "name_en": "Procedure Committee",
+      "name_native": "Procedure Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "public-accounts",
+      "kind": "standing",
+      "name_en": "Public Accounts Committee",
+      "name_native": "Public Accounts Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "public-administration-and-constitutional-affairs",
+      "kind": "special",
+      "name_en": "Public Administration and Constitutional Affairs Committee",
+      "name_native": "Public Administration and Constitutional Affairs Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "science-innovation-and-technology",
+      "kind": "standing",
+      "name_en": "Science, Innovation and Technology Committee",
+      "name_native": "Science, Innovation and Technology Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "scottish-affairs",
+      "kind": "standing",
+      "name_en": "Scottish Affairs Committee",
+      "name_native": "Scottish Affairs Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "standing-orders",
+      "kind": "special",
+      "name_en": "Standing Orders Committee (Commons)",
+      "name_native": "Standing Orders Committee (Commons)",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "statutory-instruments-select",
+      "kind": "special",
+      "name_en": "Statutory Instruments (Select Committee)",
+      "name_native": "Statutory Instruments (Select Committee)",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "transport",
+      "kind": "standing",
+      "name_en": "Transport Committee",
+      "name_native": "Transport Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "treasury",
+      "kind": "standing",
+      "name_en": "Treasury Committee",
+      "name_native": "Treasury Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "welsh-affairs",
+      "kind": "standing",
+      "name_en": "Welsh Affairs Committee",
+      "name_native": "Welsh Affairs Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "women-and-equalities",
+      "kind": "standing",
+      "name_en": "Women and Equalities Committee",
+      "name_native": "Women and Equalities Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "work-and-pensions",
+      "kind": "standing",
+      "name_en": "Work and Pensions Committee",
+      "name_native": "Work and Pensions Committee",
+      "seats": null,
+      "regulatory": true
+    }
+  ]
+}

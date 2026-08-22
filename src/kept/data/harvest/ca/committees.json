@@ -1,0 +1,249 @@
+{
+  "iso2": "ca",
+  "source_url": "https://www.ourcommons.ca/committees/en/list",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Standing committee names from the public list. Chairs and seats empty unless the register printed them.",
+  "items": [
+    {
+      "id": "acva",
+      "kind": "standing",
+      "name_en": "Veterans Affairs",
+      "name_native": "Veterans Affairs",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "agri",
+      "kind": "standing",
+      "name_en": "Agriculture and Agri-Food",
+      "name_native": "Agriculture and Agri-Food",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "chpc",
+      "kind": "standing",
+      "name_en": "Canadian Heritage",
+      "name_native": "Canadian Heritage",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "ciit",
+      "kind": "standing",
+      "name_en": "International Trade",
+      "name_native": "International Trade",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "cimm",
+      "kind": "standing",
+      "name_en": "Citizenship and Immigration",
+      "name_native": "Citizenship and Immigration",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "envi",
+      "kind": "standing",
+      "name_en": "Environment and Sustainable Development",
+      "name_native": "Environment and Sustainable Development",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "ethi",
+      "kind": "standing",
+      "name_en": "Access to Information, Privacy and Ethics",
+      "name_native": "Access to Information, Privacy and Ethics",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "faae",
+      "kind": "standing",
+      "name_en": "Foreign Affairs and International Development",
+      "name_native": "Foreign Affairs and International Development",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "fewo",
+      "kind": "standing",
+      "name_en": "Status of Women",
+      "name_native": "Status of Women",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "fina",
+      "kind": "standing",
+      "name_en": "Finance",
+      "name_native": "Finance",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "fopo",
+      "kind": "standing",
+      "name_en": "Fisheries and Oceans",
+      "name_native": "Fisheries and Oceans",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "hesa",
+      "kind": "standing",
+      "name_en": "Health",
+      "name_native": "Health",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "huma",
+      "kind": "standing",
+      "name_en": "Human Resources, Skills and Social Development and the Status of Persons with Disabilities",
+      "name_native": "Human Resources, Skills and Social Development and the Status of Persons with Disabilities",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "inan",
+      "kind": "standing",
+      "name_en": "Indigenous and Northern Affairs",
+      "name_native": "Indigenous and Northern Affairs",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "indu",
+      "kind": "standing",
+      "name_en": "Industry and Technology",
+      "name_native": "Industry and Technology",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "just",
+      "kind": "standing",
+      "name_en": "Justice and Human Rights",
+      "name_native": "Justice and Human Rights",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "lang",
+      "kind": "standing",
+      "name_en": "Official Languages",
+      "name_native": "Official Languages",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "nddn",
+      "kind": "standing",
+      "name_en": "National Defence",
+      "name_native": "National Defence",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "oggo",
+      "kind": "standing",
+      "name_en": "Government Operations and Estimates",
+      "name_native": "Government Operations and Estimates",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "pacp",
+      "kind": "standing",
+      "name_en": "Public Accounts",
+      "name_native": "Public Accounts",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "proc",
+      "kind": "standing",
+      "name_en": "Procedure and House Affairs",
+      "name_native": "Procedure and House Affairs",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "rnnr",
+      "kind": "standing",
+      "name_en": "Natural Resources",
+      "name_native": "Natural Resources",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "secu",
+      "kind": "standing",
+      "name_en": "Public Safety and National Security",
+      "name_native": "Public Safety and National Security",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "srsr",
+      "kind": "standing",
+      "name_en": "Science and Research",
+      "name_native": "Science and Research",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "tran",
+      "kind": "standing",
+      "name_en": "Transport, Infrastructure and Communities",
+      "name_native": "Transport, Infrastructure and Communities",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "liai",
+      "kind": "special",
+      "name_en": "Liaison",
+      "name_native": "Liaison",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "amad",
+      "kind": "special",
+      "name_en": "Medical Assistance in Dying",
+      "name_native": "Medical Assistance in Dying",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "bcan",
+      "kind": "special",
+      "name_en": "Exercise of Powers Under the Building Canada Act",
+      "name_native": "Exercise of Powers Under the Building Canada Act",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "bili",
+      "kind": "special",
+      "name_en": "Library of Parliament",
+      "name_native": "Library of Parliament",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "regs",
+      "kind": "special",
+      "name_en": "Scrutiny of Regulations",
+      "name_native": "Scrutiny of Regulations",
+      "seats": null,
+      "regulatory": false
+    }
+  ]
+}

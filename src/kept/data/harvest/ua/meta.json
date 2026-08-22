@@ -1,0 +1,14 @@
+{
+  "iso2": "ua",
+  "name": "Ukraine",
+  "chamber": "Verkhovna Rada",
+  "session": "IX",
+  "seats": 450,
+  "counts": {
+    "members": 392,
+    "sitting": 392
+  },
+  "roster_source": "https://data.rada.gov.ua/ogd/mps/skl9/mps09-data.csv",
+  "incomplete": false,
+  "note": "Currently sitting People's Deputies of the 9th convocation from data.rada.gov.ua. 392 sitting of 450 statutory seats (58 vacant; wartime, no full election since 2019). Vacancies not padded. Party/caucus is profile, not the score."
+}

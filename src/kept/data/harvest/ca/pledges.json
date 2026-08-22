@@ -1,0 +1,31 @@
+{
+  "iso2": "ca",
+  "source_url": "https://liberal.ca/",
+  "retrieved": "2026-08-21",
+  "incomplete": true,
+  "note": "First-person campaign sentences from Mark Carney's liberal.ca homepage. Party plan pages not harvested as personal pledges. Other MPs stay a hole.",
+  "items": [
+    {
+      "member_name": "Mark Carney",
+      "member_id": "28286",
+      "issue_id": "tax",
+      "year": 2026,
+      "session": "45",
+      "sentence": "That starts with cutting taxes for the middle class.",
+      "source_url": "https://liberal.ca/",
+      "stance": "for",
+      "source_label": "Mark Carney campaign homepage on liberal.ca"
+    },
+    {
+      "member_name": "Mark Carney",
+      "member_id": "28286",
+      "issue_id": "housing",
+      "year": 2026,
+      "session": "45",
+      "sentence": "It's time your government got back in the business of building affordable homes.",
+      "source_url": "https://liberal.ca/",
+      "stance": "for",
+      "source_label": "Mark Carney campaign homepage on liberal.ca"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "iso2": "il",
+  "source_url": "https://en.wikipedia.org/wiki/Committees_of_the_Knesset",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Knesset permanent committees from the public list. Chairs not harvested.",
+  "items": [
+    {
+      "id": "house",
+      "kind": "standing",
+      "name_en": "House Committee",
+      "name_native": "House Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "finance",
+      "kind": "standing",
+      "name_en": "Finance Committee",
+      "name_native": "Finance Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "economic-affairs",
+      "kind": "standing",
+      "name_en": "Economic Affairs Committee",
+      "name_native": "Economic Affairs Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "foreign-affairs-and-defense",
+      "kind": "standing",
+      "name_en": "Foreign Affairs and Defense Committee",
+      "name_native": "Foreign Affairs and Defense Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "national-security",
+      "kind": "standing",
+      "name_en": "National Security Committee",
+      "name_native": "National Security Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "internal-affairs-and-environment",
+      "kind": "standing",
+      "name_en": "Internal Affairs and Environment Committee",
+      "name_native": "Internal Affairs and Environment Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "constitution-law-and-justice",
+      "kind": "standing",
+      "name_en": "Constitution, Law and Justice Committee",
+      "name_native": "Constitution, Law and Justice Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "committee-for-immigration-absorption-and-diaspora-affairs",
+      "kind": "standing",
+      "name_en": "Committee for Immigration, Absorption and Diaspora Affairs",
+      "name_native": "Committee for Immigration, Absorption and Diaspora Affairs",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "education-culture-and-sports",
+      "kind": "standing",
+      "name_en": "Education, Culture, and Sports Committee",
+      "name_native": "Education, Culture, and Sports Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "labor-and-welfare",
+      "kind": "standing",
+      "name_en": "Labor and Welfare Committee",
+      "name_native": "Labor and Welfare Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "state-control",
+      "kind": "standing",
+      "name_en": "State Control Committee",
+      "name_native": "State Control Committee",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "the-status-of-women",
+      "kind": "standing",
+      "name_en": "Committee on the Status of Women",
+      "name_native": "Committee on the Status of Women",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "science-and-technology",
+      "kind": "standing",
+      "name_en": "Science and Technology Committee",
+      "name_native": "Science and Technology Committee",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "health",
+      "kind": "standing",
+      "name_en": "Health Committee",
+      "name_native": "Health Committee",
+      "seats": null,
+      "regulatory": true
+    }
+  ]
+}

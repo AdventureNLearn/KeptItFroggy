@@ -1,0 +1,113 @@
+{
+  "iso2": "us",
+  "source_url": "https://clerk.house.gov/evs/2026/",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "U.S. House roll calls from the Clerk XML. Chamber totals only. Individual marks not loaded.",
+  "items": [
+    {
+      "id": "clerk-2026-283",
+      "date": "2026-07-23",
+      "title": "Removing Barriers to Work for Disabled Americans Act",
+      "instrument": "H R 8884 · On Passage · Roll 283",
+      "yea": 232,
+      "nay": 188,
+      "not_voting": 11,
+      "result": "passed",
+      "issue_id": "labor",
+      "source_url": "https://clerk.house.gov/evs/2026/roll283.xml",
+      "reconstructed": false
+    },
+    {
+      "id": "clerk-2026-282",
+      "date": "2026-07-23",
+      "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+      "instrument": "H CON RES 89 · On Agreeing to the Resolution · Roll 282",
+      "yea": 214,
+      "nay": 208,
+      "not_voting": 9,
+      "result": "passed",
+      "issue_id": "security",
+      "source_url": "https://clerk.house.gov/evs/2026/roll282.xml",
+      "reconstructed": false
+    },
+    {
+      "id": "clerk-2026-281",
+      "date": "2026-07-22",
+      "title": "Establishing the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036",
+      "instrument": "H CON RES 113 · On Agreeing to the Resolution · Roll 281",
+      "yea": 216,
+      "nay": 214,
+      "not_voting": 1,
+      "result": "passed",
+      "issue_id": "budget",
+      "source_url": "https://clerk.house.gov/evs/2026/roll281.xml",
+      "reconstructed": false
+    },
+    {
+      "id": "clerk-2026-280",
+      "date": "2026-07-22",
+      "title": "Stop Insider Trading Act",
+      "instrument": "H R 7008 · On Passage · Roll 280",
+      "yea": 232,
+      "nay": 198,
+      "not_voting": 1,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://clerk.house.gov/evs/2026/roll280.xml",
+      "reconstructed": false
+    },
+    {
+      "id": "clerk-2026-278",
+      "date": "2026-07-22",
+      "title": "National Defense Authorization Act for Fiscal Year 2027",
+      "instrument": "H R 8800 · On Passage · Roll 278",
+      "yea": 216,
+      "nay": 212,
+      "not_voting": 3,
+      "result": "passed",
+      "issue_id": "security",
+      "source_url": "https://clerk.house.gov/evs/2026/roll278.xml",
+      "reconstructed": false
+    },
+    {
+      "id": "clerk-2026-272",
+      "date": "2026-07-21",
+      "title": "Making continuing appropriations for fiscal year 2027, and for other purposes",
+      "instrument": "H R 9770 · On Passage · Roll 272",
+      "yea": 220,
+      "nay": 205,
+      "not_voting": 6,
+      "result": "passed",
+      "issue_id": "budget",
+      "source_url": "https://clerk.house.gov/evs/2026/roll272.xml",
+      "reconstructed": false
+    },
+    {
+      "id": "clerk-2026-271",
+      "date": "2026-07-21",
+      "title": "Main Street Act",
+      "instrument": "H R 6955 · On Passage · Roll 271",
+      "yea": 270,
+      "nay": 155,
+      "not_voting": 5,
+      "result": "passed",
+      "issue_id": "floor",
+      "source_url": "https://clerk.house.gov/evs/2026/roll271.xml",
+      "reconstructed": false
+    },
+    {
+      "id": "clerk-2026-247",
+      "date": "2026-07-15",
+      "title": "National Security, Department of State, and Related Programs Appropriations Act, 2027",
+      "instrument": "H R 8595 · On Passage · Roll 247",
+      "yea": 217,
+      "nay": 209,
+      "not_voting": 5,
+      "result": "passed",
+      "issue_id": "budget",
+      "source_url": "https://clerk.house.gov/evs/2026/roll247.xml",
+      "reconstructed": false
+    }
+  ]
+}

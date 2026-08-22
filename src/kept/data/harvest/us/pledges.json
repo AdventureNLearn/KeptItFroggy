@@ -1,0 +1,119 @@
+{
+  "iso2": "us",
+  "source_url": "https://www.house.gov/",
+  "retrieved": "2026-08-21",
+  "incomplete": true,
+  "note": "Personal sentences copied from official House member pages. Party platforms not included. Members without a sourced sentence stay a hole.",
+  "items": [
+    {
+      "member_name": "Ro Khanna",
+      "member_id": "K000389",
+      "issue_id": "health",
+      "year": 2026,
+      "session": "119",
+      "sentence": "I support the creation of a single-payer health care system, or Medicare for All.",
+      "source_url": "https://khanna.house.gov/issues/health",
+      "stance": "for",
+      "source_label": "Official House issues page — Health Care and the Social Safety Net"
+    },
+    {
+      "member_name": "Ro Khanna",
+      "member_id": "K000389",
+      "issue_id": "antitrust",
+      "year": 2026,
+      "session": "119",
+      "sentence": "I will stand up to the big corporations that want to roll back these vital protections.",
+      "source_url": "https://khanna.house.gov/issues/internet-and-technology",
+      "stance": "for",
+      "source_label": "Official House issues page — Internet and Technology"
+    },
+    {
+      "member_name": "Jim Jordan",
+      "member_id": "J000289",
+      "issue_id": "border",
+      "year": 2026,
+      "session": "119",
+      "sentence": "I am steadfastly against illegal immigration and amnesty for illegal immigrants.",
+      "source_url": "https://jordan.house.gov/issues/immigration",
+      "stance": "for",
+      "source_label": "Official House issues page — Immigration"
+    },
+    {
+      "member_name": "Jim Jordan",
+      "member_id": "J000289",
+      "issue_id": "budget",
+      "year": 2026,
+      "session": "119",
+      "sentence": "I will continue seeking to instill fiscal sanity in government, so that we will be able to keep our promises to retirees while providing a sound future for our children and grandchildren.",
+      "source_url": "https://jordan.house.gov/issues/budget-and-fiscal-issues",
+      "stance": "against",
+      "source_label": "Official House issues page — Budget and Fiscal Issues"
+    },
+    {
+      "member_name": "Hakeem S. Jeffries",
+      "member_id": "J000294",
+      "issue_id": "health",
+      "year": 2026,
+      "session": "119",
+      "sentence": "I will continue to work with my fellow Democrats to strengthen and grow the Affordable Care Act while refusing to allow extremists to repeal it.",
+      "source_url": "https://jeffries.house.gov/healthcare/",
+      "stance": "for",
+      "source_label": "Official House page — Healthcare"
+    },
+    {
+      "member_name": "Alexandria Ocasio-Cortez",
+      "member_id": "O000172",
+      "issue_id": "health",
+      "year": 2026,
+      "session": "119",
+      "sentence": "Healthcare should be a human right, not a privilege for the wealthy.",
+      "source_url": "https://ocasio-cortez.house.gov/legislation/healthcare",
+      "stance": "for",
+      "source_label": "Official House page — Healthcare"
+    },
+    {
+      "member_name": "Chip Roy",
+      "member_id": "R000614",
+      "issue_id": "border",
+      "year": 2026,
+      "session": "119",
+      "sentence": "Congressman Roy believes in a secure border and an orderly immigration system based on the American people's interests and values — not those of special interests and Washington politicians.",
+      "source_url": "https://roy.house.gov/issues/border-security",
+      "stance": "for",
+      "source_label": "Official House issues page — Border Security"
+    },
+    {
+      "member_name": "Mike Johnson",
+      "member_id": "J000299",
+      "issue_id": "budget",
+      "year": 2026,
+      "session": "119",
+      "sentence": "For individual liberty to be championed, government must be reduced.",
+      "source_url": "https://mikejohnson.house.gov/issues/issue/?IssueID=14896",
+      "stance": "against",
+      "source_label": "Official House issues page — Limited Government"
+    },
+    {
+      "member_name": "Pramila Jayapal",
+      "member_id": "J000298",
+      "issue_id": "health",
+      "year": 2026,
+      "session": "119",
+      "sentence": "It is time to remove the profit motive in healthcare, to resolve the inefficiencies and to guarantee quality, therapeutic healthcare to every person living in the United States.",
+      "source_url": "https://jayapal.house.gov/medicare-for-all/",
+      "stance": "for",
+      "source_label": "Official House page — Medicare for All"
+    },
+    {
+      "member_name": "Lateefah Simon",
+      "member_id": "S001231",
+      "issue_id": "climate",
+      "year": 2026,
+      "session": "119",
+      "sentence": "In Congress, Congresswoman Simon is focused on addressing the housing affordability crisis, tackling the mental health and homelessness epidemic, lowering everyday costs for working families from groceries to prescription drugs, building climate resilience, protecting women's rights, standing up for immigrant communities, and more.",
+      "source_url": "https://simon.house.gov/about/about",
+      "stance": "for",
+      "source_label": "Official House about page"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "iso2": "br",
+  "name": "Brazil",
+  "chamber": "Câmara dos Deputados",
+  "session": "57 2023-2027",
+  "seats": 513,
+  "counts": {
+    "members": 513,
+    "sitting": 513
+  },
+  "roster_source": "https://dadosabertos.camara.leg.br/api/v2/deputados?ordem=ASC&ordenarPor=nome",
+  "incomplete": false,
+  "note": "Currently sitting (em exercício, legislatura 57) from Câmara dados abertos. Party is profile, not the score."
+}

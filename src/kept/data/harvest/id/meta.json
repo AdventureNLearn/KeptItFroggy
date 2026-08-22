@@ -1,0 +1,14 @@
+{
+  "iso2": "id",
+  "name": "Indonesia",
+  "chamber": "DPR",
+  "session": "2024–2029",
+  "seats": 0,
+  "counts": {
+    "members": 569,
+    "sitting": 569
+  },
+  "roster_source": "https://id.wikipedia.org/wiki/Daftar_anggota_Dewan_Perwakilan_Rakyat_Republik_Indonesia_2024–2029",
+  "incomplete": false,
+  "note": "Currently sitting DPR 2024–2029 from Indonesian Wikipedia Nama/Fraksi tables. First-of-dapil rows restored (prior parser treated dapil links as names). Faction-tagged rows only (sums to 580). Official dpr.go.id returned 403. Party is profile, not the score."
+}

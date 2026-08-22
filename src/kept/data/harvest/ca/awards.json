@@ -1,0 +1,291 @@
+{
+  "iso2": "ca",
+  "source_url": "https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b",
+  "retrieved": "2026-08-21",
+  "fy": "2025-2026",
+  "incomplete": true,
+  "note": "Canada proactive disclosure of contracts over $10,000. Vendor names as filed for contract dates in 2025–2026. Awarded names only. Unawarded bidders stay a hole. We do not attach a vendor to a Member of Parliament.",
+  "contractors": [
+    {
+      "name": "Irving Shipbuilding Inc.",
+      "amount": 18763773733.84,
+      "filings": 2,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "IBM CANADA LTD.",
+      "amount": 8218848064.0,
+      "filings": 116,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "CHANTIER DAVIE CANADA INC",
+      "amount": 3593519770.04,
+      "filings": 3,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "VANCOUVER SHIPYARDS CO LTD",
+      "amount": 3548917892.68,
+      "filings": 2,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "ACCENTURE INC.",
+      "amount": 1879734121.79,
+      "filings": 43,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "L3Harris MAS Inc.",
+      "amount": 1103643669.55,
+      "filings": 4,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "EBC INC",
+      "amount": 1092059413.48,
+      "filings": 11,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "MICROSOFT CANADA INC.",
+      "amount": 957172293.48,
+      "filings": 319,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "MEDAVIE INC",
+      "amount": 711015182.0,
+      "filings": 1,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Bombardier Inc.",
+      "amount": 709734831.55,
+      "filings": 1,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "CAE Inc.",
+      "amount": 596002570.35,
+      "filings": 8,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "NELNET DIVERSIFIED SERVICES CANADA",
+      "amount": 480250000.0,
+      "filings": 1,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "BMC SOFTWARE CANADA INC",
+      "amount": 403398397.88,
+      "filings": 4,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Airbus Defence and Space SA",
+      "amount": 399127300.0,
+      "filings": 1,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "VMWARE INTERNATIONAL LTD",
+      "amount": 375261573.9,
+      "filings": 2,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "PricewaterhouseCoopers LLP, Si Systems ULC and Accenture Inc. in joint venture",
+      "amount": 335610000.0,
+      "filings": 2,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Colt Canada",
+      "amount": 322388746.7,
+      "filings": 8,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "LEDCOR HIGHWAYS LTD.",
+      "amount": 316518072.15,
+      "filings": 6,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "ACCENTURE INC",
+      "amount": 295345348.31,
+      "filings": 40,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "CANADIAN CORPS OF COMMISSIONAIRES",
+      "amount": 292144334.3,
+      "filings": 642,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "POMERLEAU INC.",
+      "amount": 291479848.37,
+      "filings": 12,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "IBM Canada",
+      "amount": 287309398.0,
+      "filings": 5,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "MCW Custom Energy Solutions",
+      "amount": 267756686.51,
+      "filings": 5,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "CACI, INC. - Federal",
+      "amount": 262444452.44,
+      "filings": 4,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "BGRS Limited",
+      "amount": 196389786.0,
+      "filings": 2,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "General Dynamics Ordnance & Tactical Systems",
+      "amount": 182545770.66,
+      "filings": 18,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "PLOMBERIE CHARBONNEAU INC.",
+      "amount": 180040651.57,
+      "filings": 11,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "METOCEAN TELEMATICS LIMITED",
+      "amount": 164739992.7,
+      "filings": 32,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "THE BELL TELEPHONE COMPANY OF",
+      "amount": 163681455.12,
+      "filings": 274,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Gami Ingeniería E Instalaciones",
+      "amount": 158010244.54,
+      "filings": 1,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "PILATUS BUSINESS AIRCRAFT",
+      "amount": 154976210.16,
+      "filings": 4,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "UNISYS CANADA INC",
+      "amount": 141787406.02,
+      "filings": 7,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "KBL PROJECTS LTD.",
+      "amount": 137540678.24,
+      "filings": 9,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Safran Trusted 4D Canada Inc.",
+      "amount": 135764204.63,
+      "filings": 1,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "KYNDRYL CANADA LIMITED",
+      "amount": 135126224.3,
+      "filings": 5,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Northern Micro Inc.",
+      "amount": 133262688.45,
+      "filings": 54,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "OTTAWA DIVISION - CANADIAN CORPS",
+      "amount": 132851621.93,
+      "filings": 261,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Calian Ltd",
+      "amount": 127748068.3,
+      "filings": 526,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "Cubic Defense Applications Ltd.",
+      "amount": 120445054.45,
+      "filings": 1,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    },
+    {
+      "name": "CON-PRO INDUSTRIES CANADA LTD",
+      "amount": 110004596.76,
+      "filings": 11,
+      "kind": "contract",
+      "source_url": "https://search.open.canada.ca/contracts/"
+    }
+  ],
+  "grants": []
+}

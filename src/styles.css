@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Noto Sans KR", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-display: "Source Serif 4", "Noto Serif KR", "Songti SC", serif;
+
+  --color-bg: #f3eee4;
+  --color-bg-elevated: #faf7f1;
+  --color-bg-ink: #1c1915;
+  --color-fg: #1c1915;
+  --color-fg-muted: #6b6560;
+  --color-fg-subtle: #8a847c;
+  --color-fg-invert: #f3eee4;
+  --color-border: #d6cfc3;
+  --color-border-strong: #b8b0a4;
+  --color-kept: #1f5c45;
+  --color-broke: #8b2e2e;
+  --color-party-dp: #1d3a8a;
+  --color-party-ppp: #b4232c;
+  --color-party-rkp: #0e6e8c;
+  --color-party-prog: #9b1c2c;
+  --color-party-reform: #c05621;
+  --color-party-bip: #2f6f4e;
+  --color-party-sdp: #4a5568;
+  --color-party-ind: #6b6560;
+  --color-party-r: #b4232c;
+  --color-party-d: #1d3a8a;
+  --color-party-lib: #d44632;
+  --color-party-cpc: #1d4e89;
+  --color-party-ndp: #f4a261;
+  --color-party-bq: #0e7490;
+  --color-party-grn: #2f6f4e;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+}
+
+html.dark {
+  --color-bg: #141210;
+  --color-bg-elevated: #1c1915;
+  --color-bg-ink: #f3eee4;
+  --color-fg: #f3eee4;
+  --color-fg-muted: #b8b0a4;
+  --color-fg-subtle: #8a847c;
+  --color-fg-invert: #141210;
+  --color-border: #3a342e;
+  --color-border-strong: #5a534c;
+  --color-kept: #8fbfa4;
+  --color-broke: #e08a8a;
+  --color-party-dp: #8aa4e0;
+  --color-party-ppp: #e08086;
+  --color-party-rkp: #6eb8cc;
+  --color-party-prog: #e08a94;
+  --color-party-reform: #e09a6a;
+  --color-party-bip: #7dba9a;
+  --color-party-sdp: #a8b0bc;
+  --color-party-ind: #b8b0a4;
+  --color-party-r: #e08086;
+  --color-party-d: #8aa4e0;
+  --color-party-lib: #e09080;
+  --color-party-cpc: #7aa8d4;
+  --color-party-ndp: #e09a6a;
+  --color-party-bq: #5ec4d4;
+  --color-party-grn: #7dba9a;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+  }
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+    color: var(--color-fg);
+    line-height: 1.55;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+  }
+  p { text-wrap: pretty; }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) { cursor: pointer; }
+  a { color: inherit; }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}

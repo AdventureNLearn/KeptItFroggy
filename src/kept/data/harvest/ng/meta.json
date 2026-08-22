@@ -1,0 +1,14 @@
+{
+  "iso2": "ng",
+  "name": "Nigeria",
+  "chamber": "House of Representatives",
+  "session": "10th National Assembly (2023–2027)",
+  "seats": 360,
+  "counts": {
+    "members": 358,
+    "sitting": 358
+  },
+  "roster_source": "https://naltf.gov.ng/honorable-members/",
+  "incomplete": false,
+  "note": "Sitting House roster 358 vs seats 360. Official nass.gov.ng dump 245; naltf.gov.ng 358; Wikipedia 138. Honest incomplete."
+}

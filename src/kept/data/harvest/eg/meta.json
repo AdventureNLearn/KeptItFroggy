@@ -1,0 +1,14 @@
+{
+  "iso2": "eg",
+  "name": "Egypt",
+  "chamber": "House of Representatives",
+  "session": "3rd term (2026–)",
+  "seats": 596,
+  "counts": {
+    "members": 596,
+    "sitting": 596
+  },
+  "roster_source": "https://www.parliament.gov.eg/MembersDetails.aspx",
+  "incomplete": false,
+  "note": "Currently sitting from parliament.gov.eg MembersDetails.aspx?id=1..596. Speaker (id 572) from ParliamentPresident.aspx because the detail page is empty. Party is profile, not the score. 596 vs expected 596."
+}

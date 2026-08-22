@@ -1,0 +1,14 @@
+{
+  "iso2": "nz",
+  "name": "New Zealand",
+  "chamber": "House of Representatives",
+  "session": "54th Parliament (2023–)",
+  "seats": 123,
+  "counts": {
+    "members": 123,
+    "sitting": 123
+  },
+  "roster_source": "https://en.wikipedia.org/wiki/54th_New_Zealand_Parliament",
+  "incomplete": false,
+  "note": "Currently sitting 54th Parliament MPs from Wikipedia current-term party tables. Party is profile, not the score."
+}

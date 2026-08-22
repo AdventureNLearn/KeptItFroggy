@@ -1,0 +1,14 @@
+{
+  "iso2": "jp",
+  "name": "Japan",
+  "chamber": "House of Representatives",
+  "session": "221st Diet (special, 2026-02-18–2026-07-25)",
+  "seats": 465,
+  "counts": {
+    "members": 465,
+    "sitting": 465
+  },
+  "roster_source": "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/member/mem_a.htm",
+  "incomplete": false,
+  "note": "Currently sitting House of Representatives from official English A–Z mem_*.htm (Shift_JIS). Merged with prior 305; deduped by id/name. Unclosed </a> rows on later letters included. Party is profile, not the score."
+}

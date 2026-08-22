@@ -1,0 +1,177 @@
+{
+  "iso2": "us",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_United_States_House_of_Representatives_committees",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Standing committees of the U.S. House from the public list. Intelligence is select. Chairs not harvested.",
+  "items": [
+    {
+      "id": "agriculture",
+      "kind": "standing",
+      "name_en": "Agriculture",
+      "name_native": "Agriculture",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "appropriations",
+      "kind": "standing",
+      "name_en": "Appropriations",
+      "name_native": "Appropriations",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "armed-services",
+      "kind": "standing",
+      "name_en": "Armed Services",
+      "name_native": "Armed Services",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "budget",
+      "kind": "standing",
+      "name_en": "Budget",
+      "name_native": "Budget",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "education-and-workforce",
+      "kind": "standing",
+      "name_en": "Education and Workforce",
+      "name_native": "Education and Workforce",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "energy-and-commerce",
+      "kind": "standing",
+      "name_en": "Energy and Commerce",
+      "name_native": "Energy and Commerce",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "ethics",
+      "kind": "standing",
+      "name_en": "Ethics",
+      "name_native": "Ethics",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "financial-services",
+      "kind": "standing",
+      "name_en": "Financial Services",
+      "name_native": "Financial Services",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "foreign-affairs",
+      "kind": "standing",
+      "name_en": "Foreign Affairs",
+      "name_native": "Foreign Affairs",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "homeland-security",
+      "kind": "standing",
+      "name_en": "Homeland Security",
+      "name_native": "Homeland Security",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "house-administration",
+      "kind": "standing",
+      "name_en": "House Administration",
+      "name_native": "House Administration",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "judiciary",
+      "kind": "standing",
+      "name_en": "Judiciary",
+      "name_native": "Judiciary",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "natural-resources",
+      "kind": "standing",
+      "name_en": "Natural Resources",
+      "name_native": "Natural Resources",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "oversight-and-government-reform",
+      "kind": "standing",
+      "name_en": "Oversight and Government Reform",
+      "name_native": "Oversight and Government Reform",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "rules",
+      "kind": "standing",
+      "name_en": "Rules",
+      "name_native": "Rules",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "science-space-and-technology",
+      "kind": "standing",
+      "name_en": "Science, Space, and Technology",
+      "name_native": "Science, Space, and Technology",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "small-business",
+      "kind": "standing",
+      "name_en": "Small Business",
+      "name_native": "Small Business",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "transportation-and-infrastructure",
+      "kind": "standing",
+      "name_en": "Transportation and Infrastructure",
+      "name_native": "Transportation and Infrastructure",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "veterans-affairs",
+      "kind": "standing",
+      "name_en": "Veterans' Affairs",
+      "name_native": "Veterans' Affairs",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "ways-and-means",
+      "kind": "standing",
+      "name_en": "Ways and Means",
+      "name_native": "Ways and Means",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "intelligence",
+      "kind": "special",
+      "name_en": "Permanent Select Committee on Intelligence",
+      "name_native": "Permanent Select Committee on Intelligence",
+      "seats": null,
+      "regulatory": true
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "iso2": "tw",
+  "source_url": "https://en.wikipedia.org/wiki/Legislative_Yuan",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Legislative Yuan standing committees from the public list. Chairs not harvested.",
+  "items": [
+    {
+      "id": "internal-administration",
+      "kind": "standing",
+      "name_en": "Internal Administration",
+      "name_native": "Internal Administration",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "social-welfare-and-environmental-hygiene",
+      "kind": "standing",
+      "name_en": "Social Welfare and Environmental Hygiene",
+      "name_native": "Social Welfare and Environmental Hygiene",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "judiciary-and-organic-laws-and-statutes",
+      "kind": "standing",
+      "name_en": "Judiciary and Organic Laws and Statutes",
+      "name_native": "Judiciary and Organic Laws and Statutes",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "transportation",
+      "kind": "standing",
+      "name_en": "Transportation",
+      "name_native": "Transportation",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "education-and-culture",
+      "kind": "standing",
+      "name_en": "Education and Culture",
+      "name_native": "Education and Culture",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "finance",
+      "kind": "standing",
+      "name_en": "Finance",
+      "name_native": "Finance",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "economics",
+      "kind": "standing",
+      "name_en": "Economics",
+      "name_native": "Economics",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "foreign-and-national-defense",
+      "kind": "standing",
+      "name_en": "Foreign and National Defense",
+      "name_native": "Foreign and National Defense",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "procedure",
+      "kind": "standing",
+      "name_en": "Procedure",
+      "name_native": "Procedure",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "expenditure-examination",
+      "kind": "standing",
+      "name_en": "Expenditure Examination",
+      "name_native": "Expenditure Examination",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "constitutional-amendment",
+      "kind": "standing",
+      "name_en": "Constitutional Amendment",
+      "name_native": "Constitutional Amendment",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "discipline",
+      "kind": "standing",
+      "name_en": "Discipline",
+      "name_native": "Discipline",
+      "seats": null,
+      "regulatory": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "iso2": "ca",
+  "name": "Canada",
+  "chamber": "House of Commons",
+  "session": "44th–45th (2021–2026)",
+  "seats": 343,
+  "counts": {
+    "members": 338,
+    "sitting": 338
+  },
+  "roster_source": "https://www.ourcommons.ca/members/en/search/csv",
+  "incomplete": false,
+  "note": "Currently sitting House of Commons from ourcommons.ca CSV (no End Date). Vacancies not padded. Party is profile, not the score."
+}

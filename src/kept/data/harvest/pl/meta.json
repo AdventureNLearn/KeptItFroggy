@@ -1,0 +1,14 @@
+{
+  "iso2": "pl",
+  "name": "Poland",
+  "chamber": "Sejm",
+  "session": "10th Sejm (2023–2027)",
+  "seats": 460,
+  "counts": {
+    "members": 460,
+    "sitting": 460
+  },
+  "roster_source": "https://api.sejm.gov.pl/sejm/term10/MP",
+  "incomplete": false,
+  "note": "Currently sitting 10th-term Sejm deputies from api.sejm.gov.pl (active=true). Party is profile, not the score."
+}

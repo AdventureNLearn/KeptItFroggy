@@ -1,0 +1,229 @@
+{
+  "at": "2026-08-21T01:04:10.693Z",
+  "desks": [
+    {
+      "iso2": "us",
+      "before": 437,
+      "after": 437,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "ca",
+      "before": 338,
+      "after": 338,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "kr",
+      "before": 302,
+      "after": 302,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "mx",
+      "before": 496,
+      "after": 496,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "ar",
+      "before": 257,
+      "after": 257,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "br",
+      "before": 513,
+      "after": 513,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "ng",
+      "before": 358,
+      "after": 358,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "za",
+      "before": 398,
+      "after": 398,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "cn",
+      "before": 2849,
+      "after": 2849,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "in",
+      "before": 540,
+      "after": 540,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "il",
+      "before": 118,
+      "after": 118,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "jp",
+      "before": 465,
+      "after": 465,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "tw",
+      "before": 113,
+      "after": 113,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "gb",
+      "before": 650,
+      "after": 650,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "de",
+      "before": 630,
+      "after": 630,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "fr",
+      "before": 595,
+      "after": 595,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "it",
+      "before": 400,
+      "after": 400,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "es",
+      "before": 350,
+      "after": 350,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "pl",
+      "before": 460,
+      "after": 460,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "ua",
+      "before": 392,
+      "after": 392,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "au",
+      "before": 151,
+      "after": 151,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "nz",
+      "before": 123,
+      "after": 123,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "id",
+      "before": 580,
+      "after": 569,
+      "dropped": 11,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "ph",
+      "before": 317,
+      "after": 317,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "tr",
+      "before": 591,
+      "after": 591,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "eg",
+      "before": 596,
+      "after": 596,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "ke",
+      "before": 348,
+      "after": 348,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    },
+    {
+      "iso2": "gh",
+      "before": 275,
+      "after": 275,
+      "dropped": 0,
+      "incomplete": false,
+      "over": false
+    }
+  ]
+}

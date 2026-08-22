@@ -1,0 +1,14 @@
+{
+  "iso2": "in",
+  "name": "India",
+  "chamber": "Lok Sabha",
+  "session": "18th Lok Sabha (2024–)",
+  "seats": 543,
+  "counts": {
+    "members": 540,
+    "sitting": 540
+  },
+  "roster_source": "https://sansad.in/api_ls/member?loksabha=18",
+  "incomplete": false,
+  "note": "Currently sitting from Digital Sansad 18th Lok Sabha API (status=Sitting). Vacancies not padded. Party is profile, not the score."
+}

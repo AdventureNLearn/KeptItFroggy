@@ -1,0 +1,14 @@
+{
+  "iso2": "au",
+  "name": "Australia",
+  "chamber": "House of Representatives",
+  "session": "48th Parliament (2025–2028)",
+  "seats": 151,
+  "counts": {
+    "members": 151,
+    "sitting": 151
+  },
+  "roster_source": "https://en.wikipedia.org/wiki/Members_of_the_Australian_House_of_Representatives,_2025–2028",
+  "incomplete": false,
+  "note": "Currently sitting House members, 48th Parliament (Wikipedia current-term list). Vacant seats not padded. Party is profile, not the score."
+}

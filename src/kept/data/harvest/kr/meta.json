@@ -1,0 +1,14 @@
+{
+  "iso2": "kr",
+  "name": "Korea, Republic of",
+  "chamber": "National Assembly",
+  "session": "22nd National Assembly",
+  "seats": 300,
+  "counts": {
+    "members": 302,
+    "sitting": 302
+  },
+  "roster_source": "https://en.wikipedia.org/wiki/List_of_members_of_the_National_Assembly_(South_Korea),_2024–2028",
+  "incomplete": false,
+  "note": "Currently sitting only. Party is profile, not the score."
+}

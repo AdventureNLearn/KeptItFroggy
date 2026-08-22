@@ -1,0 +1,249 @@
+{
+  "iso2": "br",
+  "source_url": "https://dadosabertos.camara.leg.br/api/v2/orgaos?codTipoOrgao=2",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Permanent committees (comissões permanentes) from Câmara dados abertos. Chairs not harvested.",
+  "items": [
+    {
+      "id": "capadr",
+      "kind": "standing",
+      "name_en": "Agropecuária",
+      "name_native": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "ccti",
+      "kind": "standing",
+      "name_en": "Ciência e Tecnologia",
+      "name_native": "Comissão de Ciência, Tecnologia e Inovação",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "ccjc",
+      "kind": "standing",
+      "name_en": "Constituição e Justiça",
+      "name_native": "Comissão de Constituição e Justiça e de Cidadania",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "cdc",
+      "kind": "standing",
+      "name_en": "Consumidor",
+      "name_native": "Comissão de Defesa do Consumidor",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cdu",
+      "kind": "standing",
+      "name_en": "Desenvolvimento Urbano",
+      "name_native": "Comissão de Desenvolvimento Urbano",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cdhmir",
+      "kind": "standing",
+      "name_en": "Direitos Humanos",
+      "name_native": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cde",
+      "kind": "standing",
+      "name_en": "Desenvolvimento Econômico",
+      "name_native": "Comissão de Desenvolvimento Econômico",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "ce",
+      "kind": "standing",
+      "name_en": "Educação",
+      "name_native": "Comissão de Educação",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cft",
+      "kind": "standing",
+      "name_en": "Finanças e Tributação",
+      "name_native": "Comissão de Finanças e Tributação",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "cffc",
+      "kind": "standing",
+      "name_en": "Fiscalização Financeira",
+      "name_native": "Comissão de Fiscalização Financeira e Controle",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "cme",
+      "kind": "standing",
+      "name_en": "Minas e Energia",
+      "name_native": "Comissão de Minas e Energia",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "csaude",
+      "kind": "standing",
+      "name_en": "Saúde",
+      "name_native": "Comissão de Saúde",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "ctrab",
+      "kind": "standing",
+      "name_en": "Trabalho",
+      "name_native": "Comissão de Trabalho",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cvt",
+      "kind": "standing",
+      "name_en": "Viação e Transportes",
+      "name_native": "Comissão de Viação e Transportes",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cindre",
+      "kind": "standing",
+      "name_en": "Integração Nacional",
+      "name_native": "Comissão de Integração Nacional e Desenvolvimento Regional",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "credn",
+      "kind": "standing",
+      "name_en": "Relações Exteriores",
+      "name_native": "Comissão de Relações Exteriores e de Defesa Nacional",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "clp",
+      "kind": "standing",
+      "name_en": "Legislação Participativa",
+      "name_native": "Comissão de Legislação Participativa",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cspcco",
+      "kind": "standing",
+      "name_en": "Segurança Pública",
+      "name_native": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "ctur",
+      "kind": "standing",
+      "name_en": "Turismo",
+      "name_native": "Comissão de Turismo",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cmads",
+      "kind": "standing",
+      "name_en": "Meio Ambiente",
+      "name_native": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "ccult",
+      "kind": "standing",
+      "name_en": "Cultura",
+      "name_native": "Comissão de Cultura",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cespo",
+      "kind": "standing",
+      "name_en": "Esportes",
+      "name_native": "Comissão do Esporte",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cpd",
+      "kind": "standing",
+      "name_en": "Pessoas com Deficiência",
+      "name_native": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cmulher",
+      "kind": "standing",
+      "name_en": "Mulher",
+      "name_native": "Comissão de Defesa dos Direitos da Mulher",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cidoso",
+      "kind": "standing",
+      "name_en": "Idosos",
+      "name_native": "Comissão de Defesa dos Direitos da Pessoa Idosa",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cpovos",
+      "kind": "standing",
+      "name_en": "Amazônia",
+      "name_native": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "ccom",
+      "kind": "standing",
+      "name_en": "Comunicação",
+      "name_native": "Comissão de Comunicação",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cics",
+      "kind": "standing",
+      "name_en": "Indústria e Comércio",
+      "name_native": "Comissão de Indústria, Comércio e Serviços",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "cpasf",
+      "kind": "standing",
+      "name_en": "Previdência e Assistência",
+      "name_native": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "casp",
+      "kind": "standing",
+      "name_en": "Serviço Público",
+      "name_native": "Comissão de Administração e Serviço Público",
+      "seats": null,
+      "regulatory": false
+    }
+  ]
+}

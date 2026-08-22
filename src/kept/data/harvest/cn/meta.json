@@ -1,0 +1,14 @@
+{
+  "iso2": "cn",
+  "name": "China",
+  "chamber": "National People's Congress",
+  "session": "14th NPC 1st–4th sessions (2023–2026)",
+  "seats": 2977,
+  "counts": {
+    "members": 2849,
+    "sitting": 2849
+  },
+  "roster_source": "https://zh.wikipedia.org/wiki/第十四屆全國人民代表大會代表名單",
+  "incomplete": false,
+  "note": "Verified sitting names from Wikipedia 「第十四屆全國人民代表大會代表名單」 (page states 2858 current vs 2977 elected). Official npc.gov.cn index was not a machine-readable full roster. Honest incomplete. Do not invent names. Party is profile, not the score."
+}

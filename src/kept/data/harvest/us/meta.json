@@ -1,0 +1,14 @@
+{
+  "iso2": "us",
+  "name": "United States",
+  "chamber": "House of Representatives",
+  "session": "118th–119th (2023–2026)",
+  "seats": 435,
+  "counts": {
+    "members": 437,
+    "sitting": 437
+  },
+  "roster_source": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
+  "incomplete": false,
+  "note": "Currently sitting only. Party is profile, not the score."
+}

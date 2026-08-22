@@ -1,0 +1,2342 @@
+{
+  "iso2": "us",
+  "source_url": "https://lda.gov/api/v1/filings/",
+  "retrieved": "2026-08-21",
+  "year": 2026,
+  "incomplete": true,
+  "note": "After the award, FY2026. LDA client name vs USASpending awardee. 990 only on exact name. Infrastructure lobbyist-awardees are DOT primes whose LDA client matches as filed. Retail LDA (including CORCA bill text) is not an ORC award. We do not invent a commercial\u2013police partnership. No home addresses.",
+  "items": [
+    {
+      "award_name": "LOCKHEED MARTIN CORPORATION",
+      "award_amount": 12472310637.52,
+      "uei": "G4KDGE4JFFK7",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/6cf5fb1b-4988-d087-5dc1-70939d8fc6c4-C/latest",
+      "lda": {
+        "client": "LOCKHEED MARTIN CORPORATION",
+        "amount": 1083120.0,
+        "filings": 34,
+        "registrants": [
+          {
+            "name": "MICHAEL BEST STRATEGIES LLC",
+            "amount": 160000.0,
+            "filings": 2
+          },
+          {
+            "name": "PENN AVENUE PARTNERS",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "STRATEGIC MARKETING INNOVATIONS",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "LGL ADVISORS LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "THEGROUP DC, LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "CAPITOL COUNSEL LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "BALLARD SPAHR LLP",
+            "amount": 90000.0,
+            "filings": 3
+          },
+          {
+            "name": "MARSHALL BRACHMAN",
+            "amount": 60620.0,
+            "filings": 2
+          },
+          {
+            "name": "ETHERTON AND ASSOCIATES, INC.",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "PUBLIC STRATEGIES WASHINGTON, INC.",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "HOLLY STRATEGIES INCORPORATED",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "PLURUS STRATEGIES, LLC",
+            "amount": 40000.0,
+            "filings": 2
+          },
+          {
+            "name": "MR. MARK REY",
+            "amount": 22500.0,
+            "filings": 2
+          },
+          {
+            "name": "POTOMAC STRATEGIC CONSULTING LLC",
+            "amount": 20000.0,
+            "filings": 2
+          },
+          {
+            "name": "COZEN O'CONNOR PUBLIC STRATEGIES",
+            "amount": 10000.0,
+            "filings": 1
+          },
+          {
+            "name": "VENABLE LLP",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "LOCKHEED MARTIN CORPORATION",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Banking",
+          "Budget/Appropriations",
+          "Defense",
+          "Disaster Planning/Emergencies",
+          "Foreign Relations",
+          "Government Issues",
+          "Health Issues",
+          "Homeland Security",
+          "Intelligence",
+          "Natural Resources",
+          "Taxation/Internal Revenue Code"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/dedc9bd7-5168-4cad-8973-aece07645b9f/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "ELECTRIC BOAT CORPORATION",
+      "award_amount": 10806696864.88,
+      "uei": "E7BEKJ4V9528",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/d5ab5f51-db3a-a26f-96a1-1b24c3e2802c-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "RAYTHEON COMPANY",
+      "award_amount": 8221537293.5,
+      "uei": "VTEWM5QSE598",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/01c4a3a3-b4c5-ce4e-822b-d17f09985001-C/latest",
+      "lda": {
+        "client": "RAYTHEON TECHNOLOGIES CORPORATION",
+        "amount": 110000.0,
+        "filings": 2,
+        "registrants": [
+          {
+            "name": "AMERICAN DEFENSE INTERNATIONAL",
+            "amount": 110000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Defense"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/8fc7c1cc-1456-4e46-9310-4cb79e775a9e/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "THE BOEING COMPANY",
+      "award_amount": 5937122207.41,
+      "uei": "WZWRLY4G3PL8",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/22d282c6-4508-7d30-97f1-7401ea73b12a-C/latest",
+      "lda": {
+        "client": "THE BOEING COMPANY",
+        "amount": 1090000.0,
+        "filings": 28,
+        "registrants": [
+          {
+            "name": "S-3 GROUP",
+            "amount": 160000.0,
+            "filings": 2
+          },
+          {
+            "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+            "amount": 160000.0,
+            "filings": 2
+          },
+          {
+            "name": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+            "amount": 120000.0,
+            "filings": 3
+          },
+          {
+            "name": "CROSSROADS STRATEGIES, LLC",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "EMPIRE CONSULTING GROUP",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE LUGAR GROUP (FKA LUGAR HELLMANN GROUP)",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "SQUIRE PATTON BOGGS",
+            "amount": 80000.0,
+            "filings": 2
+          },
+          {
+            "name": "K&L GATES, LLP",
+            "amount": 80000.0,
+            "filings": 3
+          },
+          {
+            "name": "ETHERTON AND ASSOCIATES, INC.",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE DOERRER GROUP LLC",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "STAPLETON & ASSOCIATES, LLC",
+            "amount": 40000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE DIONNE COMPANY",
+            "amount": 10000.0,
+            "filings": 2
+          },
+          {
+            "name": "BOEING COMPANY",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Defense",
+          "Education",
+          "Environment/Superfund",
+          "Financial Institutions/Investments/Securities",
+          "Foreign Relations",
+          "Government Issues",
+          "Health Issues",
+          "Homeland Security",
+          "Intelligence"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/87a78f35-5b65-46b2-a4aa-7e0c5287e650/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "HUMANA GOVERNMENT BUSINESS INC",
+      "award_amount": 5535441653.21,
+      "uei": "ZE6ZM6NKSV43",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/1068e466-707d-6b6f-367f-0255fab79b8c-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "AMERISOURCEBERGEN DRUG CORP",
+      "award_amount": 5109916918.28,
+      "uei": "KABZK8W6PQT3",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/edc402f7-abac-eafe-2aae-3fdcd8d1bb8a-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "TRIWEST HEALTHCARE ALLIANCE CORP",
+      "award_amount": 4729594120.2,
+      "uei": "J7M9HPTGJ1S9",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/bf1220c1-2373-042a-e8e1-33d5a29639d0-C/latest",
+      "lda": {
+        "client": "TRIWEST HEALTHCARE ALLIANCE CORP",
+        "amount": 100000.0,
+        "filings": 8,
+        "registrants": [
+          {
+            "name": "ATLANTIC STRATEGIES GROUP LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE ONEILL GROUP, LLC",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "WASHINGTON2 ADVOCATES",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "TRIWEST HEALTHCARE ALLIANCE",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Health Issues",
+          "Veterans"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/4c2c0987-356f-42b0-a848-81c5e47d57a3/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "RTX CORPORATION",
+      "award_amount": 3803318423.14,
+      "uei": "QN1BCFY7JDJ5",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/62e141b3-4887-5b39-6b75-eace9326395c-C/latest",
+      "lda": {
+        "client": "RTX CORPORATION AND AFFILIATES",
+        "amount": 1050000.0,
+        "filings": 29,
+        "registrants": [
+          {
+            "name": "KEAST STRATEGIC SOLUTIONS, LLC",
+            "amount": 150000.0,
+            "filings": 3
+          },
+          {
+            "name": "S-3 GROUP",
+            "amount": 140000.0,
+            "filings": 2
+          },
+          {
+            "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "INVARIANT LLC",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "BGR GOVERNMENT AFFAIRS",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "O'KEEFFE SHAHMORADI STRATEGIES, LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "FORBES-TATE",
+            "amount": 90000.0,
+            "filings": 2
+          },
+          {
+            "name": "ETHERTON AND ASSOCIATES, INC.",
+            "amount": 50000.0,
+            "filings": 2
+          },
+          {
+            "name": "CALLAWASSIE CONSULTING LLC",
+            "amount": 30000.0,
+            "filings": 3
+          },
+          {
+            "name": "THE DIONNE COMPANY",
+            "amount": 10000.0,
+            "filings": 3
+          },
+          {
+            "name": "THE ROOSEVELT GROUP",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "RTX CORPORATION AND AFFILIATES",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Communications/Broadcasting/Radio/TV",
+          "Copyright/Patent/Trademark",
+          "Defense",
+          "Foreign Relations",
+          "Government Issues",
+          "Homeland Security",
+          "Intelligence",
+          "Science/Technology",
+          "Tariff (miscellaneous tariff bills)"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/aed4dfe7-89aa-4734-9146-6dc68bf9d7ab/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "HUNTINGTON INGALLS INCORPORATED",
+      "award_amount": 3519531945.5,
+      "uei": "C3NLZNSMU254",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/1eb5d9d6-aabf-3228-e6ab-79cf9729c9d7-C/latest",
+      "lda": {
+        "client": "HUNTINGTON INGALLS INDUSTRIES INCORPORATED",
+        "amount": 502000.0,
+        "filings": 15,
+        "registrants": [
+          {
+            "name": "BGR GOVERNMENT AFFAIRS",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "CROSSROADS STRATEGIES, LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "GEPHARDT GROUP GOVERNMENT AFFAIRS",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "BRIAN GLACKIN & ASSOCIATES LLC",
+            "amount": 80000.0,
+            "filings": 2
+          },
+          {
+            "name": "KED STRATEGIES, LLC",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "DAHLBERG STRATEGIC",
+            "amount": 42000.0,
+            "filings": 2
+          },
+          {
+            "name": "HUNTINGTON INGALLS INDUSTRIES INCORPORATED",
+            "amount": 0.0,
+            "filings": 3
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Energy/Nuclear",
+          "Foreign Relations",
+          "Labor Issues/Antitrust/Workplace",
+          "Taxation/Internal Revenue Code"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/69fd26e3-4aeb-42f8-9b67-c1d1920ad1e3/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "ATLANTIC DIVING SUPPLY, INC.",
+      "award_amount": 3105489610.58,
+      "uei": "GJMSFBCNMSK3",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/9c708c7c-f339-5fc8-0455-a5aaea1d2da5-C/latest",
+      "lda": {
+        "client": "ATLANTIC DIVING SUPPLY, INC. (ADS)",
+        "amount": 100000.0,
+        "filings": 2,
+        "registrants": [
+          {
+            "name": "CROSSROADS STRATEGIES, LLC",
+            "amount": 100000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Defense"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/32407034-d1d8-416e-a888-58673ff0339a/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "NORTHROP GRUMMAN SYSTEMS CORP",
+      "award_amount": 2860228574.0,
+      "uei": "D8QQPFNYJD63",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/a039e3c2-edcd-2b9b-4459-dcde55990ab4-C/latest",
+      "lda": {
+        "client": "NORTHROP GRUMMAN CORPORATION",
+        "amount": 705000.0,
+        "filings": 24,
+        "registrants": [
+          {
+            "name": "BALLARD PARTNERS",
+            "amount": 160000.0,
+            "filings": 3
+          },
+          {
+            "name": "THE DUBERSTEIN GROUP INC.",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "535 GROUP, LLC",
+            "amount": 90000.0,
+            "filings": 2
+          },
+          {
+            "name": "SKYLINE CAPITOL LLC",
+            "amount": 80000.0,
+            "filings": 3
+          },
+          {
+            "name": "KADESH & ASSOCIATES, LLC",
+            "amount": 75000.0,
+            "filings": 2
+          },
+          {
+            "name": "ICEBREAKER STRATEGIES, LLC",
+            "amount": 60000.0,
+            "filings": 3
+          },
+          {
+            "name": "ETHERTON AND ASSOCIATES, INC.",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "CASSIDY & ASSOCIATES, INC.",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "POTOMAC CAPITOL ASSOCIATES, INC.",
+            "amount": 20000.0,
+            "filings": 3
+          },
+          {
+            "name": "NORTHROP GRUMMAN CORPORATION",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Budget/Appropriations",
+          "Defense",
+          "Foreign Relations",
+          "Government Issues",
+          "Intelligence",
+          "Science/Technology",
+          "Taxation/Internal Revenue Code"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/5d80cf6b-65b4-41fe-b359-7bac5ae4a490/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "SIKORSKY AIRCRAFT CORPORATION",
+      "award_amount": 2786415100.62,
+      "uei": "UTJWTSLMFNG4",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/d64537c9-5482-dd40-cdd4-5cf07b66329d-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "NATIONAL STEEL AND SHIPBUILDING COMPANY",
+      "award_amount": 2771106696.25,
+      "uei": "Q85KVUK3JBF5",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/d3b182df-5daa-6f63-c00e-d99b7ba7875e-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "BECHTEL PLANT MACHINERY, INC.",
+      "award_amount": 2068310419.0,
+      "uei": "MTKMVNVK1MH6",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/2564523b-4d13-da43-99e7-d2fb15569c2d-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "FLUOR MARINE PROPULSION, LLC",
+      "award_amount": 2034817196.4,
+      "uei": "CWHMVCX7K1N6",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/27de0316-220e-8297-411f-f99b6f60443a-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "BATH IRON WORKS CORPORATION",
+      "award_amount": 2003307186.98,
+      "uei": "FREEMCLKFXE3",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/7e9ba6ab-3f37-4abd-4708-bdeecb64ea02-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "BELL TEXTRON INC",
+      "award_amount": 1926606125.61,
+      "uei": "N5QUZAYGPKM3",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/9f062daf-f500-7d41-53d7-5248be76b69f-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "SIERRA NEVADA COMPANY, LLC",
+      "award_amount": 1918686718.56,
+      "uei": "N1PWVLN6F4U1",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/fbd9af5f-b33e-9331-9063-295f6910ddf1-C/latest",
+      "lda": {
+        "client": "SIERRA NEVADA CORPORATION",
+        "amount": 240000.0,
+        "filings": 8,
+        "registrants": [
+          {
+            "name": "CROSS POTOMAC CONSULTING LLC",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE DIONNE COMPANY",
+            "amount": 20000.0,
+            "filings": 2
+          },
+          {
+            "name": "SIERRA NEVADA COMPANY, LLC",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Defense",
+          "Homeland Security"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/20dfb425-12af-4e49-a10d-9f8350912563/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "THALLE CONSTRUCTION CO INC",
+      "award_amount": 1916062014.14,
+      "uei": "RMVJU76MCN81",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/880ef35a-f087-3ed6-ac27-9d2211947165-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+      "award_amount": 1887839127.69,
+      "uei": "C6M7C2FLKER5",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/8a3a5525-3218-a488-db0e-4823241ceb90-C/latest",
+      "lda": {
+        "client": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+        "amount": 460000.0,
+        "filings": 11,
+        "registrants": [
+          {
+            "name": "INVARIANT LLC",
+            "amount": 180000.0,
+            "filings": 2
+          },
+          {
+            "name": "MILLER STRATEGIES, LLC",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "FORBES-TATE",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "BEDROCK STRATEGIES, LLC",
+            "amount": 60000.0,
+            "filings": 3
+          },
+          {
+            "name": "SPACE EXPLORATION TECHNOLOGIES",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Agriculture",
+          "Budget/Appropriations",
+          "Clean Air and Water (quality)",
+          "Computer Industry",
+          "Defense",
+          "Environment/Superfund",
+          "Labor Issues/Antitrust/Workplace",
+          "Telecommunications",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/fa5989e9-ab8d-499b-ab5b-9b4c175bf649/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "AMENTUM SERVICES, INC.",
+      "award_amount": 1662160170.41,
+      "uei": "QEMLRQA7PLG4",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/fe5366b4-84c8-12ff-126f-f123de29819c-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "LEIDOS, INC.",
+      "award_amount": 1524019720.84,
+      "uei": "UE9QJD4KK1L6",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/5ddb264f-234b-872c-2571-4731fde123c6-C/latest",
+      "lda": {
+        "client": "LEIDOS",
+        "amount": 1030000.0,
+        "filings": 23,
+        "registrants": [
+          {
+            "name": "SQUIRE PATTON BOGGS",
+            "amount": 180000.0,
+            "filings": 2
+          },
+          {
+            "name": "CGCN GROUP, LLC",
+            "amount": 180000.0,
+            "filings": 2
+          },
+          {
+            "name": "ALPINE GROUP PARTNERS, LLC.",
+            "amount": 140000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE OB-C GROUP, LLC",
+            "amount": 140000.0,
+            "filings": 2
+          },
+          {
+            "name": "CR FEDERAL",
+            "amount": 90000.0,
+            "filings": 2
+          },
+          {
+            "name": "AMERICAN DEFENSE INTERNATIONAL",
+            "amount": 80000.0,
+            "filings": 2
+          },
+          {
+            "name": "TROUTMAN STRATEGIES",
+            "amount": 80000.0,
+            "filings": 2
+          },
+          {
+            "name": "535 GROUP, LLC",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "PARK GOVERNMENT RELATIONS, LLC",
+            "amount": 40000.0,
+            "filings": 2
+          },
+          {
+            "name": "TEAM HALLAHAN LLC",
+            "amount": 40000.0,
+            "filings": 2
+          },
+          {
+            "name": "LEIDOS, INC.",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "POTOMAC CAPITOL ASSOCIATES, INC.",
+            "amount": 0.0,
+            "filings": 1
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Defense",
+          "Energy/Nuclear",
+          "Health Issues",
+          "Homeland Security",
+          "Intelligence",
+          "Science/Technology",
+          "Taxation/Internal Revenue Code",
+          "Transportation",
+          "Veterans"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/0868e89e-8534-4327-8da0-ab98fc92f212/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "BOOZ ALLEN HAMILTON INC",
+      "award_amount": 1521761624.62,
+      "uei": "JCBMLGPE6Z71",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/ffca72e5-fba2-798a-6969-2a6c45e9f985-C/latest",
+      "lda": {
+        "client": "BOOZ ALLEN HAMILTON INC.",
+        "amount": 690000.0,
+        "filings": 15,
+        "registrants": [
+          {
+            "name": "BALLARD PARTNERS",
+            "amount": 180000.0,
+            "filings": 2
+          },
+          {
+            "name": "INNOVATIVE FEDERAL STRATEGIES, LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "MONUMENT ADVOCACY",
+            "amount": 90000.0,
+            "filings": 2
+          },
+          {
+            "name": "ETHERTON AND ASSOCIATES, INC.",
+            "amount": 80000.0,
+            "filings": 2
+          },
+          {
+            "name": "THEGROUP DC, LLC",
+            "amount": 80000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE NICKLES GROUP, LLC",
+            "amount": 60000.0,
+            "filings": 1
+          },
+          {
+            "name": "BOOZ ALLEN HAMILTON INC.",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Defense",
+          "Foreign Relations",
+          "Government Issues",
+          "Homeland Security",
+          "Intelligence",
+          "Natural Resources",
+          "Transportation",
+          "Veterans"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/2f0aace7-1330-4ea7-8b9f-f09899ec79bd/print/"
+      },
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+      "award_amount": 1341116525.84,
+      "uei": "HAWKSQF848W7",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/99938bc0-e262-06ff-9f94-386fd3da88dc-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "BARNARD CONSTRUCTION COMPANY, INCORPORATED",
+      "award_amount": 1338882719.9,
+      "uei": "LEGGW1TNMVC9",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/cbd00b80-79b9-687c-5847-be4d1bf8750e-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "BELL BOEING JOINT PROJECT OFFICE",
+      "award_amount": 1335760870.52,
+      "uei": "JHFZTG8ZC9V2",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/846d3ff4-b2cb-3924-018c-2dee1e0259b7-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "GENERAL ELECTRIC COMPANY",
+      "award_amount": 1297833112.3,
+      "uei": "E3HYKKLT5ZT1",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/66092799-9c72-fde6-e008-9d381191aed2-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "CACI, INC. - FEDERAL",
+      "award_amount": 1221620498.57,
+      "uei": "N3PBJAVNKF61",
+      "agency": "Department of Defense",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/28eee911-76af-7147-f760-4ec5f90bec2d-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "OPTUM PUBLIC SECTOR SOLUTIONS, INC.",
+      "award_amount": 19906621767.76,
+      "uei": "XMUZGJN98231",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/41694631-0b0f-72ed-221b-29193c88f0d2-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "FISHER SAND & GRAVEL CO",
+      "award_amount": 13353127851.7,
+      "uei": "XAVBDA4D13N7",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/fa0b2d2c-6660-adbe-e0ea-4035b15e4cbd-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "MCKESSON CORPORATION",
+      "award_amount": 11072231912.06,
+      "uei": "S1RUKWWRYFL6",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/b54de748-ee64-a1e6-546e-e7007b054797-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "TRIAD NATIONAL SECURITY, LLC",
+      "award_amount": 5221692562.34,
+      "uei": "X7WUS5LRBQU3",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/59ab4d30-abec-ded6-33c4-5d9f37fd2da0-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "NATIONAL TECHNOLOGY & ENGINEERING SOLUTIONS OF SANDIA, LLC",
+      "award_amount": 4739815269.36,
+      "uei": "LUJEPCRRT377",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/b52d549e-73f7-a818-8c63-4a75904c9df5-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+      "award_amount": 3593212994.27,
+      "uei": "SMNWM6HN79X5",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/455555be-773d-eab1-1e6b-7b94400b757e-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "DAVIE DEFENSE INC.",
+      "award_amount": 3500000000.0,
+      "uei": "DYABDAZV92C1",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/5031fdd2-5638-1b1c-9677-dc765a235f9b-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",
+      "award_amount": 3428705459.21,
+      "uei": "PM52LCJH72T9",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/6d990129-9566-ff86-e9ae-7c6eeef1df7c-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
+      "award_amount": 3366474138.92,
+      "uei": "XLQ7CKUSQSD5",
+      "agency": null,
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/f59302ac-85a9-ee1a-4813-9b07f3377a40-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": []
+    },
+    {
+      "award_name": "DEPARTMENT OF TRANSPORTATION CALIFORNIA",
+      "award_amount": 5373241511.42,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "NATIONAL RAILROAD PASSENGER CORPORATION",
+      "award_amount": 5188187933.58,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "TEXAS DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 5008634806.7,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "TRANSPORTATION NORTH CAROLINA DEPARTMENT",
+      "award_amount": 3181339096.0,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "PENNSYLVANIA DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 2527320136.17,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "METROPOLITAN TRANSPORTATION AUTHORITY",
+      "award_amount": 2391197990.0,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": {
+        "client": "METROPOLITAN TRANSPORTATION AUTHORITY",
+        "amount": 40000.0,
+        "filings": 2,
+        "registrants": [
+          {
+            "name": "NOSSAMAN LLP",
+            "amount": 40000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/7535d3e3-7aca-4e77-b720-9f153d82f58b/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "OHIO DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 2383450997.59,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "MINNESOTA DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 2196291890.35,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "DEPARTMENT OF TRANSPORTATION NEW YORK",
+      "award_amount": 1972120337.55,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "STATE OF FLORIDA DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 1952291080.87,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "ILLINOIS DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 1920920956.23,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "GEORGIA DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 1722127850.59,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "DEPARTMENT OF TRANSPORTATION CONNECTICUT",
+      "award_amount": 1435605210.11,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "TRANSPORTATION, MICHIGAN DEPARTMENT OF",
+      "award_amount": 1322115351.21,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "MISSOURI DEPARTMENT OF TRANSPORTATION",
+      "award_amount": 1101860853.57,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "GATEWAY DEVELOPMENT COMMISSION",
+      "award_amount": 2200000000.0,
+      "agency": "Department of Transportation",
+      "kind": "grant",
+      "lda": {
+        "client": "GATEWAY DEVELOPMENT COMMISSION",
+        "amount": 300000.0,
+        "filings": 4,
+        "registrants": [
+          {
+            "name": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+            "amount": 180000.0,
+            "filings": 2
+          },
+          {
+            "name": "HOLLAND & KNIGHT LLP",
+            "amount": 120000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Railroads",
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/08f1f524-1e7b-4848-b4cc-7bbfcab1384a/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "APPLICATION PURPOSE: THE PURPOSE IS TO CONSTRUCT THE HUDSON TUNNEL PROJECT (HTP).; ACTIVITIES PERFORMED: THE HTP INCLUDES THREE ELEMENTS: 1) THE CONSTRUCTION OF A NEW HUDSON RIVER TUNNEL BETWEEN NEW YORK AND NEW JERSEY; 2) THE REHABILITATION OF THE EXISTING NORTH RIVER TUNNEL UNDER THE HUDSON RIVER; AND 3) LONG ISLAND RAIL ROAD (LIRR) EMERGENCY SERVICES BUILDING (ESB) UTILITY RELOCATION EARLY WORK"
+    },
+    {
+      "award_name": "DEPARTMENT OF ECONOMIC DEVELOPMENT MISSOURI",
+      "award_amount": 1735323221.0,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "THE BEAD PROGRAM PROVIDES FEDERAL FUNDING FOR GRANTS TO STATES AND TERRITORIES FOR BROADBAND DEPLOYMENT ACTIVITIES. THE PROGRAM'S PRINCIPAL FOCUS IS DEPLOYING BROADBAND INFRASTRUCTURE TO UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS. THE PROPOSED PROJECT INCLUDES THE FOLLOWING ACTIVITIES: 1) LAST-MILE BROADBAND DEPLOYMENT PROJECTS; 2) PROGRAMMATIC ACTIVITIES ASSOCIATED WITH BEAD (E.G., CHALLENGE AN"
+    },
+    {
+      "award_name": "COUNTY OF MAUI",
+      "award_amount": 1639381000.0,
+      "agency": "Department of Housing and Urban Development",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HUD) AS AUTHORIZED UNDER TITLE I OF THE HOUSING AND COMMUNITY DEVELOPMENT ACT OF 1974, AS AMENDED. THE MAIN PURPOSE OF CDBG-DR FUNDS IS TO REBUILD DISASTER-IMPACT"
+    },
+    {
+      "award_name": "MICHIGAN DEPARTMENT OF LABOR AND ECONOMIC OPPORTUNITY",
+      "award_amount": 1559362479.52,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES: RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATIONS, AND PROCESSES COMMISSION H"
+    },
+    {
+      "award_name": "DEPARTMENT OF INFORMATION TECHNOLOGY",
+      "award_amount": 1532999481.0,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.ACTIVITIES TO BE PERFORMED: THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES:  RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATION"
+    },
+    {
+      "award_name": "DEPARTMENT OF COMMERCE NORTH CAROLINA",
+      "award_amount": 1428120000.0,
+      "agency": "Department of Housing and Urban Development",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HUD) AS AUTHORIZED UNDER TITLE I OF THE HOUSING AND COMMUNITY DEVELOPMENT ACT OF 1974, AS AMENDED. THE MAIN PURPOSE OF CDBG-DR FUNDS IS TO REBUILD DISASTER-IMPACT"
+    },
+    {
+      "award_name": "DEPARTMENT OF COMMUNITY & ECONOMIC DEVELOPMENT PENNSYLVANIA",
+      "award_amount": 1161778272.0,
+      "agency": "Department of Commerce",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "PURPOSE: THE PURPOSE OF THIS GRANT IS TO SUPPORT CLOSING THE BROADBAND AVAILABILITY GAP AND SUPPORT THE DEVELOPMENT OF A FIVE-YEAR ACTION PLAN.THE PROPOSED PROJECT INCLUDES THE FOLLOWING PLANNING AND PRE-DEPLOYMENT ACTIVITIES:  RESEARCH AND DATA COLLECTION, INCLUDING INITIAL IDENTIFICATION OF UNSERVED LOCATIONS AND UNDERSERVED LOCATIONS CONSISTENT WITH RULES, REGULATIONS, AND PROCESSES COMMISSION "
+    },
+    {
+      "award_name": "COUNTY OF LEE",
+      "award_amount": 1107881000.0,
+      "agency": "Department of Housing and Urban Development",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HUD) AS AUTHORIZED UNDER TITLE I OF THE HOUSING AND COMMUNITY DEVELOPMENT ACT OF 1974, AS AMENDED. THE MAIN PURPOSE OF CDBG-DR FUNDS IS TO REBUILD DISASTER-IMPACT"
+    },
+    {
+      "award_name": "HARRIS CORPORATION",
+      "award_amount": 959551819.86,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "ROHDE & SCHWARZ USA, INC.",
+      "award_amount": 403216041.73,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": {
+        "client": "ROHDE & SCHWARZ USA, INC.",
+        "amount": 40000.0,
+        "filings": 2,
+        "registrants": [
+          {
+            "name": "JTR STRATEGIES LLC",
+            "amount": 40000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/222d1101-095c-471e-8658-cdcd62dd823c/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "INDRA AIR TRAFFIC, INC.",
+      "award_amount": 383163395.49,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "PTSI MANAGED SERVICES INC",
+      "award_amount": 304598959.15,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "TOTE SERVICES, LLC",
+      "award_amount": 220490834.56,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "PERATON INC.",
+      "award_amount": 212075900.21,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": {
+        "client": "PERATON",
+        "amount": 180000.0,
+        "filings": 8,
+        "registrants": [
+          {
+            "name": "CASSIDY & ASSOCIATES, INC.",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "MONUMENT ADVOCACY",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "INNOVATIVE FEDERAL STRATEGIES, LLC",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "PERATON CORP.",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Computer Industry",
+          "Defense",
+          "Government Issues",
+          "Intelligence",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/abb54287-cfeb-44bd-8f99-ec69b95763cf/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "FREQUENTIS USA, INC",
+      "award_amount": 173037899.24,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "CDW GOVERNMENT LLC",
+      "award_amount": 156165330.29,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "THE MITRE CORPORATION",
+      "award_amount": 134746926.89,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": {
+        "client": "THE MITRE CORPORATION",
+        "amount": 180000.0,
+        "filings": 2,
+        "registrants": [
+          {
+            "name": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+            "amount": 180000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Government Issues"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/86ec1b30-cf4d-4d96-b4ab-14492c39e18d/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "L3HARRIS TECHNOLOGIES, INC.",
+      "award_amount": 127210796.87,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": {
+        "client": "L3HARRIS TECHNOLOGIES, INC.",
+        "amount": 100000.0,
+        "filings": 9,
+        "registrants": [
+          {
+            "name": "MCALLISTER & QUINN, LLC",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE GABOTON GROUP, LLC",
+            "amount": 40000.0,
+            "filings": 2
+          },
+          {
+            "name": "BALLARD PARTNERS",
+            "amount": 0.0,
+            "filings": 1
+          },
+          {
+            "name": "PRASAM",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "L3HARRIS TECHNOLOGIES, INC.",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aerospace",
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Defense",
+          "Foreign Relations",
+          "Homeland Security",
+          "Intelligence",
+          "Law Enforcement/Crime/Criminal Justice",
+          "Science/Technology",
+          "Telecommunications",
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/a0d62d20-5b4e-43c9-b316-2686cc6949ec/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "SAAB INC",
+      "award_amount": 124476336.93,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "PATRIOT CONTRACT SERVICES, LLC",
+      "award_amount": 122129281.75,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "NOBLIS, INC.",
+      "award_amount": 120204578.73,
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": null
+    },
+    {
+      "award_name": "ALSIP VILLAGE OF",
+      "award_amount": 372000.0,
+      "agency": "Department of Justice",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-crime",
+      "description": "THE PURPOSE OF THIS PROJECT IS TO IMPROVE THE FUNCTIONING OF THE ALSIP POLICE DEPARTMENT BY ADVANCING TECHNOLOGY UPGRADES. THIS WILL ALLOW THE ALSIP POLICE DEPARTMENT TO RESPOND, INVESTIGATE, AND APPREHEND OFFENDERS FOR ORGANIZED RETAIL CRIME AND HUMAN TRAFFICKING. THE VILLAGE OF ALSIP SPANS APPROXIMATELY 6.5 MILES AND SERVES A POPULATION OF 19,063 ACCORDING TO THE 2020 CENSUS(U.S CENSUS BUREAU, 2020). THE VILLAGE ALSO HOSTS AN ENTRANCE AND EXIT RAMP TO THE I-294 EXPRESSWAY, FIVE HOTELS, AND SEV"
+    },
+    {
+      "award_name": "DEPARTMENT OF STATE POLICE MICHIGAN",
+      "award_amount": 323365.0,
+      "agency": "Department of Justice",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-crime",
+      "description": "IN OCTOBER 2022, THE MICHIGAN STATE POLICE (MSP) AND THE MICHIGAN ATTORNEY GENERALS OFFICE (MIAG) CREATED THE FOCUSED ORGANIZED RETAIL CRIMES ENFORCEMENT TEAM (TASK FORCE). TASK FORCE INVESTIGATORS PURSUED LARGE SCALE ORGANIZED RETAIL CRIME (ORC) GROUPS THAT PRIMARILY TARGETED RETAIL OUTLETS IN LARGE URBAN CENTERS IN THE STATE OF MICHIGAN. AS THE TASK FORCE EVOLVED IT BEGAN TO ENCOUNTER LARGE SCALE INTELLECTUAL PROPERTY CRIME (IPC)\n\n IN EARLY 2023, THE TASK FORCE BEGAN TO WORK CLOSELY WITH THREE"
+    },
+    {
+      "award_name": "CITY OF SANTA MONICA",
+      "award_amount": 44021.0,
+      "agency": "Department of Justice",
+      "kind": "grant",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-crime",
+      "description": "THEJUSTICE ASSISTANT GRANT (JAG) PROGRAM, ONCE ALLOCATED TO SANTA MONICA, WILL BE USED TO FUND OVERTIME SPECIFICALLY FOR THE NEWLY ESTABLISHED REAL TIME CRIME CENTER (RTCC). THE FOCUS IS AIMED TO CATCH-UP AND SURPASS THE ORGANIZED RETAIL THEFT (ORT) GROUPS WHO SEEK TO INCREASE UTILIZATION OF TECHNOLOGY TO ENHANCE THE SOPHISTICATION AND EFFICACY OF THEIR OPERATIONS.\n\nTHE CITY OF SANTA MONICA WILL UTILIZE FY2024 JAG DOLLARS TO FUND OVERTIME, SPECIFICALLY FOR THE NEWLY ESTABLISHED REAL TIME CRIME C"
+    },
+    {
+      "award_name": "WALMART INC.",
+      "award_amount": 0,
+      "agency": null,
+      "kind": "lda-only",
+      "lda": {
+        "client": "WALMART INC.",
+        "amount": 1300000.0,
+        "filings": 23,
+        "registrants": [
+          {
+            "name": "MEHLMAN CONSULTING, INC.",
+            "amount": 180000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE NICKLES GROUP, LLC",
+            "amount": 160000.0,
+            "filings": 2
+          },
+          {
+            "name": "CAPITOL COUNSEL LLC",
+            "amount": 160000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE SIMMONS & RUSSELL GROUP, LLC",
+            "amount": 160000.0,
+            "filings": 2
+          },
+          {
+            "name": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
+            "amount": 140000.0,
+            "filings": 2
+          },
+          {
+            "name": "FEROX STRATEGIES",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "FGS GLOBAL (US) LLC (FKA FGH HOLDINGS LLC)",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "S-3 GROUP",
+            "amount": 100000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Aviation/Airlines/Airports",
+          "Banking",
+          "Budget/Appropriations",
+          "Consumer Issues/Safety/Products",
+          "Economics/Economic Development",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Food Industry (safety, labeling, etc.)",
+          "Foreign Relations",
+          "Government Issues",
+          "Health Issues",
+          "Law Enforcement/Crime/Criminal Justice"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/f6eea620-1f56-46fc-a997-0b78e3f67985/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-lobby",
+      "description": "LDA 2026 names the Combating Organized Retail Crime Act (H.R.2853/S.1404). No USASpending ORC award under this name. We do not attach Walmart to the police grants."
+    },
+    {
+      "award_name": "NATIONAL RETAIL FEDERATION",
+      "award_amount": 0,
+      "agency": null,
+      "kind": "lda-only",
+      "lda": {
+        "client": "NATIONAL RETAIL FEDERATION",
+        "amount": 200000.0,
+        "filings": 10,
+        "registrants": [
+          {
+            "name": "THOLOS GOVERNMENT RELATIONS",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "FEROX STRATEGIES",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "ULMAN PUBLIC POLICY & FEDERAL RELATIONS",
+            "amount": 20000.0,
+            "filings": 2
+          },
+          {
+            "name": "NATIONAL RETAIL FEDERATION",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "INVARIANT LLC",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Banking",
+          "Consumer Issues/Safety/Products",
+          "Education",
+          "Energy/Nuclear",
+          "Environment/Superfund",
+          "Financial Institutions/Investments/Securities",
+          "Food Industry (safety, labeling, etc.)",
+          "Health Issues",
+          "Immigration",
+          "Labor Issues/Antitrust/Workplace",
+          "Law Enforcement/Crime/Criminal Justice"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/21f2855a-7ca8-4aa8-9060-c0e28c6edcfb/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-lobby",
+      "description": "LDA 2026 names organized retail crime, S.1404/H.R.2853 Combatting Organized Retail Crime Act, and appropriations language for an ORC Coordination Center. No USASpending ORC award under this name. We do not attach NRF to the police grants."
+    },
+    {
+      "award_name": "THE HOME DEPOT",
+      "award_amount": 0,
+      "agency": null,
+      "kind": "lda-only",
+      "lda": {
+        "client": "THE HOME DEPOT",
+        "amount": 420000.0,
+        "filings": 9,
+        "registrants": [
+          {
+            "name": "INVARIANT LLC",
+            "amount": 180000.0,
+            "filings": 2
+          },
+          {
+            "name": "HARBINGER STRATEGIES, LLC",
+            "amount": 140000.0,
+            "filings": 2
+          },
+          {
+            "name": "SIGHTLINE ADVOCACY, LLC",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "FIERCE GOVERNMENT RELATIONS",
+            "amount": 40000.0,
+            "filings": 2
+          },
+          {
+            "name": "DETERMINANT LLC",
+            "amount": 0.0,
+            "filings": 1
+          }
+        ],
+        "issues": [
+          "Banking",
+          "Consumer Issues/Safety/Products",
+          "Housing",
+          "Labor Issues/Antitrust/Workplace",
+          "Postal",
+          "Tariff (miscellaneous tariff bills)",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/4bed9337-c278-4890-9c28-8d9e620f30f1/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-lobby",
+      "description": "LDA client. No organized-retail-crime award under this name on USASpending. Commercial\u2013police partnership is not inferred."
+    },
+    {
+      "award_name": "CVS HEALTH",
+      "award_amount": 0,
+      "agency": null,
+      "kind": "lda-only",
+      "lda": {
+        "client": "CVS HEALTH",
+        "amount": 1090000.0,
+        "filings": 21,
+        "registrants": [
+          {
+            "name": "CONTINENTAL STRATEGY, LLC",
+            "amount": 210000.0,
+            "filings": 2
+          },
+          {
+            "name": "BOCKORNY GROUP, INC.",
+            "amount": 200000.0,
+            "filings": 2
+          },
+          {
+            "name": "MICHAEL BEST STRATEGIES LLC",
+            "amount": 150000.0,
+            "filings": 3
+          },
+          {
+            "name": "ALB SOLUTIONS",
+            "amount": 140000.0,
+            "filings": 2
+          },
+          {
+            "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "BGR GOVERNMENT AFFAIRS",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "THEGROUP DC, LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "ALSTON & BIRD LLP",
+            "amount": 50000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Advertising",
+          "Consumer Issues/Safety/Products",
+          "Health Issues",
+          "Insurance",
+          "Labor Issues/Antitrust/Workplace",
+          "Medicare/Medicaid",
+          "Pharmacy",
+          "Taxation/Internal Revenue Code"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/1ca980f1-9d4a-4155-9fbb-f7baf4fba838/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-lobby",
+      "description": "LDA client. No organized-retail-crime award under this name on USASpending. Commercial\u2013police partnership is not inferred."
+    },
+    {
+      "award_name": "TARGET CORPORATION",
+      "award_amount": 0,
+      "agency": null,
+      "kind": "lda-only",
+      "lda": {
+        "client": "TARGET CORPORATION",
+        "amount": 280000.0,
+        "filings": 8,
+        "registrants": [
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "amount": 160000.0,
+            "filings": 2
+          },
+          {
+            "name": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "JGB & ASSOCIATES, LLC",
+            "amount": 0.0,
+            "filings": 2
+          },
+          {
+            "name": "TARGET CORPORATION",
+            "amount": 0.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Agriculture",
+          "Communications/Broadcasting/Radio/TV",
+          "Consumer Issues/Safety/Products",
+          "Defense",
+          "Financial Institutions/Investments/Securities",
+          "Food Industry (safety, labeling, etc.)",
+          "Health Issues",
+          "Labor Issues/Antitrust/Workplace",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/22b51132-93a5-4dcd-a15b-cb8a9a609b61/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-lobby",
+      "description": "LDA 2026 names organized retail crime and H.R.2853/S.1404 Combating Organized Retail Crime Act. No USASpending ORC award under this name. We do not attach Target to the police grants."
+    },
+    {
+      "award_name": "JACOBS ENGINEERING GROUP INC.",
+      "award_amount": 50720149.84,
+      "uei": "LKTBLK9RBZ53",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/bb8c7e05-030c-2abc-d88e-7f565abbae82-C/latest",
+      "lda": {
+        "client": "JACOBS SOLUTIONS, INC.",
+        "amount": 480000.0,
+        "filings": 4,
+        "registrants": [
+          {
+            "name": "JACOBS SOLUTIONS, INC.",
+            "amount": 360000.0,
+            "filings": 2
+          },
+          {
+            "name": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+            "amount": 120000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Roads/Highway",
+          "Transportation",
+          "Defense",
+          "Clean Air and Water (quality)"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/41822dcf-5e58-4178-8cbe-72e2f803a534/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. LDA (Jacobs Solutions / Jacobs Engineering Group) names IIJA, the Highway Trust Fund, Amtrak and rail. Not a state DOT."
+    },
+    {
+      "award_name": "GRANITE CONSTRUCTION COMPANY",
+      "award_amount": 20920600.52,
+      "uei": "VAYJNMM2KBE5",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/5c5c255f-88aa-e029-7b17-f53d64e0734a-C/latest",
+      "lda": {
+        "client": "GRANITE CONSTRUCTION INCORPORATED",
+        "amount": 80000.0,
+        "filings": 2,
+        "registrants": [
+          {
+            "name": "THE RESERVE COMPONENT",
+            "amount": 80000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Defense",
+          "Natural Resources",
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/8f49c9c6-8e32-4a95-91e6-623e2921864f/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. LDA client as filed is Granite Construction Incorporated. Not a state DOT."
+    },
+    {
+      "award_name": "AECOM TECHNICAL SERVICES, INC.",
+      "award_amount": 15708128.45,
+      "uei": "EPUXNLX5EYC4",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/5613b50e-28cb-41f8-331e-2fc18e08b0ae-C/latest",
+      "lda": {
+        "client": "AECOM",
+        "amount": 1045500.0,
+        "filings": 15,
+        "registrants": [
+          {
+            "name": "AECOM",
+            "amount": 490000.0,
+            "filings": 2
+          },
+          {
+            "name": "BALLARD PARTNERS",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "ACRI ENVIRONMENTAL GROUP LLC",
+            "amount": 90000.0,
+            "filings": 2
+          },
+          {
+            "name": "COVENANT GOVERNMENT AFFAIRS, LLC",
+            "amount": 78000.0,
+            "filings": 2
+          },
+          {
+            "name": "TSG ADVOCATES DC, LLC",
+            "amount": 67500.0,
+            "filings": 2
+          },
+          {
+            "name": "H.A. CUMBER & COMPANY, INC.",
+            "amount": 50000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Aviation/Airlines/Airports",
+          "Budget/Appropriations",
+          "Roads/Highway",
+          "Transportation",
+          "Railroads"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/8b7a19ce-1a44-4a8a-b619-fb64c1ea57ac/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. LDA names IIJA and surface-transportation funding. Not a state DOT. We do not collapse AECOM into one UEI."
+    },
+    {
+      "award_name": "KIMLEY-HORN AND ASSOCIATES INC",
+      "award_amount": 14563573.46,
+      "uei": "V8PKGG6NLKV6",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/03f18659-f2a7-dc7b-301f-8458166856c0-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. No 2026 LDA under this exact client name. We do not invent a lobbyist."
+    },
+    {
+      "award_name": "WSP USA INC.",
+      "award_amount": 14054531.28,
+      "uei": "YHN4DV1JJVF8",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/050c6167-b328-3b17-51aa-60babe9a0872-C/latest",
+      "lda": {
+        "client": "WSP USA (FKA AS PARSONS BRINCKERHOFF, INC.)",
+        "amount": 440000.0,
+        "filings": 6,
+        "registrants": [
+          {
+            "name": "WSP USA (FKA AS PARSONS BRINCKERHOFF, INC.)",
+            "amount": 280000.0,
+            "filings": 2
+          },
+          {
+            "name": "K&L GATES, LLP",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "THE RESERVE COMPONENT",
+            "amount": 40000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Transportation",
+          "Taxation/Internal Revenue Code"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/0920b9e0-aea8-4937-9cb8-3cd6f9efd1e8/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. LDA names highways, transit, rail, aviation, and surface-transportation reauthorization. Not a state DOT."
+    },
+    {
+      "award_name": "ATKINSREALIS USA INC",
+      "award_amount": 12389190.4,
+      "uei": "M9WDC4KT38X4",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/99609cf5-858b-285c-f7ca-42ffcc394d30-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. No 2026 LDA under this exact client name. We do not invent a lobbyist."
+    },
+    {
+      "award_name": "HDR ENGINEERING, INC.",
+      "award_amount": 9199082.99,
+      "uei": "KBCXMJ2WXRK7",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/d7c1b155-c532-02b4-25ab-33c9694225b0-C/latest",
+      "lda": {
+        "client": "HDR, INC.",
+        "amount": 850000.0,
+        "filings": 15,
+        "registrants": [
+          {
+            "name": "HDR, INC",
+            "amount": 630000.0,
+            "filings": 2
+          },
+          {
+            "name": "AKIN GUMP STRAUSS HAUER & FELD",
+            "amount": 80000.0,
+            "filings": 2
+          },
+          {
+            "name": "CORRIGAN & USSERY LLC",
+            "amount": 60000.0,
+            "filings": 2
+          },
+          {
+            "name": "TAI GINSBERG & ASSOCIATES, LLC",
+            "amount": 40000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Transportation",
+          "Natural Resources",
+          "Taxation/Internal Revenue Code"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/5f5e68dc-d0d7-42eb-becc-dbbb70635e24/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. LDA names Amtrak contracting and surface-transportation bills. Not a state DOT. HDR Engineering and HDR, Inc. are printed as filed \u2014 we do not merge EINs."
+    },
+    {
+      "award_name": "STANTEC-VOLKERT-JMT A JV",
+      "award_amount": 4082741.62,
+      "uei": "R311HLSGNF23",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/fbc6c649-b7a3-e2a5-46c6-c124f9736126-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. No 2026 LDA under this exact client name. We do not invent a lobbyist."
+    },
+    {
+      "award_name": "TRANSYSTEMS CORPORATION",
+      "award_amount": 3525581.32,
+      "uei": "M3QZCWH5LB14",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/e275161f-1b46-9768-6214-a31e35d290ca-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. No 2026 LDA under this exact client name. We do not invent a lobbyist."
+    },
+    {
+      "award_name": "CDM SMITH INC.",
+      "award_amount": 2147412.66,
+      "uei": "SK8BJTEP5KB3",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/d09c1e13-e6ec-2248-a945-cd3cccb974d5-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. No 2026 LDA under this exact client name. We do not invent a lobbyist."
+    },
+    {
+      "award_name": "MICHAEL BAKER INTERNATIONAL, INC.",
+      "award_amount": 1985101.68,
+      "uei": "FJQMSBGAVSR1",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/1d98d730-6c96-cbe9-38c5-569554217d6c-C/latest",
+      "lda": null,
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. No 2026 LDA under this exact client name. We do not invent a lobbyist."
+    },
+    {
+      "award_name": "HNTB CORPORATION",
+      "award_amount": 1255703.13,
+      "uei": "RHXDZZEKQ3X7",
+      "agency": "Department of Transportation",
+      "kind": "contract",
+      "award_url": "https://www.usaspending.gov/recipient/547964e8-7535-74a5-cdc5-0c729109d32d-C/latest",
+      "lda": {
+        "client": "HNTB CORPORATION",
+        "amount": 650000.0,
+        "filings": 10,
+        "registrants": [
+          {
+            "name": "HNTB CORPORATION",
+            "amount": 350000.0,
+            "filings": 2
+          },
+          {
+            "name": "CONTINENTAL STRATEGY, LLC",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "BGR GOVERNMENT AFFAIRS",
+            "amount": 120000.0,
+            "filings": 2
+          },
+          {
+            "name": "LUCAS | COMPTON",
+            "amount": 60000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Budget/Appropriations",
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/4eb0bb3c-e438-4631-a5d3-b445e59e68c4/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "infrastructure",
+      "description": "DOT contract prime. LDA names IIJA and DOT appropriations for transportation projects. Not a state DOT."
+    },
+    {
+      "award_name": "RETAIL INDUSTRY LEADERS ASSOCIATION",
+      "award_amount": 0,
+      "agency": null,
+      "kind": "lda-only",
+      "lda": {
+        "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
+        "amount": 1010000.0,
+        "filings": 6,
+        "registrants": [
+          {
+            "name": "RETAIL INDUSTRY LEADERS ASSOCIATION",
+            "amount": 810000.0,
+            "filings": 2
+          },
+          {
+            "name": "KOUNTOUPES DENHAM CARR & REID, LLC",
+            "amount": 100000.0,
+            "filings": 2
+          },
+          {
+            "name": "MEHLMAN CONSULTING, INC.",
+            "amount": 100000.0,
+            "filings": 2
+          }
+        ],
+        "issues": [
+          "Consumer Issues/Safety/Products",
+          "Labor Issues/Antitrust/Workplace",
+          "Taxation/Internal Revenue Code",
+          "Trade (domestic/foreign)",
+          "Transportation"
+        ],
+        "source_url": "https://lda.gov/filings/public/filing/f0322b4d-1eb4-4747-a6e9-480d6db14477/print/"
+      },
+      "form990": null,
+      "affiliated": [],
+      "theme": "retail-lobby",
+      "description": "LDA 2026 names H.R.2853/S.1404 Combating Organized Retail Crime Act (CORCA). No USASpending organized-retail-crime award under this name. We do not attach RILA to the police grants."
+    }
+  ]
+}

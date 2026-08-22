@@ -1,0 +1,73 @@
+{
+  "iso2": "fr",
+  "source_url": "https://www.assemblee-nationale.fr/dyn/organes/commissions-permanentes",
+  "retrieved": "2026-08-21",
+  "incomplete": false,
+  "note": "Eight permanent commissions of the Assemblée nationale. Chairs not harvested.",
+  "items": [
+    {
+      "id": "affaires-culturelles",
+      "kind": "standing",
+      "name_en": "Cultural affairs and education",
+      "name_native": "Commission des affaires culturelles et de l'éducation",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "affaires-economiques",
+      "kind": "standing",
+      "name_en": "Economic affairs",
+      "name_native": "Commission des affaires économiques",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "affaires-sociales",
+      "kind": "standing",
+      "name_en": "Social affairs",
+      "name_native": "Commission des affaires sociales",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "developpement-durable",
+      "kind": "standing",
+      "name_en": "Sustainable development",
+      "name_native": "Commission du développement durable et de l'aménagement du territoire",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "defense",
+      "kind": "standing",
+      "name_en": "National defence",
+      "name_native": "Commission de la défense nationale et des forces armées",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "affaires-etrangeres",
+      "kind": "standing",
+      "name_en": "Foreign affairs",
+      "name_native": "Commission des affaires étrangères",
+      "seats": null,
+      "regulatory": false
+    },
+    {
+      "id": "finances",
+      "kind": "standing",
+      "name_en": "Finance",
+      "name_native": "Commission des finances",
+      "seats": null,
+      "regulatory": true
+    },
+    {
+      "id": "lois",
+      "kind": "standing",
+      "name_en": "Laws",
+      "name_native": "Commission des lois",
+      "seats": null,
+      "regulatory": true
+    }
+  ]
+}

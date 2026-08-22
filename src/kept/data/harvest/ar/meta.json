@@ -1,0 +1,14 @@
+{
+  "iso2": "ar",
+  "name": "Argentina",
+  "chamber": "Cámara de Diputados",
+  "session": "Período 144 (2026)",
+  "seats": 257,
+  "counts": {
+    "members": 257,
+    "sitting": 257
+  },
+  "roster_source": "https://datos.hcdn.gob.ar/dataset/a80e0fa7-d73a-4ed1-9dec-80465e368951/resource/638cf72a-f993-4211-80e1-43984a529e4f/download/diputados_actuales2.0.json",
+  "incomplete": false,
+  "note": "Currently sitting from HCDN Datos Abiertos composición actual. Party is profile, not the score."
+}
