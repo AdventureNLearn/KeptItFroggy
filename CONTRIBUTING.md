@@ -36,3 +36,7 @@ See `src/kept/pack.ts` (`PACK_NEXT`) and `/pipeline` in the running app. Clerk /
 ## Chat OPSEC
 
 FROGNET callsigns live in `src/kept/frog.ts`. Do not add investigator legal names to UI copy. Methods, not bylines.
+
+## Licensing scope
+
+MITNC-1.0 applies solely to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Creative IP, characters, artwork, branding, lore, media, legislative and spending records, harvest data, sourced pledges, evidence, research methods, contributor-owned material and imported materials are excluded and retain their existing rights and permissions. Previously granted MIT rights, upstream licenses, dependencies and third-party notices remain unaffected. Confidential material is excluded. Existing evidence provenance, scoring, privacy and OPSEC safeguards remain unchanged. This licensing change does not authorize disclosure or deployment.
