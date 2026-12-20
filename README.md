@@ -56,4 +56,6 @@ Intel / FOIA gates (public only): committee of jurisdiction, [FOIA.gov](https://
 
 ## License
 
-MIT. Harvest rows are public records, names as filed.
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0) for eligible original software. Historical MIT terms: [LICENSE](LICENSE). Harvest rows are public records, names as filed.
+
+MITNC-1.0 applies solely to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Creative IP, characters, artwork, branding, lore, media, legislative and spending records, harvest data, sourced pledges, evidence, research methods, contributor-owned material and imported materials are excluded and retain their existing rights and permissions. Previously granted MIT rights, upstream licenses, dependencies and third-party notices remain unaffected. Confidential material is excluded. Existing evidence provenance, scoring, privacy and OPSEC safeguards remain unchanged. This licensing change does not authorize disclosure or deployment.
